@@ -38,7 +38,7 @@
 
 using namespace std;
 
-#define NUM_THREADS 3  // if thread_num=1 GBFS
+#define NUM_THREADS 5  // if thread_num=1 GBFS
 #define  NUM_SHARDS 8192
 
 const double time_limit = 60 * 5;
@@ -68,7 +68,6 @@ vector<vector<pair<int, short>>> eff_op_b_pairs;
 
 vector<int> action_cost;
 int axiom;
-bool found_solution = false;
 vector<vector<int>> Hash_table;
 
 // Relaxation_Heuristic
@@ -170,165 +169,107 @@ struct Trie_f {
 };
 Trie_f trie_f;
 
-inline void print_mask64(const char *prefix, uint64_t mask)
-    {
-        // 64 bits → std::bitset<64>
-        std::cout << prefix << std::bitset<64>(mask) << '\n';
-    }
 
-struct StateStatus {
-    uint64_t close_mask = 0;  // threads that closed this state
-    uint64_t open_mask = 0;   // threads that opened this state
-
-    static inline bool thread_bit_set(int thread_id, uint64_t mask) {
-        return ((1ULL << thread_id) & mask) != 0;
-    }
-    // set the mask to 1s at thread_id and above
-    static inline uint64_t monotonic_set(int thread_id, uint64_t mask) {
-        // cout << "monotonic_set thread_id:" << thread_id << "\n";
-        // print_mask64("\tmask:", mask);
-        uint64_t range = ~0ULL << thread_id;
-        // print_mask64("\trang:", range);
-        // cout <<"\n";
-        return mask | range;
-    }
-    // set the mask to 0s at thread_id and above
-    static inline uint64_t monotonic_unset(int thread_id, uint64_t mask) {
-        // cout << "monotonic_unset thread_id:" << thread_id << "\n";
-        // print_mask64("\tmask:", mask);
-        uint64_t range = ~0ULL << thread_id;
-        // print_mask64("\trang:", ~range);
-        // cout <<"\n";
-        return mask & ~range;
-    }
-};
 struct ParentInfo {
     int id;          // parent state identifier
     int gen_op;
 };
 struct State {
+    int closer;
     ParentInfo parent;
-    vector<short> vars;
-    int h;
-    State(ParentInfo _parent, const vector<short>& _vars)
-        : parent(_parent), vars(_vars), h(-1) {}
+    State(int _closer, ParentInfo _parent)
+        : closer(_closer), parent(_parent) {}
 };
-struct Shard {
-    std::unordered_map<int, int> id_to_index;
-    // std::vector<int> ids;
-    std::vector<StateStatus> statuses;
-    std::vector<State> states;
-    std::shared_mutex mtx;
+class TimedSharedMutex {
+public:
+    /* exclusive (write) lock ------------------------------------------------*/
+    void lock() {                         // like std::unique_lock
+        auto t0 = std::chrono::steady_clock::now();
+        mtx_.lock();                     // block until we own it
+        auto dt = std::chrono::steady_clock::now() - t0;
+        excl_wait_ns_.fetch_add(
+            std::chrono::duration_cast<std::chrono::nanoseconds>(dt).count(),
+            std::memory_order_relaxed);
+    }
+    void unlock() noexcept { mtx_.unlock(); }
+
+    /* shared (read) lock ----------------------------------------------------*/
+    void lock_shared() {
+        auto t0 = std::chrono::steady_clock::now();
+        mtx_.lock_shared();
+        auto dt = std::chrono::steady_clock::now() - t0;
+        shared_wait_ns_.fetch_add(
+            std::chrono::duration_cast<std::chrono::nanoseconds>(dt).count(),
+            std::memory_order_relaxed);
+    }
+    void unlock_shared() noexcept { mtx_.unlock_shared(); }
+
+    /* statistics ------------------------------------------------------------*/
+    std::uint64_t exclusive_wait_ns() const noexcept {
+        return excl_wait_ns_.load(std::memory_order_relaxed);
+    }
+    std::uint64_t shared_wait_ns() const noexcept {
+        return shared_wait_ns_.load(std::memory_order_relaxed);
+    }
+
+private:
+    std::shared_mutex mtx_;
+    std::atomic<std::uint64_t> excl_wait_ns_{0};
+    std::atomic<std::uint64_t> shared_wait_ns_{0};
+};
+using timed_unique_lock   = std::unique_lock<TimedSharedMutex>;
+using timed_shared_lock   = std::shared_lock<TimedSharedMutex>;
+struct alignas(64) Shard { //RD aligned to prevent false sharing
+    unordered_map<int, int> id_to_index;
+    
+    vector<State> states;
+    TimedSharedMutex states_mtx;
 
     // This assumes the caller ALREADY holds a lock (shared or unique)
     int find_index(int state_id) const {
         auto it = id_to_index.find(state_id);
         if (it == id_to_index.end()) return -1;
         return it->second;
-
-        // int l = (int)ids.size()-1;
-        // for(int i=l; i>=0; i--) {
-        //     if (ids[i] == state_id) return i;
-        // }
-        // return -1;
     }
 
-    optional<pair<uint64_t, int>> try_insert_and_open(int state_id, vector<short> &vars, ParentInfo &parent, int thread_id) {
-        std::lock_guard<std::shared_mutex> lk(mtx);
-    
-        // uint64_t thread_bit = 1ULL << thread_id;
-        // uint64_t range_mask = ~((1ULL << thread_id) - 1); 
-        
-        int index = find_index(state_id);
+    bool try_close(int state_id, int thread_id, ParentInfo &parent) {
+        // lock_guard<shared_mutex> lk(mtx);
+        timed_unique_lock lk(states_mtx); 
 
-        // Case 1: Brand new state
+        int index = find_index(state_id);
         if (index == -1) {
             index = (int)states.size();
+            states.emplace_back(thread_id, parent); 
             id_to_index[state_id] = index;
-            // ids.push_back(state_id);
-            
-            StateStatus new_status;
-            new_status.open_mask = StateStatus::monotonic_set(thread_id, 0);
-            new_status.close_mask = 0; // New states aren't closed yet
-            statuses.push_back(new_status);
-            
-            states.emplace_back(parent, vars); 
-            return make_pair(0, -1);
+            return true;
         }
 
-        // Case 2: Already closed for this thread (by self or lower ID)
-        if (StateStatus::thread_bit_set(thread_id, statuses[index].close_mask)) {
-            return nullopt; 
-        }
-
-        // Case 3: Already open for this thread (by self or lower ID)
-        if (StateStatus::thread_bit_set(thread_id, statuses[index].open_mask)) {
-            return nullopt; 
-        }
-
-        // Case 4: Not closed and not open—now we open for the range
-        assert( (statuses[index].close_mask & statuses[index].open_mask) == 0 ); 
-        uint64_t prev_mask = statuses[index].open_mask;
-        statuses[index].open_mask = StateStatus::monotonic_set(thread_id, prev_mask) ^ statuses[index].close_mask;
-        return make_pair(prev_mask, states[index].h);
-        
-    }
-
-    optional<State> try_close(int state_id, int thread_id) {
-        std::lock_guard<std::shared_mutex> lk(mtx);
-        int index = find_index(state_id);
-        if (index == -1) return std::nullopt;
-
-        if (StateStatus::thread_bit_set(thread_id, statuses[index].close_mask)) {
-            // If already closed for us, do nothing
-            return std::nullopt; 
+        if (states[index].closer <= thread_id) {
+            return false; 
         }
         
-        assert(StateStatus::thread_bit_set(thread_id, statuses[index].open_mask)); // if we can close it, it must be open
-        statuses[index].close_mask = StateStatus::monotonic_set(thread_id, statuses[index].close_mask);
-        statuses[index].open_mask = StateStatus::monotonic_unset(thread_id, statuses[index].open_mask);
-        assert( (statuses[index].close_mask & statuses[index].open_mask) == 0 );
-
-        return states[index];
-    }
-
-    void update_h(int state_id, int h_val) {
-        /** shared_works because every state has a single h_val, 
-         * so races to set it don't matter. If updating was more complicated, 
-         * and/or could change (eg. f-vals), this would need a unique_lock
-         */
-        std::shared_lock<std::shared_mutex> lk(mtx);
-        int index = find_index(state_id);
-        assert(index!=-1); 
-        states[index].h = h_val;
+        states[index].closer = thread_id;
+        return true;
     }
 
     ParentInfo get_parent_info(int state_id) {
-        std::shared_lock<std::shared_mutex> lk(mtx);
+        // shared_lock<shared_mutex> lk(mtx);
+        timed_shared_lock lk(states_mtx);
         int index = find_index(state_id);
         assert(index!=-1);
         return states[index].parent;
     }
 
 };
-struct StateTable {
+struct ClosedTable {
     Shard table[NUM_SHARDS];
 
-    StateTable() {}
+    ClosedTable() {}
 
-    optional<pair<uint64_t, int>> try_open(int state_id, vector<short> &vars, ParentInfo &parent, int thread_id) {
-        int shard = id_to_shard(state_id);
-        return table[shard].try_insert_and_open(state_id, vars, parent, thread_id);
-    }
 
-    optional<State> try_close(int state_id, int thread_id) {
+    bool try_close(int state_id, int thread_id, ParentInfo parent) {
         int shard = id_to_shard(state_id);
-        return table[shard].try_close(state_id, thread_id);
-    }
-
-    void update_h(int state_id, int h_val) {
-        int shard = id_to_shard(state_id);
-        table[shard].update_h(state_id, h_val);
+        return table[shard].try_close(state_id, thread_id, parent);
     }
 
     ParentInfo get_parent_info(int state_id) {
@@ -340,7 +281,7 @@ struct StateTable {
         return (unsigned int)id % NUM_SHARDS;
     }  
 };
-StateTable state_table;
+ClosedTable close_table;
 
 template <typename T>
 struct OPEN_Arrays {
@@ -350,7 +291,6 @@ struct OPEN_Arrays {
     OPEN_Arrays() : best(INF), cnt(0) {
     }
 
-    //RD  thread safe
     void push(const pair<int, T> data) {
         int key = data.first;
         T value = data.second;
@@ -365,7 +305,6 @@ struct OPEN_Arrays {
         Heap[key].push(value);
     }
 
-    //RD  thread safe
     pair<int, T> pop() {
         while (Heap[best].empty()) ++best;
         pair<int, T> data = make_pair(best, Heap[best].front());
@@ -374,193 +313,238 @@ struct OPEN_Arrays {
         return data;
     }
 
+    // this will peek a state that has the second best h-value
+    bool peek(pair<int, T>& out_data) {
+        // We handle the rejection internally now!
+        while (Heap[best].empty()) ++best;
+        if (cnt == Heap[best].empty()) return false; // only the best level has elements
+
+        // if we dont return above, then there must be another state with a higher h value
+        assert(cnt - Heap[best].size() > 0);
+
+        // If we made it here, there must exist a second-best h-value, so no need to check.
+        int second_best = best + 1;
+        while (Heap[second_best].empty()) {
+            ++second_best;
+        }
+
+        out_data = make_pair(second_best, Heap[second_best].back()); // choose .back() so re-expansions are less likely
+        return true;
+    }
+
     bool empty() {
         return cnt == 0;
     }
+
+    void reset() {
+        Heap.clear();
+        best = INF;
+        cnt = 0;
+    }
 };
 
-struct SearchMessage {
+
+enum WindowState { 
+    IDLE = 0,       // Nobody is asking, window is empty
+    REQUESTED = 1,  // A thief has claimed the window and is waiting
+    READY = 2,      // The giver has placed the 2nd-best state in the window
+    REJECTED = 3    // The giver was asked, but didn't have enough states to share
+};
+struct alignas(64) ExchangeWindow {
+    std::atomic<int> status{IDLE}; 
+    
+    // The payload
     int h;
     int state_id;
-    uint64_t mask; // The open_mask at the time of generation
+    ParentInfo parent_info;
+    std::shared_ptr<const std::vector<short>> state_vars;
 };
-struct MessageQueue {
-    std::vector<SearchMessage> buffer;
-    std::mutex mtx;
+const int INF_H = std::numeric_limits<int>::max();
+ExchangeWindow exchange_windows[NUM_THREADS];
 
-    void push_batch(std::vector<SearchMessage>& outgoing_batch) {
-        if (outgoing_batch.empty()) return;
-        std::lock_guard<std::mutex> lk(mtx);
-        // debug_1(outgoing_batch.size());
-        // Efficiently append the batch
-        buffer.insert(buffer.end(), 
-                      std::make_move_iterator(outgoing_batch.begin()), 
-                      std::make_move_iterator(outgoing_batch.end())); 
-        // debug_1(buffer.size());
-    }
 
-    void drain_to(std::vector<SearchMessage>& local_dest) {
-        if (buffer.empty()) return;
-        std::lock_guard<std::mutex> lk(mtx);
-        local_dest.insert(local_dest.end(), 
-                          std::make_move_iterator(buffer.begin()), 
-                          std::make_move_iterator(buffer.end()));
-        buffer.clear();
-    }
+struct alignas(64) PublishedWindow {
+    std::atomic<int> h{INF}; // Lock-free readable!
+    
+    std::mutex mtx; // ONLY protects the heavy payload below
+    int state_id = -1;
+    ParentInfo parent_info;
+    std::shared_ptr<const std::vector<short>> state_vars;
 };
-MessageQueue inboxes[NUM_THREADS];
 
-struct CONTINUE_FLAG {
-    bool found_solution;
-    int last_state_id;
-    int last_hash;
-    int forward_num;
-    int backward_num;
-    vector<int> ans_op;
-    int ans_cost;
-    CONTINUE_FLAG()
-        : found_solution(false),
-          last_state_id(-1),
-          last_hash(-1) {
-    }
-    mutex mtx;
-    bool found(int f_id, int search_type) {
-        unique_lock<mutex> lk(mtx);
-        if (!found_solution) {
-            last_state_id = f_id;
-            if (check_ans(search_type, last_state_id)) {
-                found_solution = true;
-                return true;
-            }
-        }
-        return false;
+atomic<bool> found_solution{false};
+atomic<bool> global_no_solution{false};
+mutex plan_mutex;
+vector<int> plan;
+int plan_cost = 0;
+bool check_ans(int goal_id, int &ans_cost, vector<int> &ans_op) {
+    int forward_num = 0;
+    
+    // We start from the goal and work backwards to the root
+    int current_id = goal_id;
+    while (true) {
+        ParentInfo p = close_table.get_parent_info(current_id);
+
+        //If gen_op is -1, we've reached the root/initial state
+        if (p.gen_op == -1) break;
+
+        // Record the operator and cost
+        ans_cost += action_cost[p.gen_op];
+        ans_op.push_back(p.gen_op);
+
+        current_id = p.id;
+        ++forward_num;
     }
 
-    bool operator()() {
-        unique_lock<mutex> lk(mtx);
-        return found_solution;
-    }
-
-    bool check_ans(int search_type, int goal_id) {
-        ans_cost = 0;
-        ans_op.clear();
-        forward_num = 0;
-        
-        // We start from the goal and work backwards to the root
-        int current_id = goal_id;
-        // int current_hash = goal_hash;
-
-        if (search_type == 0) {
-            while (true) {
-                // 1. Determine which shard the current state belongs to
-                ParentInfo p = state_table.get_parent_info(current_id);
-
-                // 3. If gen_op is -1, we've reached the root/initial state
-                if (p.gen_op == -1) break;
-
-                // 4. Record the operator and cost
-                ans_cost += action_cost[p.gen_op];
-                ans_op.push_back(p.gen_op);
-
-                // 5. Move to the parent
-                // ParentInfo stores the parent's hash and parent's ID
-                current_id = p.id;
-                // current_hash = p.hash;
-                
-                ++forward_num;
-            }
-
-            // The path was found backwards (Goal -> Root), so reverse it
-            std::reverse(ans_op.begin(), ans_op.end());
-            
-            // Final validation logic
-            return ans_check(ans_op);
-        }
-        
+    std::reverse(ans_op.begin(), ans_op.end());
+    return ans_check(ans_op);
+    
+}
+bool Found(int goal_id) {
+    vector<int> _plan;
+    int _cost = 0;
+    if (found_solution.load(std::memory_order_relaxed)) {
         return true;
     }
-};
-CONTINUE_FLAG flg;
-
-bool Found(int f_id, int search_type) {
-    if (flg.found(f_id, search_type)) {
+    if (check_ans(goal_id, _cost, _plan)) {
+        lock_guard<mutex> lk(plan_mutex);
+        plan.clear();
+        plan.insert(plan.end(), _plan.begin(), _plan.end());
+        plan_cost = _cost;
+        found_solution.store(true, std::memory_order_relaxed);
         return true;
     }
     return false;
 }
 
-std::atomic<bool> global_no_solution{false};
 std::atomic<uint64_t> expanded_states{0};
 std::atomic<uint64_t> generated_states{0};
 std::atomic<uint64_t> evaluated_states{0};
-std::atomic<uint64_t> h_cache_hits{0};
+
 void Search(const int thread_id) {
     INIT_THREAD_LOGGER(thread_id);
-
+    
     OPEN_Arrays<int> openlist;
-    int next_tid = thread_id + 1;
-    std::vector<SearchMessage> local_message_buffer;
+    unordered_map<int, pair<ParentInfo, shared_ptr<const vector<short>>>> open_states;
 
+    int num_expansions_local = 0;
+    int num_generated_local = 0;
     int minimum_h = numeric_limits<int>::max();
-    while (!flg() && !global_no_solution) {
+    // bool requested[thread_id];
+
+    if (thread_id == 0) {
+        // It is necessary to start the search to pass a state to thread_id via its window---this is the only time t0 gets passed a state
+        assert(exchange_windows[0].status.load(std::memory_order_acquire) == WindowState::READY);
+            
+        openlist.push(make_pair(exchange_windows[0].h, exchange_windows[0].state_id));
+        open_states.emplace(exchange_windows[0].state_id, 
+            make_pair(exchange_windows[0].parent_info, exchange_windows[0].state_vars));
+        
+        // Reset our window to IDLE so higher threads can steal from us later
+        exchange_windows[0].status.store(WindowState::IDLE, std::memory_order_release);
+    }
+
+    while (!found_solution.load(std::memory_order_relaxed)) {
+        if (global_no_solution) { //i dont care about atomicity here
+            break;
+        }
+
         if (calculate_time() > time_limit * 0.99) {
             cout << "Time limit has been reached." << endl;
             quick_exit(23);
         }
 
-        //RD push the outgoing messages and clear the local message buffer to allow for incoming messages
-        if (next_tid < NUM_THREADS) {
-            inboxes[next_tid].push_batch(local_message_buffer);
-        }
-        local_message_buffer.clear();
-
-        //RD drain the message queue into the local buffer and then filter out messages (already open states)
-        inboxes[thread_id].drain_to(local_message_buffer);
-        // LOG("drained: ",local_message_buffer.size());
-        unsigned msg_i = 0;
-        while (msg_i < local_message_buffer.size()) {
-            if (StateStatus::thread_bit_set(thread_id, local_message_buffer[msg_i].mask)) {
-                //RD the msg_mask already marked thread_id as open, remove it (if we already have it, everyone above us already has it)
-                local_message_buffer[msg_i] = local_message_buffer.back();
-                local_message_buffer.pop_back();
-            } else {
-                //RD add thread to open list, and leave it in local_message_buffer
-                openlist.push(make_pair(local_message_buffer[msg_i].h, local_message_buffer[msg_i].state_id));
-                msg_i+=1;
-            }
-        }
-        assert(local_message_buffer.size() == msg_i);
-
         if (openlist.empty()) {
-            if (thread_id == 0) { //RD this is a super lazy 'lower bound' check on no solution existing
-                cout << "No solution." << endl;
-                global_no_solution = true;
-                return; // no solution
+            if (thread_id == 0) { // the first thread is our ground truth
+                cout << "No solution.\n";
+                global_no_solution.store(true, std::memory_order_relaxed);
+                return; 
             }
-            std::this_thread::yield();
-            continue;
+
+            int claimed_target = -1;
+            for (int target = thread_id - 1; target >= 0; --target) {
+                //Request a state from a single IDLE window
+                int expected = static_cast<int>(WindowState::IDLE); 
+                
+                if (exchange_windows[target].status.compare_exchange_strong(
+                        expected, static_cast<int>(WindowState::REQUESTED), std::memory_order_acquire)) {
+                    claimed_target = target;
+                    break;
+                }
+            }
+
+            if (claimed_target == -1) {
+                // If every window was busy, yield and try again later
+                std::this_thread::yield();
+                continue;
+            }
+
+            // Wait for the GIVER thread to pass a state to the window and set the flag
+            int current_status;
+            while ((current_status = exchange_windows[claimed_target].status.load(std::memory_order_acquire)) 
+                    == static_cast<int>(WindowState::REQUESTED)) {
+                std::this_thread::yield();
+            }
+
+            if (current_status != static_cast<int>(WindowState::READY)) {
+                assert(current_status == static_cast<int>(WindowState::REJECTED));
+                
+                exchange_windows[claimed_target].status.store(
+                    static_cast<int>(WindowState::IDLE), std::memory_order_release);
+                std::this_thread::yield();
+                continue;
+            }
+
+            openlist.push(make_pair(exchange_windows[claimed_target].h, exchange_windows[claimed_target].state_id));
+            open_states.emplace(exchange_windows[claimed_target].state_id, 
+                make_pair(exchange_windows[claimed_target].parent_info, exchange_windows[claimed_target].state_vars));
+            // Reset the window (this can maybe be done before pushing to open? reduce length of time window is claimed)
+            exchange_windows[claimed_target].status.store(
+                static_cast<int>(WindowState::IDLE), std::memory_order_release);
+
         }
 
-        //RD select a state for expansion
         pair<int, int> now_state_h_and_id = openlist.pop();
         int now_h = now_state_h_and_id.first;
         int now_state_id = now_state_h_and_id.second;
-        optional<State> s = state_table.try_close(now_state_id, thread_id);
-        if (!s.has_value()) { // already closed by us or lower ID thread
+        auto expanding_s = open_states.at(now_state_id);
+
+        if (!close_table.try_close(now_state_id, thread_id, expanding_s.first)) {
+            open_states.erase(now_state_id);
             continue;
         }
-        ++expanded_states;
 
-        // LOG("now: ", now_state_id, ", h:", now_h);
+        // Check for work steal requests AFTER picking a state for expansion
+        if (exchange_windows[thread_id].status.load(std::memory_order_acquire) == REQUESTED) {
+            pair<int, int> p;
+            if (openlist.peek(p)) {
+                // We have work to share! Copy the 2nd best state.
+                int h_peek = p.first;
+                int id_peek = p.second;
+                auto& s_peek = open_states.at(id_peek);
+                
+                exchange_windows[thread_id].h = h_peek;
+                exchange_windows[thread_id].state_id = id_peek;
+                exchange_windows[thread_id].parent_info = s_peek.first;
+                exchange_windows[thread_id].state_vars = s_peek.second;
+                
+                // Signal the waiting thief that the data is ready to read
+                exchange_windows[thread_id].status.store(READY, std::memory_order_release);
+            } else {
+                // We don't have enough states. Signal the thief to go away.
+                exchange_windows[thread_id].status.store(REJECTED, std::memory_order_release);
+            }
+        }
+
         if (now_h < minimum_h) {
-            LOG("New minimum: ",now_h, ", expanding: ", now_state_id, ", expanded: ", expanded_states.load(), ", generated: ", generated_states.load());
+            LOG("New minimum: ",now_h, ", expanding: ", now_state_id, ", expanded: ", num_expansions_local, ", generated: ", num_generated_local, ", openlist: ", openlist.cnt);
             minimum_h = now_h;
         }
 
-        //RD goal test
-        vector<short> &state_vars = s.value().vars;
-        if (GoalCheck(state_vars)) { 
-            if (Found(now_state_id, 0)) {
+        const vector<short> &state_vars = *expanding_s.second;
+        if (GoalCheck(state_vars)) {
+            if (Found(now_state_id)) {
+                LOG("Solution Found!\n\tgoal h-value:",now_h, "\n\texpanded: ", num_expansions_local, "\n\tgenerated: ", num_generated_local, "\n\topenlist size: ", openlist.cnt);
                 return;
             }
         }
@@ -570,40 +554,42 @@ void Search(const int thread_id) {
         trie_f.search(state_vars, operatable_id);
         for (auto op_id : operatable_id) {
             auto [next_state, next_state_id] =
-                effect_f(state_vars, eff_op_f[op_id],
-                         now_state_id);  // next_state is succ(s)
-            ++generated_states;
-            
-            //RD try to open the generated state---will fail if already opened/closed by us/thread below us
-            ParentInfo parent_info { now_state_id, op_id };
-            optional<pair<uint64_t, int>> o = state_table.try_open(next_state_id, next_state, parent_info, thread_id);
-            if (!o.has_value()) {
-                continue;
-            }
-            
+            effect_f(state_vars, eff_op_f[op_id],
+            now_state_id); // next_state is succ(s)
+            generated_states.fetch_add(1, std::memory_order_relaxed);
+            num_generated_local++;
 
-            uint64_t prev_open_mask = o->first;
-            int cached_h = o->second;
-            int h;
-            if (cached_h != -1) { //RD there is a race here: two states could get -1 and so both calcualte h. should be negligible. 
-                h = cached_h;
-                h_cache_hits++;
-            } else {
-                h = H_FF(next_state, goal_pair, goal, thread_id);  // FF heuristic
-                state_table.update_h(next_state_id, h);
-                ++evaluated_states;
-            }
-            if (h == INF) {
+            if (open_states.find(next_state_id) != open_states.end()) {
                 continue;
+            }
+
+            ParentInfo parent_info { now_state_id, op_id };
+            int h = H_FF(next_state, goal_pair, goal, thread_id);
+            ++evaluated_states;
+            if (h == INF) {
+                continue;   
             }
 
             //RD add successor to open list and local buffer to be sent to me+1 thread on the next iteration
             openlist.push(make_pair(h, next_state_id));
-            assert( !StateStatus::thread_bit_set(thread_id, prev_open_mask) );
-            local_message_buffer.push_back({h, next_state_id, prev_open_mask});
+            auto var_p = make_shared<const std::vector<short>>(move(next_state));
+            open_states.emplace(next_state_id, make_pair(parent_info, var_p));
         }
+
+        open_states.erase(now_state_id);
+        expanded_states.fetch_add(1, std::memory_order_relaxed);
+        num_expansions_local++;
     }
+
+    bool found_plan = found_solution.load(std::memory_order_relaxed);
+    bool no_solution = global_no_solution.load(std::memory_order_relaxed);
+    LOG("Search Ended\n\tsolution found:", (found_plan ? "true" : "false") , 
+        "\n\tstate space exhausted: ", (no_solution ? "true" : "false"),
+        "\n\texpanded: ", num_expansions_local, 
+        "\n\tgenerated: ", num_generated_local, 
+        "\n\topenlist size: ", openlist.cnt);
 }
+
 
 int main() {
     // 入力開始 -> start inputing
@@ -650,24 +636,21 @@ int main() {
         cout << "Search stopped without finding a solution." << endl;
         return 12;
     }
-
     int start_hash = calc_hash(start);
 
-    // Define the root state
-    ParentInfo p_info{-1, -1};
-    optional<pair<uint64_t, int>> init = state_table.try_open(start_hash, start, p_info, 0);
-    if (!init.has_value()) {
-        cout << "Could not insert initial state into OPEN. This should never happen..." << endl;
-        return 12;
-    }
-    assert(init.value().first==0);
-    state_table.update_h(start_hash, start_h);
-    std::vector batch = { SearchMessage{start_h, start_hash, init.value().first} };
-    inboxes[0].push_batch(batch);
+    // Pre-load Thread 0's window with the initial state
+    exchange_windows[0].h = start_h;
+    exchange_windows[0].state_id = start_hash;
+    exchange_windows[0].parent_info = ParentInfo{-1, -1};
+    exchange_windows[0].state_vars = std::make_shared<const std::vector<short>>(start);
+
+    // Force the state machine directly to READY
+    exchange_windows[0].status.store(WindowState::READY, std::memory_order_release);
     
     double search_start_time = calculate_time();
     debug_2(search_start_time, start_h);
 
+    // for(int i=0; i<NUM_THREADS; ++i) display_window[i].store(INF_H);
     // thread
     vector<thread> threads;
     for (int i = 0; i < NUM_THREADS; i++) {
@@ -680,14 +663,14 @@ int main() {
     double search_end_time = calculate_time();
     double search_time = search_end_time - search_start_time;
 
-    if (!flg.found_solution) {
+    if (!found_solution.load(std::memory_order_relaxed)) {
         cout << "Search stopped without finding a solution." << endl;
         return 12;
     }
 
     // 標準出力 -> standard output
-    for (int i = 0; i < (int)flg.ans_op.size(); i++) {
-        cout << op_name[flg.ans_op[i]] << endl;
+    for (int i = 0; i < (int)plan.size(); i++) {
+        cout << op_name[plan[i]] << endl;
     }
     cout << endl;
 
@@ -696,9 +679,9 @@ int main() {
     double expansion_rate = (double)expanded_states.load() / search_time;
 
     cout << "Solution found." << endl;
-    cout << "Plan cost: " << flg.ans_op.size() << endl;
+    cout << "Plan cost: " << plan.size() << endl;
     cout << "Expanded " << expanded_states.load() << " state(s)." << endl;
-    cout << "Evaluated " << evaluated_states.load() << " state(s). Cache hits: " << h_cache_hits.load() << endl;
+    cout << "Evaluated " << evaluated_states.load() << " state(s)." << endl;
     cout << "Generated " << generated_states.load() << " state(s)." << endl;
     cout << "Expansion rate: " << expansion_rate << endl;
     cout << "Search time: " << search_time << "s" << endl;
@@ -1053,12 +1036,12 @@ int input() {
 void write_file(const string& filename) {
     ofstream writing_file;
     writing_file.open(filename, ios::out);
-    for (int i = 0; i < (int)flg.ans_op.size(); i++) {
+    for (int i = 0; i < (int)plan.size(); i++) {
         writing_file << "(";
-        writing_file << op_name[flg.ans_op[i]];
+        writing_file << op_name[plan[i]];
         writing_file << ")" << endl;
     }
-    writing_file << "; cost = " << flg.ans_cost;
+    writing_file << "; cost = " << plan_cost;
     if (metric == 0)
         writing_file << " (unit cost)" << endl;
     else
