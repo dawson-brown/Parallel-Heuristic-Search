@@ -1,1 +1,1 @@
-g++ -std=c++17 -DNDEBUG -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Werror -O3 "MonoKPGBFS.cc" -pthread -o program
+g++ -std=c++17 -DNDEBUG -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Werror -O3 "MonoKPGBFS.cc" -pthread -o MonoKPGBFS

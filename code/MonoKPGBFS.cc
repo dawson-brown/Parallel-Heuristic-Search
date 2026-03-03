@@ -38,10 +38,11 @@
 
 using namespace std;
 
-#define NUM_THREADS 5  // if thread_num=1 GBFS
 #define  NUM_SHARDS 8192
 
-const double time_limit = 60 * 5;
+constexpr int MAX_THREADS = 64; // 1 for GBFS
+int num_threads = 1;      // Default to 1
+double time_limit = 10; // Default to 5 minutes
 const int INF = 1 << 30;
 timespec start_time;
 
@@ -180,50 +181,58 @@ struct State {
     State(int _closer, ParentInfo _parent)
         : closer(_closer), parent(_parent) {}
 };
-class TimedSharedMutex {
-public:
-    /* exclusive (write) lock ------------------------------------------------*/
-    void lock() {                         // like std::unique_lock
-        auto t0 = std::chrono::steady_clock::now();
-        mtx_.lock();                     // block until we own it
-        auto dt = std::chrono::steady_clock::now() - t0;
-        excl_wait_ns_.fetch_add(
-            std::chrono::duration_cast<std::chrono::nanoseconds>(dt).count(),
-            std::memory_order_relaxed);
-    }
-    void unlock() noexcept { mtx_.unlock(); }
+// class TimedSharedMutex {
+// public:
+//     /* exclusive (write) lock ------------------------------------------------*/
+//     void lock() {                         // like std::unique_lock
+//         auto t0 = std::chrono::steady_clock::now();
+//         mtx_.lock();                     // block until we own it
+//         auto dt = std::chrono::steady_clock::now() - t0;
+//         excl_wait_ns_.fetch_add(
+//             std::chrono::duration_cast<std::chrono::nanoseconds>(dt).count(),
+//             std::memory_order_relaxed);
+//         excl_lock_count_.fetch_add(1, std::memory_order_relaxed);
+//     }
+//     void unlock() noexcept { mtx_.unlock(); }
 
-    /* shared (read) lock ----------------------------------------------------*/
-    void lock_shared() {
-        auto t0 = std::chrono::steady_clock::now();
-        mtx_.lock_shared();
-        auto dt = std::chrono::steady_clock::now() - t0;
-        shared_wait_ns_.fetch_add(
-            std::chrono::duration_cast<std::chrono::nanoseconds>(dt).count(),
-            std::memory_order_relaxed);
-    }
-    void unlock_shared() noexcept { mtx_.unlock_shared(); }
+//     /* shared (read) lock ----------------------------------------------------*/
+//     void lock_shared() {
+//         auto t0 = std::chrono::steady_clock::now();
+//         mtx_.lock_shared();
+//         auto dt = std::chrono::steady_clock::now() - t0;
+//         shared_wait_ns_.fetch_add(
+//             std::chrono::duration_cast<std::chrono::nanoseconds>(dt).count(),
+//             std::memory_order_relaxed);
+//         shared_lock_count_.fetch_add(1, std::memory_order_relaxed);
+//     }
+//     void unlock_shared() noexcept { mtx_.unlock_shared(); }
 
-    /* statistics ------------------------------------------------------------*/
-    std::uint64_t exclusive_wait_ns() const noexcept {
-        return excl_wait_ns_.load(std::memory_order_relaxed);
-    }
-    std::uint64_t shared_wait_ns() const noexcept {
-        return shared_wait_ns_.load(std::memory_order_relaxed);
-    }
+//     std::uint64_t exclusive_lock_count() const noexcept { return excl_lock_count_.load(std::memory_order_relaxed); }
+//     std::uint64_t shared_lock_count() const noexcept { return shared_lock_count_.load(std::memory_order_relaxed); }
 
-private:
-    std::shared_mutex mtx_;
-    std::atomic<std::uint64_t> excl_wait_ns_{0};
-    std::atomic<std::uint64_t> shared_wait_ns_{0};
-};
-using timed_unique_lock   = std::unique_lock<TimedSharedMutex>;
-using timed_shared_lock   = std::shared_lock<TimedSharedMutex>;
+//     /* statistics ------------------------------------------------------------*/
+//     std::uint64_t exclusive_wait_ns() const noexcept {
+//         return excl_wait_ns_.load(std::memory_order_relaxed);
+//     }
+//     std::uint64_t shared_wait_ns() const noexcept {
+//         return shared_wait_ns_.load(std::memory_order_relaxed);
+//     }
+
+// private:
+//     std::shared_mutex mtx_;
+//     std::atomic<std::uint64_t> excl_wait_ns_{0};
+//     std::atomic<std::uint64_t> shared_wait_ns_{0};
+//     std::atomic<std::uint64_t> excl_lock_count_{0};
+//     std::atomic<std::uint64_t> shared_lock_count_{0};
+// };
+// using timed_unique_lock   = std::unique_lock<TimedSharedMutex>;
+// using timed_shared_lock   = std::shared_lock<TimedSharedMutex>;
 struct alignas(64) Shard { //RD aligned to prevent false sharing
     unordered_map<int, int> id_to_index;
     
     vector<State> states;
-    TimedSharedMutex states_mtx;
+    // TimedSharedMutex states_mtx;
+    shared_mutex states_mtx;
 
     // This assumes the caller ALREADY holds a lock (shared or unique)
     int find_index(int state_id) const {
@@ -233,9 +242,8 @@ struct alignas(64) Shard { //RD aligned to prevent false sharing
     }
 
     bool try_close(int state_id, int thread_id, ParentInfo &parent) {
-        // lock_guard<shared_mutex> lk(mtx);
-        timed_unique_lock lk(states_mtx); 
-
+        lock_guard<shared_mutex> lk(states_mtx); 
+        // timed_unique_lock lk(states_mtx);
         int index = find_index(state_id);
         if (index == -1) {
             index = (int)states.size();
@@ -252,9 +260,17 @@ struct alignas(64) Shard { //RD aligned to prevent false sharing
         return true;
     }
 
+    bool is_closed(int state_id, int thread_id) {
+        shared_lock<shared_mutex> lk(states_mtx); 
+        // timed_shared_lock lk(states_mtx);
+        int index = find_index(state_id);
+        if (index == -1) return false;
+        return states[index].closer <= thread_id;
+    }
+
     ParentInfo get_parent_info(int state_id) {
-        // shared_lock<shared_mutex> lk(mtx);
-        timed_shared_lock lk(states_mtx);
+        shared_lock<shared_mutex> lk(states_mtx);
+        // timed_shared_lock lk(states_mtx);
         int index = find_index(state_id);
         assert(index!=-1);
         return states[index].parent;
@@ -266,6 +282,10 @@ struct ClosedTable {
 
     ClosedTable() {}
 
+    bool is_closed(int state_id, int thread_id) {
+        int shard = id_to_shard(state_id);
+        return table[shard].is_closed(state_id, thread_id);
+    }
 
     bool try_close(int state_id, int thread_id, ParentInfo parent) {
         int shard = id_to_shard(state_id);
@@ -285,10 +305,12 @@ ClosedTable close_table;
 
 template <typename T>
 struct OPEN_Arrays {
-    vector<queue<T>> Heap; //RD queue means fifo tie-breaking
+    vector<deque<T>> Heap; //RD queue means fifo tie-breaking
     int best;
     int cnt;
-    OPEN_Arrays() : best(INF), cnt(0) {
+    int thread_id;
+    uint32_t steal_cursor = 0, h_cursor = 0; // this is for peek, so it can perform a round robin.
+    OPEN_Arrays(int _thread_id) : best(INF), cnt(0), thread_id(_thread_id) {
     }
 
     void push(const pair<int, T> data) {
@@ -302,33 +324,62 @@ struct OPEN_Arrays {
         if (key >= (int)Heap.size()) {
             Heap.resize(key + 1);
         }
-        Heap[key].push(value);
+        Heap[key].push_back(value);
     }
 
     pair<int, T> pop() {
         while (Heap[best].empty()) ++best;
         pair<int, T> data = make_pair(best, Heap[best].front());
         cnt--;
-        Heap[best].pop();
+        Heap[best].pop_front();
         return data;
     }
 
     // this will peek a state that has the second best h-value
     bool peek(pair<int, T>& out_data) {
-        // We handle the rejection internally now!
+        if (cnt < 2) return false;
+
         while (Heap[best].empty()) ++best;
-        if (cnt == Heap[best].empty()) return false; // only the best level has elements
 
-        // if we dont return above, then there must be another state with a higher h value
-        assert(cnt - Heap[best].size() > 0);
+        // 1. Step the h_cursor DOWNWARDS to diversify the depth (highest h to lowest h)
+        bool found_bucket = false;
+        size_t target_h = 0;
+        
+        for (size_t i = 0; i < Heap.size(); ++i) {
+            // Safely decrement and wrap around
+            if (h_cursor == 0) {
+                h_cursor = (uint32_t) Heap.size() - 1;
+            } else {
+                h_cursor--;
+            }
 
-        // If we made it here, there must exist a second-best h-value, so no need to check.
-        int second_best = best + 1;
-        while (Heap[second_best].empty()) {
-            ++second_best;
+            if (Heap[h_cursor].empty()) {
+                continue;
+            }
+
+            if ((int)h_cursor == best && Heap[h_cursor].size() == 1) {
+                continue;
+            }
+            
+            target_h = h_cursor;
+            found_bucket = true;
+            break;
         }
 
-        out_data = make_pair(second_best, Heap[second_best].back()); // choose .back() so re-expansions are less likely
+        if (!found_bucket) return false;
+
+        size_t available = Heap[target_h].size();
+        
+        if ((int)target_h == best) {
+            available -= 1; // Protect the front()
+            size_t offset = steal_cursor % available;
+            out_data = make_pair(target_h, Heap[target_h][1 + offset]);
+        } else {
+            size_t offset = steal_cursor % available;
+            out_data = make_pair(target_h, Heap[target_h][offset]);
+        }
+
+        steal_cursor++;
         return true;
     }
 
@@ -360,7 +411,7 @@ struct alignas(64) ExchangeWindow {
     std::shared_ptr<const std::vector<short>> state_vars;
 };
 const int INF_H = std::numeric_limits<int>::max();
-ExchangeWindow exchange_windows[NUM_THREADS];
+ExchangeWindow exchange_windows[MAX_THREADS];
 
 
 struct alignas(64) PublishedWindow {
@@ -422,18 +473,20 @@ std::atomic<uint64_t> generated_states{0};
 std::atomic<uint64_t> evaluated_states{0};
 
 void Search(const int thread_id) {
-    INIT_THREAD_LOGGER(thread_id);
+    // INIT_THREAD_LOGGER(thread_id);
+    // LOG("Starting...");
     
-    OPEN_Arrays<int> openlist;
+    OPEN_Arrays<int> openlist(thread_id);
     unordered_map<int, pair<ParentInfo, shared_ptr<const vector<short>>>> open_states;
 
     int num_expansions_local = 0;
     int num_generated_local = 0;
-    int minimum_h = numeric_limits<int>::max();
+    // int minimum_h = numeric_limits<int>::max();
+    int next_steal_target = thread_id > 0 ? thread_id-1 : 0; 
     // bool requested[thread_id];
 
     if (thread_id == 0) {
-        // It is necessary to start the search to pass a state to thread_id via its window---this is the only time t0 gets passed a state
+        // It is necessary to start the search to pass a state to thread 0 via its window---this is the only time t0 gets passed a state
         assert(exchange_windows[0].status.load(std::memory_order_acquire) == WindowState::READY);
             
         openlist.push(make_pair(exchange_windows[0].h, exchange_windows[0].state_id));
@@ -461,21 +514,11 @@ void Search(const int thread_id) {
                 return; 
             }
 
-            int claimed_target = -1;
-            for (int target = thread_id - 1; target >= 0; --target) {
-                //Request a state from a single IDLE window
-                int expected = static_cast<int>(WindowState::IDLE); 
-                
-                if (exchange_windows[target].status.compare_exchange_strong(
-                        expected, static_cast<int>(WindowState::REQUESTED), std::memory_order_acquire)) {
-                    claimed_target = target;
-                    break;
-                }
-            }
-
-            if (claimed_target == -1) {
-                // If every window was busy, yield and try again later
-                std::this_thread::yield();
+            int claimed_target = next_steal_target;
+            next_steal_target = (next_steal_target - 1 + thread_id) % thread_id;
+            int expected = static_cast<int>(WindowState::IDLE); 
+            if (!exchange_windows[claimed_target].status.compare_exchange_strong(
+                    expected, static_cast<int>(WindowState::REQUESTED), std::memory_order_acquire)) {
                 continue;
             }
 
@@ -483,7 +526,20 @@ void Search(const int thread_id) {
             int current_status;
             while ((current_status = exchange_windows[claimed_target].status.load(std::memory_order_acquire)) 
                     == static_cast<int>(WindowState::REQUESTED)) {
+
+                if (found_solution.load(std::memory_order_relaxed) || global_no_solution.load(std::memory_order_relaxed)) {
+                    // Clean up our claim on the window just to be safe
+                    break; 
+                }
+
                 std::this_thread::yield();
+            }
+
+            if (exchange_windows[claimed_target].status.load(std::memory_order_acquire) == static_cast<int>(WindowState::REQUESTED)) {
+                //if still set to requested, then we must have broken the above loop due to found_solution or no solution
+                exchange_windows[claimed_target].status.store(
+                        static_cast<int>(WindowState::IDLE), std::memory_order_release);
+                break; 
             }
 
             if (current_status != static_cast<int>(WindowState::READY)) {
@@ -491,13 +547,20 @@ void Search(const int thread_id) {
                 
                 exchange_windows[claimed_target].status.store(
                     static_cast<int>(WindowState::IDLE), std::memory_order_release);
-                std::this_thread::yield();
                 continue;
             }
 
+            if (close_table.is_closed(exchange_windows[claimed_target].state_id, thread_id)) {
+                exchange_windows[claimed_target].status.store(
+                    static_cast<int>(WindowState::IDLE), std::memory_order_release);
+                continue;
+            }
+
+            // LOG("OPEN empty! Grabbed state ", exchange_windows[claimed_target].state_id, " from thread ", claimed_target);
             openlist.push(make_pair(exchange_windows[claimed_target].h, exchange_windows[claimed_target].state_id));
             open_states.emplace(exchange_windows[claimed_target].state_id, 
                 make_pair(exchange_windows[claimed_target].parent_info, exchange_windows[claimed_target].state_vars));
+            
             // Reset the window (this can maybe be done before pushing to open? reduce length of time window is claimed)
             exchange_windows[claimed_target].status.store(
                 static_cast<int>(WindowState::IDLE), std::memory_order_release);
@@ -505,19 +568,24 @@ void Search(const int thread_id) {
         }
 
         pair<int, int> now_state_h_and_id = openlist.pop();
-        int now_h = now_state_h_and_id.first;
+        // int now_h = now_state_h_and_id.first;
         int now_state_id = now_state_h_and_id.second;
         auto expanding_s = open_states.at(now_state_id);
 
+        // LOG("expanding s ", now_state_id);
         if (!close_table.try_close(now_state_id, thread_id, expanding_s.first)) {
+            // LOG("Selected state already closed. Skipping. Open list: ", openlist.cnt);
             open_states.erase(now_state_id);
             continue;
         }
 
+        // LOG("expanding s ", now_state_id);
+        // LOG("checking window ");
         // Check for work steal requests AFTER picking a state for expansion
         if (exchange_windows[thread_id].status.load(std::memory_order_acquire) == REQUESTED) {
             pair<int, int> p;
             if (openlist.peek(p)) {
+                // LOG("peeked state: ", p.second);
                 // We have work to share! Copy the 2nd best state.
                 int h_peek = p.first;
                 int id_peek = p.second;
@@ -535,20 +603,24 @@ void Search(const int thread_id) {
                 exchange_windows[thread_id].status.store(REJECTED, std::memory_order_release);
             }
         }
+        // LOG("window checked");
 
-        if (now_h < minimum_h) {
-            LOG("New minimum: ",now_h, ", expanding: ", now_state_id, ", expanded: ", num_expansions_local, ", generated: ", num_generated_local, ", openlist: ", openlist.cnt);
-            minimum_h = now_h;
-        }
+        // if (now_h < minimum_h) {
+        //     LOG("New minimum: ",now_h, ", expanding: ", now_state_id, ", expanded: ", num_expansions_local, ", generated: ", num_generated_local, ", openlist: ", openlist.cnt);
+        //     minimum_h = now_h;
+        // }
 
         const vector<short> &state_vars = *expanding_s.second;
         if (GoalCheck(state_vars)) {
             if (Found(now_state_id)) {
-                LOG("Solution Found!\n\tgoal h-value:",now_h, "\n\texpanded: ", num_expansions_local, "\n\tgenerated: ", num_generated_local, "\n\topenlist size: ", openlist.cnt);
+                // LOG("Solution Found!\n\tgoal h-value:",now_h, "\n\texpanded: ", num_expansions_local, "\n\tgenerated: ", num_generated_local, "\n\topenlist size: ", openlist.cnt);
                 return;
             }
         }
 
+        // if (num_expansions_local == 50) {
+        //     break;
+        // }
         //RD Expansion of s
         vector<int> operatable_id;
         trie_f.search(state_vars, operatable_id);
@@ -560,6 +632,10 @@ void Search(const int thread_id) {
             num_generated_local++;
 
             if (open_states.find(next_state_id) != open_states.end()) {
+                continue;
+            }
+            
+            if (close_table.is_closed(next_state_id, thread_id)) {
                 continue;
             }
 
@@ -581,17 +657,67 @@ void Search(const int thread_id) {
         num_expansions_local++;
     }
 
-    bool found_plan = found_solution.load(std::memory_order_relaxed);
-    bool no_solution = global_no_solution.load(std::memory_order_relaxed);
-    LOG("Search Ended\n\tsolution found:", (found_plan ? "true" : "false") , 
-        "\n\tstate space exhausted: ", (no_solution ? "true" : "false"),
-        "\n\texpanded: ", num_expansions_local, 
-        "\n\tgenerated: ", num_generated_local, 
-        "\n\topenlist size: ", openlist.cnt);
+    // bool found_plan = found_solution.load(std::memory_order_relaxed);
+    // bool no_solution = global_no_solution.load(std::memory_order_relaxed);
+    // LOG("Search Ended\n\tsolution found:", (found_plan ? "true" : "false") , 
+    //     "\n\tstate space exhausted: ", (no_solution ? "true" : "false"),
+    //     "\n\texpanded: ", num_expansions_local, 
+    //     "\n\tgenerated: ", num_generated_local, 
+    //     "\n\topenlist size: ", openlist.cnt);
 }
 
+void print_help(const char* prog_name) {
+    std::cerr << "\nUsage: " << prog_name << " -t <threads> -time <seconds> < <sas_file>\n\n"
+              << "Mandatory Arguments:\n"
+              << "  -t <int>       Number of threads to use (1 to " << MAX_THREADS << ")\n"
+              << "  -time <float>  Time limit for the search in seconds\n\n"
+              << "Optional:\n"
+              << "  -h, --help     Show this help message and exit\n\n"
+              << "Example:\n"
+              << "  " << prog_name << " -t 8 -time 300.0 < output.sas\n\n";
+}
 
-int main() {
+int main(/*int argc, char* argv[]*/) {
+    // Basic argument parsing
+    // if (argc == 1) {
+    //     print_help(argv[0]);
+    //     return 1;
+    // }
+
+    // for (int i = 1; i < argc; ++i) {
+    //     std::string arg = argv[i];
+        
+    //     if (arg == "-h" || arg == "--help") {
+    //         print_help(argv[0]);
+    //         return 0; // Exit cleanly if they just wanted help
+    //     } else if (arg == "-t" && i + 1 < argc) {
+    //         num_threads = std::stoi(argv[++i]);
+    //     } else if (arg == "-time" && i + 1 < argc) {
+    //         time_limit = std::stod(argv[++i]);
+    //     } else {
+    //         std::cerr << "Error: Unknown or incomplete argument '" << arg << "'\n";
+    //         print_help(argv[0]);
+    //         return 1;
+    //     }
+    // }
+
+    // // 3. Verify mandatory arguments were actually provided
+    // if (num_threads == -1 || time_limit == -1.0) {
+    //     std::cerr << "Error: Both -t and -time are strictly required.\n";
+    //     print_help(argv[0]);
+    //     return 1;
+    // }
+
+    // // 4. Validate the bounds
+    // if (num_threads > MAX_THREADS || num_threads < 1) {
+    //     std::cerr << "Error: Thread count must be between 1 and " << MAX_THREADS << ".\n";
+    //     return 1;
+    // }
+    // if (time_limit <= 0.0) {
+    //     std::cerr << "Error: Time limit must be greater than 0.\n";
+    //     return 1;
+    // }
+
     // 入力開始 -> start inputing
     clock_gettime(CLOCK_REALTIME, &start_time);
 
@@ -614,10 +740,10 @@ int main() {
             g_to_a[a][b].push_back(i);
         }
     }
-    dp_g.resize(NUM_THREADS);
-    best_supporter_function.resize(NUM_THREADS);
-    close_ff.resize(NUM_THREADS);
-    for (int i = 0; i < NUM_THREADS; i++) {
+    dp_g.resize(num_threads);
+    best_supporter_function.resize(num_threads);
+    close_ff.resize(num_threads);
+    for (int i = 0; i < num_threads; i++) {
         dp_g[i].resize(number_of_finite_domain_vars);
         best_supporter_function[i].resize(number_of_finite_domain_vars);
         close_ff[i].resize(number_of_finite_domain_vars);
@@ -648,12 +774,12 @@ int main() {
     exchange_windows[0].status.store(WindowState::READY, std::memory_order_release);
     
     double search_start_time = calculate_time();
-    debug_2(search_start_time, start_h);
+    // debug_2(search_start_time, start_h);
 
     // for(int i=0; i<NUM_THREADS; ++i) display_window[i].store(INF_H);
     // thread
     vector<thread> threads;
-    for (int i = 0; i < NUM_THREADS; i++) {
+    for (int i = 0; i < num_threads; i++) {
         threads.push_back(thread(Search, i));
     }
     for (thread& th : threads) {
@@ -686,6 +812,45 @@ int main() {
     cout << "Expansion rate: " << expansion_rate << endl;
     cout << "Search time: " << search_time << "s" << endl;
     cout << "Total time: " << calculate_time() << "s" << endl;
+
+    // double total_exclusive_wait_s = 0;
+    // double total_shared_wait_s = 0;
+    // uint64_t total_exclusive_locks = 0;
+    // uint64_t total_shared_locks = 0;
+
+    // for (int k = 0; k < NUM_SHARDS; k++) {
+    //     // Fetch raw times and counts
+    //     uint64_t excl_ns = close_table.table[k].states_mtx.exclusive_wait_ns();
+    //     uint64_t shared_ns = close_table.table[k].states_mtx.shared_wait_ns();
+    //     uint64_t excl_count = close_table.table[k].states_mtx.exclusive_lock_count();
+    //     uint64_t shared_count = close_table.table[k].states_mtx.shared_lock_count();
+
+    //     // Accumulate totals
+    //     total_exclusive_wait_s += (double)excl_ns / 1e9;
+    //     total_shared_wait_s += (double)shared_ns / 1e9;
+    //     total_exclusive_locks += excl_count;
+    //     total_shared_locks += shared_count;
+
+    // }
+
+    // // Calculate Global Averages per Acquisition
+    // // Note: We protect against division-by-zero if no locks were ever acquired
+    // double global_avg_excl_wait_us = total_exclusive_locks > 0 
+    //     ? (total_exclusive_wait_s * 1e6) / (double)total_exclusive_locks : 0;
+        
+    // double global_avg_shared_wait_us = total_shared_locks > 0 
+    //     ? (total_shared_wait_s * 1e6) / (double)total_shared_locks : 0;
+
+    // // Output the Detailed Summary
+    // cout << "\n--- Lock Acquisition Summary ---\n";
+    // cout << "Total Write (Exclusive) Locks Acquired: " << total_exclusive_locks << "\n";
+    // cout << "Total Read (Shared) Locks Acquired:     " << total_shared_locks << "\n";
+    // cout << "Total Time Waiting for Writes:          " << total_exclusive_wait_s << " s\n";
+    // cout << "Total Time Waiting for Reads:           " << total_shared_wait_s << " s\n";
+    // cout << "---------------------------------------\n";
+    // cout << "Avg Wait per Write Lock:                " << global_avg_excl_wait_us << " µs\n";
+    // cout << "Avg Wait per Read Lock:                 " << global_avg_shared_wait_us << " µs\n";
+
     return 0;
 }
 
@@ -773,7 +938,7 @@ int H_FF(const vector<short>& forward_state,
     vector<int> cnt_a(op);
     for (int i = 0; i < op; i++) cnt_a[i] = (int)pre_op_pairs[i].size();
 
-    OPEN_Arrays<pair<int, int>> q;
+    OPEN_Arrays<pair<int, int>> q(0);
     vector<pair<int, int>> undo_dp_g;
     vector<pair<int, int>> undo_best_supporter_function;
     vector<pair<int, int>> undo_close_ff;
