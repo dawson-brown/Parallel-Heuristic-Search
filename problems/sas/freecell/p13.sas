@@ -1,0 +1,49479 @@
+begin_version
+3
+end_version
+begin_metric
+0
+end_metric
+94
+begin_variable
+var0
+-1
+2
+Atom home(c0)
+NegatedAtom home(c0)
+end_variable
+begin_variable
+var1
+-1
+2
+Atom home(s0)
+NegatedAtom home(s0)
+end_variable
+begin_variable
+var2
+-1
+2
+Atom home(h0)
+NegatedAtom home(h0)
+end_variable
+begin_variable
+var3
+-1
+2
+Atom home(d0)
+NegatedAtom home(d0)
+end_variable
+begin_variable
+var4
+-1
+2
+Atom bottomcol(d11)
+NegatedAtom bottomcol(d11)
+end_variable
+begin_variable
+var5
+-1
+2
+Atom bottomcol(ca)
+NegatedAtom bottomcol(ca)
+end_variable
+begin_variable
+var6
+-1
+5
+Atom clear(ca)
+Atom home(ca)
+Atom incell(ca)
+Atom on(d3, ca)
+<none of those>
+end_variable
+begin_variable
+var7
+-1
+2
+Atom bottomcol(sa)
+NegatedAtom bottomcol(sa)
+end_variable
+begin_variable
+var8
+-1
+5
+Atom clear(sa)
+Atom home(sa)
+Atom incell(sa)
+Atom on(h3, sa)
+<none of those>
+end_variable
+begin_variable
+var9
+-1
+2
+Atom bottomcol(ha)
+NegatedAtom bottomcol(ha)
+end_variable
+begin_variable
+var10
+-1
+5
+Atom clear(ha)
+Atom home(ha)
+Atom incell(ha)
+Atom on(c11, ha)
+<none of those>
+end_variable
+begin_variable
+var11
+-1
+2
+Atom bottomcol(da)
+NegatedAtom bottomcol(da)
+end_variable
+begin_variable
+var12
+-1
+5
+Atom clear(da)
+Atom home(da)
+Atom incell(da)
+Atom on(s9, da)
+<none of those>
+end_variable
+begin_variable
+var13
+-1
+2
+Atom bottomcol(c11)
+NegatedAtom bottomcol(c11)
+end_variable
+begin_variable
+var14
+-1
+2
+Atom bottomcol(h11)
+NegatedAtom bottomcol(h11)
+end_variable
+begin_variable
+var15
+-1
+2
+Atom bottomcol(s11)
+NegatedAtom bottomcol(s11)
+end_variable
+begin_variable
+var16
+-1
+2
+Atom clear(c2)
+NegatedAtom clear(c2)
+end_variable
+begin_variable
+var17
+-1
+5
+Atom clear(d2)
+Atom home(d2)
+Atom incell(d2)
+Atom on(h9, d2)
+<none of those>
+end_variable
+begin_variable
+var18
+-1
+2
+Atom bottomcol(d2)
+NegatedAtom bottomcol(d2)
+end_variable
+begin_variable
+var19
+-1
+5
+Atom clear(s2)
+Atom home(s2)
+Atom incell(s2)
+Atom on(c9, s2)
+<none of those>
+end_variable
+begin_variable
+var20
+-1
+2
+Atom bottomcol(s2)
+NegatedAtom bottomcol(s2)
+end_variable
+begin_variable
+var21
+-1
+5
+Atom clear(h2)
+Atom home(h2)
+Atom incell(h2)
+Atom on(d10, h2)
+<none of those>
+end_variable
+begin_variable
+var22
+-1
+2
+Atom bottomcol(h2)
+NegatedAtom bottomcol(h2)
+end_variable
+begin_variable
+var23
+-1
+4
+Atom bottomcol(c2)
+Atom home(c2)
+Atom incell(c2)
+<none of those>
+end_variable
+begin_variable
+var24
+-1
+2
+Atom bottomcol(s3)
+NegatedAtom bottomcol(s3)
+end_variable
+begin_variable
+var25
+-1
+7
+Atom clear(s3)
+Atom home(s3)
+Atom incell(s3)
+Atom on(d2, s3)
+Atom on(d9, s3)
+Atom on(h2, s3)
+<none of those>
+end_variable
+begin_variable
+var26
+-1
+2
+Atom bottomcol(s4)
+NegatedAtom bottomcol(s4)
+end_variable
+begin_variable
+var27
+-1
+7
+Atom clear(h3)
+Atom home(h3)
+Atom incell(h3)
+Atom on(c2, h3)
+Atom on(da, h3)
+Atom on(s2, h3)
+<none of those>
+end_variable
+begin_variable
+var28
+-1
+2
+Atom bottomcol(h3)
+NegatedAtom bottomcol(h3)
+end_variable
+begin_variable
+var29
+-1
+7
+Atom clear(s4)
+Atom home(s4)
+Atom incell(s4)
+Atom on(ca, s4)
+Atom on(d3, s4)
+Atom on(h3, s4)
+<none of those>
+end_variable
+begin_variable
+var30
+-1
+2
+Atom bottomcol(d3)
+NegatedAtom bottomcol(d3)
+end_variable
+begin_variable
+var31
+-1
+7
+Atom clear(d3)
+Atom home(d3)
+Atom incell(d3)
+Atom on(c2, d3)
+Atom on(h7, d3)
+Atom on(s2, d3)
+<none of those>
+end_variable
+begin_variable
+var32
+-1
+7
+Atom clear(c4)
+Atom home(c4)
+Atom incell(c4)
+Atom on(c2, c4)
+Atom on(d3, c4)
+Atom on(h3, c4)
+<none of those>
+end_variable
+begin_variable
+var33
+-1
+2
+Atom bottomcol(c4)
+NegatedAtom bottomcol(c4)
+end_variable
+begin_variable
+var34
+-1
+7
+Atom clear(c3)
+Atom home(c3)
+Atom incell(c3)
+Atom on(d2, c3)
+Atom on(h2, c3)
+Atom on(s6, c3)
+<none of those>
+end_variable
+begin_variable
+var35
+-1
+2
+Atom bottomcol(c3)
+NegatedAtom bottomcol(c3)
+end_variable
+begin_variable
+var36
+-1
+6
+Atom clear(h4)
+Atom home(h4)
+Atom incell(h4)
+Atom on(c3, h4)
+Atom on(s3, h4)
+<none of those>
+end_variable
+begin_variable
+var37
+-1
+2
+Atom bottomcol(h4)
+NegatedAtom bottomcol(h4)
+end_variable
+begin_variable
+var38
+-1
+7
+Atom clear(h5)
+Atom home(h5)
+Atom incell(h5)
+Atom on(c4, h5)
+Atom on(h2, h5)
+Atom on(s4, h5)
+<none of those>
+end_variable
+begin_variable
+var39
+-1
+2
+Atom bottomcol(h5)
+NegatedAtom bottomcol(h5)
+end_variable
+begin_variable
+var40
+-1
+7
+Atom clear(d5)
+Atom home(d5)
+Atom incell(d5)
+Atom on(c3, d5)
+Atom on(c4, d5)
+Atom on(s4, d5)
+<none of those>
+end_variable
+begin_variable
+var41
+-1
+2
+Atom bottomcol(d5)
+NegatedAtom bottomcol(d5)
+end_variable
+begin_variable
+var42
+-1
+7
+Atom clear(d4)
+Atom home(d4)
+Atom incell(d4)
+Atom on(c3, d4)
+Atom on(d6, d4)
+Atom on(s3, d4)
+<none of those>
+end_variable
+begin_variable
+var43
+-1
+2
+Atom bottomcol(d4)
+NegatedAtom bottomcol(d4)
+end_variable
+begin_variable
+var44
+-1
+7
+Atom clear(s5)
+Atom home(s5)
+Atom incell(s5)
+Atom on(d4, s5)
+Atom on(h4, s5)
+Atom on(s2, s5)
+<none of those>
+end_variable
+begin_variable
+var45
+-1
+2
+Atom bottomcol(s5)
+NegatedAtom bottomcol(s5)
+end_variable
+begin_variable
+var46
+-1
+7
+Atom clear(s6)
+Atom home(s6)
+Atom incell(s6)
+Atom on(d4, s6)
+Atom on(d5, s6)
+Atom on(h5, s6)
+<none of those>
+end_variable
+begin_variable
+var47
+-1
+2
+Atom bottomcol(s6)
+NegatedAtom bottomcol(s6)
+end_variable
+begin_variable
+var48
+-1
+2
+Atom bottomcol(d6)
+NegatedAtom bottomcol(d6)
+end_variable
+begin_variable
+var49
+-1
+2
+Atom bottomcol(s9)
+NegatedAtom bottomcol(s9)
+end_variable
+begin_variable
+var50
+-1
+2
+Atom bottomcol(h9)
+NegatedAtom bottomcol(h9)
+end_variable
+begin_variable
+var51
+-1
+2
+Atom bottomcol(c9)
+NegatedAtom bottomcol(c9)
+end_variable
+begin_variable
+var52
+-1
+2
+Atom bottomcol(d10)
+NegatedAtom bottomcol(d10)
+end_variable
+begin_variable
+var53
+-1
+2
+Atom bottomcol(d9)
+NegatedAtom bottomcol(d9)
+end_variable
+begin_variable
+var54
+-1
+2
+Atom bottomcol(h7)
+NegatedAtom bottomcol(h7)
+end_variable
+begin_variable
+var55
+-1
+2
+Atom bottomcol(c5)
+NegatedAtom bottomcol(c5)
+end_variable
+begin_variable
+var56
+-1
+7
+Atom clear(c5)
+Atom home(c5)
+Atom incell(c5)
+Atom on(d4, c5)
+Atom on(h4, c5)
+Atom on(h8, c5)
+<none of those>
+end_variable
+begin_variable
+var57
+-1
+7
+Atom clear(d6)
+Atom home(d6)
+Atom incell(d6)
+Atom on(c5, d6)
+Atom on(h6, d6)
+Atom on(s5, d6)
+<none of those>
+end_variable
+begin_variable
+var58
+-1
+7
+Atom clear(h6)
+Atom home(h6)
+Atom incell(h6)
+Atom on(c5, h6)
+Atom on(ha, h6)
+Atom on(s5, h6)
+<none of those>
+end_variable
+begin_variable
+var59
+-1
+2
+Atom bottomcol(h6)
+NegatedAtom bottomcol(h6)
+end_variable
+begin_variable
+var60
+-1
+7
+Atom clear(h7)
+Atom home(h7)
+Atom incell(h7)
+Atom on(c6, h7)
+Atom on(s11, h7)
+Atom on(s6, h7)
+<none of those>
+end_variable
+begin_variable
+var61
+-1
+2
+Atom bottomcol(c6)
+NegatedAtom bottomcol(c6)
+end_variable
+begin_variable
+var62
+-1
+7
+Atom clear(c6)
+Atom home(c6)
+Atom incell(c6)
+Atom on(d5, c6)
+Atom on(d8, c6)
+Atom on(h5, c6)
+<none of those>
+end_variable
+begin_variable
+var63
+-1
+6
+Atom clear(d7)
+Atom home(d7)
+Atom incell(d7)
+Atom on(c6, d7)
+Atom on(s6, d7)
+<none of those>
+end_variable
+begin_variable
+var64
+-1
+2
+Atom bottomcol(d7)
+NegatedAtom bottomcol(d7)
+end_variable
+begin_variable
+var65
+-1
+7
+Atom clear(c7)
+Atom home(c7)
+Atom incell(c7)
+Atom on(d5, c7)
+Atom on(d6, c7)
+Atom on(h6, c7)
+<none of those>
+end_variable
+begin_variable
+var66
+-1
+2
+Atom bottomcol(c7)
+NegatedAtom bottomcol(c7)
+end_variable
+begin_variable
+var67
+-1
+7
+Atom clear(c8)
+Atom home(c8)
+Atom incell(c8)
+Atom on(d7, c8)
+Atom on(h5, c8)
+Atom on(h7, c8)
+<none of those>
+end_variable
+begin_variable
+var68
+-1
+2
+Atom bottomcol(c8)
+NegatedAtom bottomcol(c8)
+end_variable
+begin_variable
+var69
+-1
+6
+Atom clear(d9)
+Atom home(d9)
+Atom incell(d9)
+Atom on(c8, d9)
+Atom on(s8, d9)
+<none of those>
+end_variable
+begin_variable
+var70
+-1
+7
+Atom clear(d10)
+Atom home(d10)
+Atom incell(d10)
+Atom on(c9, d10)
+Atom on(h4, d10)
+Atom on(s9, d10)
+<none of those>
+end_variable
+begin_variable
+var71
+-1
+2
+Atom bottomcol(h8)
+NegatedAtom bottomcol(h8)
+end_variable
+begin_variable
+var72
+-1
+7
+Atom clear(h8)
+Atom home(h8)
+Atom incell(h8)
+Atom on(c7, h8)
+Atom on(d7, h8)
+Atom on(s7, h8)
+<none of those>
+end_variable
+begin_variable
+var73
+-1
+2
+Atom bottomcol(s7)
+NegatedAtom bottomcol(s7)
+end_variable
+begin_variable
+var74
+-1
+7
+Atom clear(s7)
+Atom home(s7)
+Atom incell(s7)
+Atom on(d6, s7)
+Atom on(h6, s7)
+Atom on(s10, s7)
+<none of those>
+end_variable
+begin_variable
+var75
+-1
+7
+Atom clear(d8)
+Atom home(d8)
+Atom incell(d8)
+Atom on(c7, d8)
+Atom on(s7, d8)
+Atom on(s8, d8)
+<none of those>
+end_variable
+begin_variable
+var76
+-1
+2
+Atom bottomcol(d8)
+NegatedAtom bottomcol(d8)
+end_variable
+begin_variable
+var77
+-1
+7
+Atom clear(c9)
+Atom home(c9)
+Atom incell(c9)
+Atom on(d8, c9)
+Atom on(h10, c9)
+Atom on(h8, c9)
+<none of those>
+end_variable
+begin_variable
+var78
+-1
+7
+Atom clear(s9)
+Atom home(s9)
+Atom incell(s9)
+Atom on(c10, s9)
+Atom on(d8, s9)
+Atom on(h8, s9)
+<none of those>
+end_variable
+begin_variable
+var79
+-1
+7
+Atom clear(s8)
+Atom home(s8)
+Atom incell(s8)
+Atom on(d7, s8)
+Atom on(h11, s8)
+Atom on(h7, s8)
+<none of those>
+end_variable
+begin_variable
+var80
+-1
+2
+Atom bottomcol(s8)
+NegatedAtom bottomcol(s8)
+end_variable
+begin_variable
+var81
+-1
+7
+Atom clear(h9)
+Atom home(h9)
+Atom incell(h9)
+Atom on(c8, h9)
+Atom on(s8, h9)
+Atom on(sa, h9)
+<none of those>
+end_variable
+begin_variable
+var82
+-1
+7
+Atom clear(h10)
+Atom home(h10)
+Atom incell(h10)
+Atom on(c4, h10)
+Atom on(c9, h10)
+Atom on(s9, h10)
+<none of those>
+end_variable
+begin_variable
+var83
+-1
+2
+Atom bottomcol(h10)
+NegatedAtom bottomcol(h10)
+end_variable
+begin_variable
+var84
+-1
+7
+Atom clear(c10)
+Atom home(c10)
+Atom incell(c10)
+Atom on(d9, c10)
+Atom on(h9, c10)
+Atom on(s5, c10)
+<none of those>
+end_variable
+begin_variable
+var85
+-1
+2
+Atom bottomcol(c10)
+NegatedAtom bottomcol(c10)
+end_variable
+begin_variable
+var86
+-1
+7
+Atom clear(s10)
+Atom home(s10)
+Atom incell(s10)
+Atom on(c6, s10)
+Atom on(d9, s10)
+Atom on(h9, s10)
+<none of those>
+end_variable
+begin_variable
+var87
+-1
+2
+Atom bottomcol(s10)
+NegatedAtom bottomcol(s10)
+end_variable
+begin_variable
+var88
+-1
+4
+Atom cellspace(celln0)
+Atom cellspace(celln1)
+Atom cellspace(celln2)
+Atom cellspace(celln3)
+end_variable
+begin_variable
+var89
+-1
+9
+Atom colspace(coln0)
+Atom colspace(coln1)
+Atom colspace(coln2)
+Atom colspace(coln3)
+Atom colspace(coln4)
+Atom colspace(coln5)
+Atom colspace(coln6)
+Atom colspace(coln7)
+Atom colspace(coln8)
+end_variable
+begin_variable
+var90
+-1
+6
+Atom clear(d11)
+Atom home(d11)
+Atom incell(d11)
+Atom on(c10, d11)
+Atom on(s10, d11)
+Atom on(s7, d11)
+end_variable
+begin_variable
+var91
+-1
+6
+Atom clear(h11)
+Atom home(h11)
+Atom incell(h11)
+Atom on(c10, h11)
+Atom on(c8, h11)
+Atom on(s10, h11)
+end_variable
+begin_variable
+var92
+-1
+6
+Atom clear(c11)
+Atom home(c11)
+Atom incell(c11)
+Atom on(c5, c11)
+Atom on(d10, c11)
+Atom on(h10, c11)
+end_variable
+begin_variable
+var93
+-1
+6
+Atom clear(s11)
+Atom home(s11)
+Atom incell(s11)
+Atom on(c7, s11)
+Atom on(d10, s11)
+Atom on(h10, s11)
+end_variable
+90
+begin_mutex_group
+6
+85 0
+84 1
+84 2
+90 3
+91 3
+78 3
+end_mutex_group
+begin_mutex_group
+5
+85 0
+84 2
+90 3
+91 3
+78 3
+end_mutex_group
+begin_mutex_group
+4
+13 0
+92 1
+92 2
+10 3
+end_mutex_group
+begin_mutex_group
+3
+13 0
+92 2
+10 3
+end_mutex_group
+begin_mutex_group
+6
+23 0
+23 1
+23 2
+32 3
+31 3
+27 3
+end_mutex_group
+begin_mutex_group
+5
+23 0
+23 2
+32 3
+31 3
+27 3
+end_mutex_group
+begin_mutex_group
+6
+35 0
+34 1
+34 2
+42 3
+40 3
+36 3
+end_mutex_group
+begin_mutex_group
+5
+35 0
+34 2
+42 3
+40 3
+36 3
+end_mutex_group
+begin_mutex_group
+6
+33 0
+32 1
+32 2
+40 4
+82 3
+38 3
+end_mutex_group
+begin_mutex_group
+5
+33 0
+32 2
+40 4
+82 3
+38 3
+end_mutex_group
+begin_mutex_group
+6
+55 0
+92 3
+56 1
+56 2
+57 3
+58 3
+end_mutex_group
+begin_mutex_group
+5
+55 0
+92 3
+56 2
+57 3
+58 3
+end_mutex_group
+begin_mutex_group
+6
+61 0
+62 1
+62 2
+63 3
+60 3
+86 3
+end_mutex_group
+begin_mutex_group
+5
+61 0
+62 2
+63 3
+60 3
+86 3
+end_mutex_group
+begin_mutex_group
+6
+66 0
+65 1
+65 2
+75 3
+72 3
+93 3
+end_mutex_group
+begin_mutex_group
+5
+66 0
+65 2
+75 3
+72 3
+93 3
+end_mutex_group
+begin_mutex_group
+6
+68 0
+67 1
+67 2
+69 3
+91 4
+81 3
+end_mutex_group
+begin_mutex_group
+5
+68 0
+67 2
+69 3
+91 4
+81 3
+end_mutex_group
+begin_mutex_group
+6
+51 0
+77 1
+77 2
+70 3
+82 4
+19 3
+end_mutex_group
+begin_mutex_group
+5
+51 0
+77 2
+70 3
+82 4
+19 3
+end_mutex_group
+begin_mutex_group
+4
+5 0
+6 1
+6 2
+29 3
+end_mutex_group
+begin_mutex_group
+3
+5 0
+6 2
+29 3
+end_mutex_group
+begin_mutex_group
+6
+52 0
+92 4
+70 1
+70 2
+21 3
+93 4
+end_mutex_group
+begin_mutex_group
+5
+52 0
+92 4
+70 2
+21 3
+93 4
+end_mutex_group
+begin_mutex_group
+3
+4 0
+90 1
+90 2
+end_mutex_group
+begin_mutex_group
+2
+4 0
+90 2
+end_mutex_group
+begin_mutex_group
+5
+18 0
+34 3
+17 1
+17 2
+25 3
+end_mutex_group
+begin_mutex_group
+4
+18 0
+34 3
+17 2
+25 3
+end_mutex_group
+begin_mutex_group
+6
+30 0
+32 4
+6 3
+31 1
+31 2
+29 4
+end_mutex_group
+begin_mutex_group
+5
+30 0
+32 4
+6 3
+31 2
+29 4
+end_mutex_group
+begin_mutex_group
+6
+43 0
+56 3
+42 1
+42 2
+44 3
+46 3
+end_mutex_group
+begin_mutex_group
+5
+43 0
+56 3
+42 2
+44 3
+46 3
+end_mutex_group
+begin_mutex_group
+6
+41 0
+62 3
+65 3
+40 1
+40 2
+46 4
+end_mutex_group
+begin_mutex_group
+5
+41 0
+62 3
+65 3
+40 2
+46 4
+end_mutex_group
+begin_mutex_group
+6
+48 0
+65 4
+42 4
+57 1
+57 2
+74 3
+end_mutex_group
+begin_mutex_group
+5
+48 0
+65 4
+42 4
+57 2
+74 3
+end_mutex_group
+begin_mutex_group
+6
+64 0
+67 3
+63 1
+63 2
+72 4
+79 3
+end_mutex_group
+begin_mutex_group
+5
+64 0
+67 3
+63 2
+72 4
+79 3
+end_mutex_group
+begin_mutex_group
+6
+76 0
+62 4
+77 3
+75 1
+75 2
+78 4
+end_mutex_group
+begin_mutex_group
+5
+76 0
+62 4
+77 3
+75 2
+78 4
+end_mutex_group
+begin_mutex_group
+6
+53 0
+84 3
+69 1
+69 2
+86 4
+25 4
+end_mutex_group
+begin_mutex_group
+5
+53 0
+84 3
+69 2
+86 4
+25 4
+end_mutex_group
+begin_mutex_group
+4
+11 0
+12 1
+12 2
+27 4
+end_mutex_group
+begin_mutex_group
+3
+11 0
+12 2
+27 4
+end_mutex_group
+begin_mutex_group
+6
+83 0
+92 5
+77 4
+82 1
+82 2
+93 5
+end_mutex_group
+begin_mutex_group
+5
+83 0
+92 5
+77 4
+82 2
+93 5
+end_mutex_group
+begin_mutex_group
+4
+14 0
+91 1
+91 2
+79 4
+end_mutex_group
+begin_mutex_group
+3
+14 0
+91 2
+79 4
+end_mutex_group
+begin_mutex_group
+6
+22 0
+34 4
+21 1
+21 2
+38 4
+25 5
+end_mutex_group
+begin_mutex_group
+5
+22 0
+34 4
+21 2
+38 4
+25 5
+end_mutex_group
+begin_mutex_group
+6
+28 0
+32 5
+27 1
+27 2
+29 5
+8 3
+end_mutex_group
+begin_mutex_group
+5
+28 0
+32 5
+27 2
+29 5
+8 3
+end_mutex_group
+begin_mutex_group
+6
+37 0
+56 4
+70 4
+36 1
+36 2
+44 4
+end_mutex_group
+begin_mutex_group
+5
+37 0
+56 4
+70 4
+36 2
+44 4
+end_mutex_group
+begin_mutex_group
+6
+39 0
+62 5
+67 4
+38 1
+38 2
+46 5
+end_mutex_group
+begin_mutex_group
+5
+39 0
+62 5
+67 4
+38 2
+46 5
+end_mutex_group
+begin_mutex_group
+6
+59 0
+65 5
+57 4
+58 1
+58 2
+74 4
+end_mutex_group
+begin_mutex_group
+5
+59 0
+65 5
+57 4
+58 2
+74 4
+end_mutex_group
+begin_mutex_group
+6
+54 0
+67 5
+31 4
+60 1
+60 2
+79 5
+end_mutex_group
+begin_mutex_group
+5
+54 0
+67 5
+31 4
+60 2
+79 5
+end_mutex_group
+begin_mutex_group
+6
+71 0
+56 5
+77 5
+72 1
+72 2
+78 5
+end_mutex_group
+begin_mutex_group
+5
+71 0
+56 5
+77 5
+72 2
+78 5
+end_mutex_group
+begin_mutex_group
+6
+50 0
+84 4
+17 3
+81 1
+81 2
+86 5
+end_mutex_group
+begin_mutex_group
+5
+50 0
+84 4
+17 3
+81 2
+86 5
+end_mutex_group
+begin_mutex_group
+4
+9 0
+58 4
+10 1
+10 2
+end_mutex_group
+begin_mutex_group
+3
+9 0
+58 4
+10 2
+end_mutex_group
+begin_mutex_group
+6
+87 0
+90 4
+91 5
+86 1
+86 2
+74 5
+end_mutex_group
+begin_mutex_group
+5
+87 0
+90 4
+91 5
+86 2
+74 5
+end_mutex_group
+begin_mutex_group
+4
+15 0
+60 4
+93 1
+93 2
+end_mutex_group
+begin_mutex_group
+3
+15 0
+60 4
+93 2
+end_mutex_group
+begin_mutex_group
+6
+20 0
+31 5
+27 5
+19 1
+19 2
+44 5
+end_mutex_group
+begin_mutex_group
+5
+20 0
+31 5
+27 5
+19 2
+44 5
+end_mutex_group
+begin_mutex_group
+5
+24 0
+42 5
+36 4
+25 1
+25 2
+end_mutex_group
+begin_mutex_group
+4
+24 0
+42 5
+36 4
+25 2
+end_mutex_group
+begin_mutex_group
+5
+26 0
+40 5
+38 5
+29 1
+29 2
+end_mutex_group
+begin_mutex_group
+4
+26 0
+40 5
+38 5
+29 2
+end_mutex_group
+begin_mutex_group
+6
+45 0
+84 5
+57 5
+58 5
+44 1
+44 2
+end_mutex_group
+begin_mutex_group
+5
+45 0
+84 5
+57 5
+58 5
+44 2
+end_mutex_group
+begin_mutex_group
+6
+47 0
+34 5
+63 4
+60 5
+46 1
+46 2
+end_mutex_group
+begin_mutex_group
+5
+47 0
+34 5
+63 4
+60 5
+46 2
+end_mutex_group
+begin_mutex_group
+6
+73 0
+90 5
+75 4
+72 5
+74 1
+74 2
+end_mutex_group
+begin_mutex_group
+5
+73 0
+90 5
+75 4
+72 5
+74 2
+end_mutex_group
+begin_mutex_group
+6
+80 0
+75 5
+69 4
+81 4
+79 1
+79 2
+end_mutex_group
+begin_mutex_group
+5
+80 0
+75 5
+69 4
+81 4
+79 2
+end_mutex_group
+begin_mutex_group
+6
+49 0
+70 5
+12 3
+82 5
+78 1
+78 2
+end_mutex_group
+begin_mutex_group
+5
+49 0
+70 5
+12 3
+82 5
+78 2
+end_mutex_group
+begin_mutex_group
+4
+7 0
+81 5
+8 1
+8 2
+end_mutex_group
+begin_mutex_group
+3
+7 0
+81 5
+8 2
+end_mutex_group
+begin_mutex_group
+3
+23 1
+23 2
+16 0
+end_mutex_group
+begin_mutex_group
+2
+23 2
+16 0
+end_mutex_group
+begin_state
+0
+0
+0
+0
+0
+1
+3
+1
+3
+1
+3
+1
+3
+1
+1
+1
+0
+3
+0
+3
+1
+3
+1
+3
+1
+4
+0
+4
+1
+3
+1
+4
+3
+1
+5
+1
+4
+1
+4
+1
+3
+1
+4
+1
+5
+1
+3
+1
+1
+1
+1
+1
+1
+1
+1
+1
+5
+4
+4
+1
+4
+1
+4
+0
+1
+3
+1
+4
+1
+0
+4
+1
+4
+1
+5
+5
+1
+4
+3
+4
+1
+5
+3
+1
+5
+1
+3
+1
+3
+5
+5
+4
+3
+3
+end_state
+begin_goal
+4
+90 1
+91 1
+92 1
+93 1
+end_goal
+4870
+begin_operator
+colfromfreecell c10 d11 celln0 celln1
+0
+3
+0 88 0 1
+0 84 2 0
+0 90 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c10 d11 celln1 celln2
+0
+3
+0 88 1 2
+0 84 2 0
+0 90 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c10 d11 celln2 celln3
+0
+3
+0 88 2 3
+0 84 2 0
+0 90 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c10 h11 celln0 celln1
+0
+3
+0 88 0 1
+0 84 2 0
+0 91 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c10 h11 celln1 celln2
+0
+3
+0 88 1 2
+0 84 2 0
+0 91 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c10 h11 celln2 celln3
+0
+3
+0 88 2 3
+0 84 2 0
+0 91 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c2 d3 celln0 celln1
+0
+4
+0 23 2 3
+0 88 0 1
+0 16 -1 0
+0 31 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c2 d3 celln1 celln2
+0
+4
+0 23 2 3
+0 88 1 2
+0 16 -1 0
+0 31 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c2 d3 celln2 celln3
+0
+4
+0 23 2 3
+0 88 2 3
+0 16 -1 0
+0 31 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c2 h3 celln0 celln1
+0
+4
+0 23 2 3
+0 88 0 1
+0 16 -1 0
+0 27 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c2 h3 celln1 celln2
+0
+4
+0 23 2 3
+0 88 1 2
+0 16 -1 0
+0 27 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c2 h3 celln2 celln3
+0
+4
+0 23 2 3
+0 88 2 3
+0 16 -1 0
+0 27 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c3 d4 celln0 celln1
+0
+3
+0 88 0 1
+0 34 2 0
+0 42 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c3 d4 celln1 celln2
+0
+3
+0 88 1 2
+0 34 2 0
+0 42 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c3 d4 celln2 celln3
+0
+3
+0 88 2 3
+0 34 2 0
+0 42 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c3 h4 celln0 celln1
+0
+3
+0 88 0 1
+0 34 2 0
+0 36 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c3 h4 celln1 celln2
+0
+3
+0 88 1 2
+0 34 2 0
+0 36 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c3 h4 celln2 celln3
+0
+3
+0 88 2 3
+0 34 2 0
+0 36 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c4 d5 celln0 celln1
+0
+3
+0 88 0 1
+0 32 2 0
+0 40 0 4
+1
+end_operator
+begin_operator
+colfromfreecell c4 d5 celln1 celln2
+0
+3
+0 88 1 2
+0 32 2 0
+0 40 0 4
+1
+end_operator
+begin_operator
+colfromfreecell c4 d5 celln2 celln3
+0
+3
+0 88 2 3
+0 32 2 0
+0 40 0 4
+1
+end_operator
+begin_operator
+colfromfreecell c4 h5 celln0 celln1
+0
+3
+0 88 0 1
+0 32 2 0
+0 38 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c4 h5 celln1 celln2
+0
+3
+0 88 1 2
+0 32 2 0
+0 38 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c4 h5 celln2 celln3
+0
+3
+0 88 2 3
+0 32 2 0
+0 38 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c5 d6 celln0 celln1
+0
+3
+0 88 0 1
+0 56 2 0
+0 57 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c5 d6 celln1 celln2
+0
+3
+0 88 1 2
+0 56 2 0
+0 57 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c5 d6 celln2 celln3
+0
+3
+0 88 2 3
+0 56 2 0
+0 57 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c5 h6 celln0 celln1
+0
+3
+0 88 0 1
+0 56 2 0
+0 58 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c5 h6 celln1 celln2
+0
+3
+0 88 1 2
+0 56 2 0
+0 58 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c5 h6 celln2 celln3
+0
+3
+0 88 2 3
+0 56 2 0
+0 58 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c6 d7 celln0 celln1
+0
+3
+0 88 0 1
+0 62 2 0
+0 63 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c6 d7 celln1 celln2
+0
+3
+0 88 1 2
+0 62 2 0
+0 63 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c6 d7 celln2 celln3
+0
+3
+0 88 2 3
+0 62 2 0
+0 63 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c6 h7 celln0 celln1
+0
+3
+0 88 0 1
+0 62 2 0
+0 60 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c6 h7 celln1 celln2
+0
+3
+0 88 1 2
+0 62 2 0
+0 60 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c6 h7 celln2 celln3
+0
+3
+0 88 2 3
+0 62 2 0
+0 60 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c7 d8 celln0 celln1
+0
+3
+0 88 0 1
+0 65 2 0
+0 75 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c7 d8 celln1 celln2
+0
+3
+0 88 1 2
+0 65 2 0
+0 75 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c7 d8 celln2 celln3
+0
+3
+0 88 2 3
+0 65 2 0
+0 75 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c7 h8 celln0 celln1
+0
+3
+0 88 0 1
+0 65 2 0
+0 72 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c7 h8 celln1 celln2
+0
+3
+0 88 1 2
+0 65 2 0
+0 72 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c7 h8 celln2 celln3
+0
+3
+0 88 2 3
+0 65 2 0
+0 72 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c8 d9 celln0 celln1
+0
+3
+0 88 0 1
+0 67 2 0
+0 69 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c8 d9 celln1 celln2
+0
+3
+0 88 1 2
+0 67 2 0
+0 69 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c8 d9 celln2 celln3
+0
+3
+0 88 2 3
+0 67 2 0
+0 69 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c8 h9 celln0 celln1
+0
+3
+0 88 0 1
+0 67 2 0
+0 81 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c8 h9 celln1 celln2
+0
+3
+0 88 1 2
+0 67 2 0
+0 81 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c8 h9 celln2 celln3
+0
+3
+0 88 2 3
+0 67 2 0
+0 81 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c9 d10 celln0 celln1
+0
+3
+0 88 0 1
+0 77 2 0
+0 70 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c9 d10 celln1 celln2
+0
+3
+0 88 1 2
+0 77 2 0
+0 70 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c9 d10 celln2 celln3
+0
+3
+0 88 2 3
+0 77 2 0
+0 70 0 3
+1
+end_operator
+begin_operator
+colfromfreecell c9 h10 celln0 celln1
+0
+3
+0 88 0 1
+0 77 2 0
+0 82 0 4
+1
+end_operator
+begin_operator
+colfromfreecell c9 h10 celln1 celln2
+0
+3
+0 88 1 2
+0 77 2 0
+0 82 0 4
+1
+end_operator
+begin_operator
+colfromfreecell c9 h10 celln2 celln3
+0
+3
+0 88 2 3
+0 77 2 0
+0 82 0 4
+1
+end_operator
+begin_operator
+colfromfreecell d10 c11 celln0 celln1
+0
+3
+0 88 0 1
+0 92 0 4
+0 70 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d10 c11 celln1 celln2
+0
+3
+0 88 1 2
+0 92 0 4
+0 70 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d10 c11 celln2 celln3
+0
+3
+0 88 2 3
+0 92 0 4
+0 70 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d10 s11 celln0 celln1
+0
+3
+0 88 0 1
+0 70 2 0
+0 93 0 4
+1
+end_operator
+begin_operator
+colfromfreecell d10 s11 celln1 celln2
+0
+3
+0 88 1 2
+0 70 2 0
+0 93 0 4
+1
+end_operator
+begin_operator
+colfromfreecell d10 s11 celln2 celln3
+0
+3
+0 88 2 3
+0 70 2 0
+0 93 0 4
+1
+end_operator
+begin_operator
+colfromfreecell d2 c3 celln0 celln1
+0
+3
+0 88 0 1
+0 34 0 3
+0 17 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d2 c3 celln1 celln2
+0
+3
+0 88 1 2
+0 34 0 3
+0 17 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d2 c3 celln2 celln3
+0
+3
+0 88 2 3
+0 34 0 3
+0 17 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d2 s3 celln0 celln1
+0
+3
+0 88 0 1
+0 17 2 0
+0 25 0 3
+1
+end_operator
+begin_operator
+colfromfreecell d2 s3 celln1 celln2
+0
+3
+0 88 1 2
+0 17 2 0
+0 25 0 3
+1
+end_operator
+begin_operator
+colfromfreecell d2 s3 celln2 celln3
+0
+3
+0 88 2 3
+0 17 2 0
+0 25 0 3
+1
+end_operator
+begin_operator
+colfromfreecell d3 c4 celln0 celln1
+0
+3
+0 88 0 1
+0 32 0 4
+0 31 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d3 c4 celln1 celln2
+0
+3
+0 88 1 2
+0 32 0 4
+0 31 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d3 c4 celln2 celln3
+0
+3
+0 88 2 3
+0 32 0 4
+0 31 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d3 s4 celln0 celln1
+0
+3
+0 88 0 1
+0 31 2 0
+0 29 0 4
+1
+end_operator
+begin_operator
+colfromfreecell d3 s4 celln1 celln2
+0
+3
+0 88 1 2
+0 31 2 0
+0 29 0 4
+1
+end_operator
+begin_operator
+colfromfreecell d3 s4 celln2 celln3
+0
+3
+0 88 2 3
+0 31 2 0
+0 29 0 4
+1
+end_operator
+begin_operator
+colfromfreecell d4 c5 celln0 celln1
+0
+3
+0 88 0 1
+0 56 0 3
+0 42 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d4 c5 celln1 celln2
+0
+3
+0 88 1 2
+0 56 0 3
+0 42 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d4 c5 celln2 celln3
+0
+3
+0 88 2 3
+0 56 0 3
+0 42 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d4 s5 celln0 celln1
+0
+3
+0 88 0 1
+0 42 2 0
+0 44 0 3
+1
+end_operator
+begin_operator
+colfromfreecell d4 s5 celln1 celln2
+0
+3
+0 88 1 2
+0 42 2 0
+0 44 0 3
+1
+end_operator
+begin_operator
+colfromfreecell d4 s5 celln2 celln3
+0
+3
+0 88 2 3
+0 42 2 0
+0 44 0 3
+1
+end_operator
+begin_operator
+colfromfreecell d5 c6 celln0 celln1
+0
+3
+0 88 0 1
+0 62 0 3
+0 40 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d5 c6 celln1 celln2
+0
+3
+0 88 1 2
+0 62 0 3
+0 40 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d5 c6 celln2 celln3
+0
+3
+0 88 2 3
+0 62 0 3
+0 40 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d5 s6 celln0 celln1
+0
+3
+0 88 0 1
+0 40 2 0
+0 46 0 4
+1
+end_operator
+begin_operator
+colfromfreecell d5 s6 celln1 celln2
+0
+3
+0 88 1 2
+0 40 2 0
+0 46 0 4
+1
+end_operator
+begin_operator
+colfromfreecell d5 s6 celln2 celln3
+0
+3
+0 88 2 3
+0 40 2 0
+0 46 0 4
+1
+end_operator
+begin_operator
+colfromfreecell d6 c7 celln0 celln1
+0
+3
+0 88 0 1
+0 65 0 4
+0 57 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d6 c7 celln1 celln2
+0
+3
+0 88 1 2
+0 65 0 4
+0 57 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d6 c7 celln2 celln3
+0
+3
+0 88 2 3
+0 65 0 4
+0 57 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d6 s7 celln0 celln1
+0
+3
+0 88 0 1
+0 57 2 0
+0 74 0 3
+1
+end_operator
+begin_operator
+colfromfreecell d6 s7 celln1 celln2
+0
+3
+0 88 1 2
+0 57 2 0
+0 74 0 3
+1
+end_operator
+begin_operator
+colfromfreecell d6 s7 celln2 celln3
+0
+3
+0 88 2 3
+0 57 2 0
+0 74 0 3
+1
+end_operator
+begin_operator
+colfromfreecell d7 c8 celln0 celln1
+0
+3
+0 88 0 1
+0 67 0 3
+0 63 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d7 c8 celln1 celln2
+0
+3
+0 88 1 2
+0 67 0 3
+0 63 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d7 c8 celln2 celln3
+0
+3
+0 88 2 3
+0 67 0 3
+0 63 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d7 s8 celln0 celln1
+0
+3
+0 88 0 1
+0 63 2 0
+0 79 0 3
+1
+end_operator
+begin_operator
+colfromfreecell d7 s8 celln1 celln2
+0
+3
+0 88 1 2
+0 63 2 0
+0 79 0 3
+1
+end_operator
+begin_operator
+colfromfreecell d7 s8 celln2 celln3
+0
+3
+0 88 2 3
+0 63 2 0
+0 79 0 3
+1
+end_operator
+begin_operator
+colfromfreecell d8 c9 celln0 celln1
+0
+3
+0 88 0 1
+0 77 0 3
+0 75 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d8 c9 celln1 celln2
+0
+3
+0 88 1 2
+0 77 0 3
+0 75 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d8 c9 celln2 celln3
+0
+3
+0 88 2 3
+0 77 0 3
+0 75 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d8 s9 celln0 celln1
+0
+3
+0 88 0 1
+0 75 2 0
+0 78 0 4
+1
+end_operator
+begin_operator
+colfromfreecell d8 s9 celln1 celln2
+0
+3
+0 88 1 2
+0 75 2 0
+0 78 0 4
+1
+end_operator
+begin_operator
+colfromfreecell d8 s9 celln2 celln3
+0
+3
+0 88 2 3
+0 75 2 0
+0 78 0 4
+1
+end_operator
+begin_operator
+colfromfreecell d9 c10 celln0 celln1
+0
+3
+0 88 0 1
+0 84 0 3
+0 69 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d9 c10 celln1 celln2
+0
+3
+0 88 1 2
+0 84 0 3
+0 69 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d9 c10 celln2 celln3
+0
+3
+0 88 2 3
+0 84 0 3
+0 69 2 0
+1
+end_operator
+begin_operator
+colfromfreecell d9 s10 celln0 celln1
+0
+3
+0 88 0 1
+0 69 2 0
+0 86 0 4
+1
+end_operator
+begin_operator
+colfromfreecell d9 s10 celln1 celln2
+0
+3
+0 88 1 2
+0 69 2 0
+0 86 0 4
+1
+end_operator
+begin_operator
+colfromfreecell d9 s10 celln2 celln3
+0
+3
+0 88 2 3
+0 69 2 0
+0 86 0 4
+1
+end_operator
+begin_operator
+colfromfreecell h10 c11 celln0 celln1
+0
+3
+0 88 0 1
+0 92 0 5
+0 82 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h10 c11 celln1 celln2
+0
+3
+0 88 1 2
+0 92 0 5
+0 82 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h10 c11 celln2 celln3
+0
+3
+0 88 2 3
+0 92 0 5
+0 82 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h10 s11 celln0 celln1
+0
+3
+0 88 0 1
+0 82 2 0
+0 93 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h10 s11 celln1 celln2
+0
+3
+0 88 1 2
+0 82 2 0
+0 93 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h10 s11 celln2 celln3
+0
+3
+0 88 2 3
+0 82 2 0
+0 93 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h2 c3 celln0 celln1
+0
+3
+0 88 0 1
+0 34 0 4
+0 21 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h2 c3 celln1 celln2
+0
+3
+0 88 1 2
+0 34 0 4
+0 21 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h2 c3 celln2 celln3
+0
+3
+0 88 2 3
+0 34 0 4
+0 21 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h2 s3 celln0 celln1
+0
+3
+0 88 0 1
+0 21 2 0
+0 25 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h2 s3 celln1 celln2
+0
+3
+0 88 1 2
+0 21 2 0
+0 25 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h2 s3 celln2 celln3
+0
+3
+0 88 2 3
+0 21 2 0
+0 25 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h3 c4 celln0 celln1
+0
+3
+0 88 0 1
+0 32 0 5
+0 27 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h3 c4 celln1 celln2
+0
+3
+0 88 1 2
+0 32 0 5
+0 27 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h3 c4 celln2 celln3
+0
+3
+0 88 2 3
+0 32 0 5
+0 27 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h3 s4 celln0 celln1
+0
+3
+0 88 0 1
+0 27 2 0
+0 29 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h3 s4 celln1 celln2
+0
+3
+0 88 1 2
+0 27 2 0
+0 29 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h3 s4 celln2 celln3
+0
+3
+0 88 2 3
+0 27 2 0
+0 29 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h4 c5 celln0 celln1
+0
+3
+0 88 0 1
+0 56 0 4
+0 36 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h4 c5 celln1 celln2
+0
+3
+0 88 1 2
+0 56 0 4
+0 36 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h4 c5 celln2 celln3
+0
+3
+0 88 2 3
+0 56 0 4
+0 36 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h4 s5 celln0 celln1
+0
+3
+0 88 0 1
+0 36 2 0
+0 44 0 4
+1
+end_operator
+begin_operator
+colfromfreecell h4 s5 celln1 celln2
+0
+3
+0 88 1 2
+0 36 2 0
+0 44 0 4
+1
+end_operator
+begin_operator
+colfromfreecell h4 s5 celln2 celln3
+0
+3
+0 88 2 3
+0 36 2 0
+0 44 0 4
+1
+end_operator
+begin_operator
+colfromfreecell h5 c6 celln0 celln1
+0
+3
+0 88 0 1
+0 62 0 5
+0 38 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h5 c6 celln1 celln2
+0
+3
+0 88 1 2
+0 62 0 5
+0 38 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h5 c6 celln2 celln3
+0
+3
+0 88 2 3
+0 62 0 5
+0 38 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h5 s6 celln0 celln1
+0
+3
+0 88 0 1
+0 38 2 0
+0 46 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h5 s6 celln1 celln2
+0
+3
+0 88 1 2
+0 38 2 0
+0 46 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h5 s6 celln2 celln3
+0
+3
+0 88 2 3
+0 38 2 0
+0 46 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h6 c7 celln0 celln1
+0
+3
+0 88 0 1
+0 65 0 5
+0 58 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h6 c7 celln1 celln2
+0
+3
+0 88 1 2
+0 65 0 5
+0 58 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h6 c7 celln2 celln3
+0
+3
+0 88 2 3
+0 65 0 5
+0 58 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h6 s7 celln0 celln1
+0
+3
+0 88 0 1
+0 58 2 0
+0 74 0 4
+1
+end_operator
+begin_operator
+colfromfreecell h6 s7 celln1 celln2
+0
+3
+0 88 1 2
+0 58 2 0
+0 74 0 4
+1
+end_operator
+begin_operator
+colfromfreecell h6 s7 celln2 celln3
+0
+3
+0 88 2 3
+0 58 2 0
+0 74 0 4
+1
+end_operator
+begin_operator
+colfromfreecell h7 c8 celln0 celln1
+0
+3
+0 88 0 1
+0 67 0 5
+0 60 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h7 c8 celln1 celln2
+0
+3
+0 88 1 2
+0 67 0 5
+0 60 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h7 c8 celln2 celln3
+0
+3
+0 88 2 3
+0 67 0 5
+0 60 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h7 s8 celln0 celln1
+0
+3
+0 88 0 1
+0 60 2 0
+0 79 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h7 s8 celln1 celln2
+0
+3
+0 88 1 2
+0 60 2 0
+0 79 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h7 s8 celln2 celln3
+0
+3
+0 88 2 3
+0 60 2 0
+0 79 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h8 c9 celln0 celln1
+0
+3
+0 88 0 1
+0 77 0 5
+0 72 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h8 c9 celln1 celln2
+0
+3
+0 88 1 2
+0 77 0 5
+0 72 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h8 c9 celln2 celln3
+0
+3
+0 88 2 3
+0 77 0 5
+0 72 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h8 s9 celln0 celln1
+0
+3
+0 88 0 1
+0 72 2 0
+0 78 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h8 s9 celln1 celln2
+0
+3
+0 88 1 2
+0 72 2 0
+0 78 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h8 s9 celln2 celln3
+0
+3
+0 88 2 3
+0 72 2 0
+0 78 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h9 c10 celln0 celln1
+0
+3
+0 88 0 1
+0 84 0 4
+0 81 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h9 c10 celln1 celln2
+0
+3
+0 88 1 2
+0 84 0 4
+0 81 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h9 c10 celln2 celln3
+0
+3
+0 88 2 3
+0 84 0 4
+0 81 2 0
+1
+end_operator
+begin_operator
+colfromfreecell h9 s10 celln0 celln1
+0
+3
+0 88 0 1
+0 81 2 0
+0 86 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h9 s10 celln1 celln2
+0
+3
+0 88 1 2
+0 81 2 0
+0 86 0 5
+1
+end_operator
+begin_operator
+colfromfreecell h9 s10 celln2 celln3
+0
+3
+0 88 2 3
+0 81 2 0
+0 86 0 5
+1
+end_operator
+begin_operator
+colfromfreecell s10 d11 celln0 celln1
+0
+3
+0 88 0 1
+0 90 0 4
+0 86 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s10 d11 celln1 celln2
+0
+3
+0 88 1 2
+0 90 0 4
+0 86 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s10 d11 celln2 celln3
+0
+3
+0 88 2 3
+0 90 0 4
+0 86 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s10 h11 celln0 celln1
+0
+3
+0 88 0 1
+0 91 0 5
+0 86 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s10 h11 celln1 celln2
+0
+3
+0 88 1 2
+0 91 0 5
+0 86 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s10 h11 celln2 celln3
+0
+3
+0 88 2 3
+0 91 0 5
+0 86 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s2 d3 celln0 celln1
+0
+3
+0 88 0 1
+0 31 0 5
+0 19 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s2 d3 celln1 celln2
+0
+3
+0 88 1 2
+0 31 0 5
+0 19 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s2 d3 celln2 celln3
+0
+3
+0 88 2 3
+0 31 0 5
+0 19 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s2 h3 celln0 celln1
+0
+3
+0 88 0 1
+0 27 0 5
+0 19 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s2 h3 celln1 celln2
+0
+3
+0 88 1 2
+0 27 0 5
+0 19 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s2 h3 celln2 celln3
+0
+3
+0 88 2 3
+0 27 0 5
+0 19 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s3 d4 celln0 celln1
+0
+3
+0 88 0 1
+0 42 0 5
+0 25 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s3 d4 celln1 celln2
+0
+3
+0 88 1 2
+0 42 0 5
+0 25 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s3 d4 celln2 celln3
+0
+3
+0 88 2 3
+0 42 0 5
+0 25 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s3 h4 celln0 celln1
+0
+3
+0 88 0 1
+0 36 0 4
+0 25 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s3 h4 celln1 celln2
+0
+3
+0 88 1 2
+0 36 0 4
+0 25 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s3 h4 celln2 celln3
+0
+3
+0 88 2 3
+0 36 0 4
+0 25 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s4 d5 celln0 celln1
+0
+3
+0 88 0 1
+0 40 0 5
+0 29 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s4 d5 celln1 celln2
+0
+3
+0 88 1 2
+0 40 0 5
+0 29 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s4 d5 celln2 celln3
+0
+3
+0 88 2 3
+0 40 0 5
+0 29 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s4 h5 celln0 celln1
+0
+3
+0 88 0 1
+0 38 0 5
+0 29 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s4 h5 celln1 celln2
+0
+3
+0 88 1 2
+0 38 0 5
+0 29 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s4 h5 celln2 celln3
+0
+3
+0 88 2 3
+0 38 0 5
+0 29 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s5 d6 celln0 celln1
+0
+3
+0 88 0 1
+0 57 0 5
+0 44 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s5 d6 celln1 celln2
+0
+3
+0 88 1 2
+0 57 0 5
+0 44 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s5 d6 celln2 celln3
+0
+3
+0 88 2 3
+0 57 0 5
+0 44 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s5 h6 celln0 celln1
+0
+3
+0 88 0 1
+0 58 0 5
+0 44 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s5 h6 celln1 celln2
+0
+3
+0 88 1 2
+0 58 0 5
+0 44 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s5 h6 celln2 celln3
+0
+3
+0 88 2 3
+0 58 0 5
+0 44 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s6 d7 celln0 celln1
+0
+3
+0 88 0 1
+0 63 0 4
+0 46 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s6 d7 celln1 celln2
+0
+3
+0 88 1 2
+0 63 0 4
+0 46 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s6 d7 celln2 celln3
+0
+3
+0 88 2 3
+0 63 0 4
+0 46 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s6 h7 celln0 celln1
+0
+3
+0 88 0 1
+0 60 0 5
+0 46 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s6 h7 celln1 celln2
+0
+3
+0 88 1 2
+0 60 0 5
+0 46 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s6 h7 celln2 celln3
+0
+3
+0 88 2 3
+0 60 0 5
+0 46 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s7 d8 celln0 celln1
+0
+3
+0 88 0 1
+0 75 0 4
+0 74 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s7 d8 celln1 celln2
+0
+3
+0 88 1 2
+0 75 0 4
+0 74 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s7 d8 celln2 celln3
+0
+3
+0 88 2 3
+0 75 0 4
+0 74 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s7 h8 celln0 celln1
+0
+3
+0 88 0 1
+0 72 0 5
+0 74 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s7 h8 celln1 celln2
+0
+3
+0 88 1 2
+0 72 0 5
+0 74 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s7 h8 celln2 celln3
+0
+3
+0 88 2 3
+0 72 0 5
+0 74 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s8 d9 celln0 celln1
+0
+3
+0 88 0 1
+0 69 0 4
+0 79 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s8 d9 celln1 celln2
+0
+3
+0 88 1 2
+0 69 0 4
+0 79 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s8 d9 celln2 celln3
+0
+3
+0 88 2 3
+0 69 0 4
+0 79 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s8 h9 celln0 celln1
+0
+3
+0 88 0 1
+0 81 0 4
+0 79 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s8 h9 celln1 celln2
+0
+3
+0 88 1 2
+0 81 0 4
+0 79 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s8 h9 celln2 celln3
+0
+3
+0 88 2 3
+0 81 0 4
+0 79 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s9 d10 celln0 celln1
+0
+3
+0 88 0 1
+0 70 0 5
+0 78 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s9 d10 celln1 celln2
+0
+3
+0 88 1 2
+0 70 0 5
+0 78 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s9 d10 celln2 celln3
+0
+3
+0 88 2 3
+0 70 0 5
+0 78 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s9 h10 celln0 celln1
+0
+3
+0 88 0 1
+0 82 0 5
+0 78 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s9 h10 celln1 celln2
+0
+3
+0 88 1 2
+0 82 0 5
+0 78 2 0
+1
+end_operator
+begin_operator
+colfromfreecell s9 h10 celln2 celln3
+0
+3
+0 88 2 3
+0 82 0 5
+0 78 2 0
+1
+end_operator
+begin_operator
+homefromfreecell c10 c n10 c9 n9 celln0 celln1
+0
+3
+0 88 0 1
+0 84 2 1
+0 77 1 6
+1
+end_operator
+begin_operator
+homefromfreecell c10 c n10 c9 n9 celln1 celln2
+0
+3
+0 88 1 2
+0 84 2 1
+0 77 1 6
+1
+end_operator
+begin_operator
+homefromfreecell c10 c n10 c9 n9 celln2 celln3
+0
+3
+0 88 2 3
+0 84 2 1
+0 77 1 6
+1
+end_operator
+begin_operator
+homefromfreecell c11 c n11 c10 n10 celln0 celln1
+0
+3
+0 88 0 1
+0 84 1 6
+0 92 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c11 c n11 c10 n10 celln1 celln2
+0
+3
+0 88 1 2
+0 84 1 6
+0 92 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c11 c n11 c10 n10 celln2 celln3
+0
+3
+0 88 2 3
+0 84 1 6
+0 92 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c2 c n2 ca n1 celln0 celln1
+0
+3
+0 23 2 1
+0 88 0 1
+0 6 1 4
+1
+end_operator
+begin_operator
+homefromfreecell c2 c n2 ca n1 celln1 celln2
+0
+3
+0 23 2 1
+0 88 1 2
+0 6 1 4
+1
+end_operator
+begin_operator
+homefromfreecell c2 c n2 ca n1 celln2 celln3
+0
+3
+0 23 2 1
+0 88 2 3
+0 6 1 4
+1
+end_operator
+begin_operator
+homefromfreecell c3 c n3 c2 n2 celln0 celln1
+0
+3
+0 23 1 3
+0 88 0 1
+0 34 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c3 c n3 c2 n2 celln1 celln2
+0
+3
+0 23 1 3
+0 88 1 2
+0 34 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c3 c n3 c2 n2 celln2 celln3
+0
+3
+0 23 1 3
+0 88 2 3
+0 34 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c4 c n4 c3 n3 celln0 celln1
+0
+3
+0 88 0 1
+0 34 1 6
+0 32 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c4 c n4 c3 n3 celln1 celln2
+0
+3
+0 88 1 2
+0 34 1 6
+0 32 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c4 c n4 c3 n3 celln2 celln3
+0
+3
+0 88 2 3
+0 34 1 6
+0 32 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c5 c n5 c4 n4 celln0 celln1
+0
+3
+0 88 0 1
+0 32 1 6
+0 56 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c5 c n5 c4 n4 celln1 celln2
+0
+3
+0 88 1 2
+0 32 1 6
+0 56 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c5 c n5 c4 n4 celln2 celln3
+0
+3
+0 88 2 3
+0 32 1 6
+0 56 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c6 c n6 c5 n5 celln0 celln1
+0
+3
+0 88 0 1
+0 56 1 6
+0 62 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c6 c n6 c5 n5 celln1 celln2
+0
+3
+0 88 1 2
+0 56 1 6
+0 62 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c6 c n6 c5 n5 celln2 celln3
+0
+3
+0 88 2 3
+0 56 1 6
+0 62 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c7 c n7 c6 n6 celln0 celln1
+0
+3
+0 88 0 1
+0 62 1 6
+0 65 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c7 c n7 c6 n6 celln1 celln2
+0
+3
+0 88 1 2
+0 62 1 6
+0 65 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c7 c n7 c6 n6 celln2 celln3
+0
+3
+0 88 2 3
+0 62 1 6
+0 65 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c8 c n8 c7 n7 celln0 celln1
+0
+3
+0 88 0 1
+0 65 1 6
+0 67 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c8 c n8 c7 n7 celln1 celln2
+0
+3
+0 88 1 2
+0 65 1 6
+0 67 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c8 c n8 c7 n7 celln2 celln3
+0
+3
+0 88 2 3
+0 65 1 6
+0 67 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c9 c n9 c8 n8 celln0 celln1
+0
+3
+0 88 0 1
+0 67 1 6
+0 77 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c9 c n9 c8 n8 celln1 celln2
+0
+3
+0 88 1 2
+0 67 1 6
+0 77 2 1
+1
+end_operator
+begin_operator
+homefromfreecell c9 c n9 c8 n8 celln2 celln3
+0
+3
+0 88 2 3
+0 67 1 6
+0 77 2 1
+1
+end_operator
+begin_operator
+homefromfreecell ca c n1 c0 n0 celln0 celln1
+0
+3
+0 88 0 1
+0 6 2 1
+0 0 0 1
+1
+end_operator
+begin_operator
+homefromfreecell ca c n1 c0 n0 celln1 celln2
+0
+3
+0 88 1 2
+0 6 2 1
+0 0 0 1
+1
+end_operator
+begin_operator
+homefromfreecell ca c n1 c0 n0 celln2 celln3
+0
+3
+0 88 2 3
+0 6 2 1
+0 0 0 1
+1
+end_operator
+begin_operator
+homefromfreecell d10 d n10 d9 n9 celln0 celln1
+0
+3
+0 88 0 1
+0 70 2 1
+0 69 1 5
+1
+end_operator
+begin_operator
+homefromfreecell d10 d n10 d9 n9 celln1 celln2
+0
+3
+0 88 1 2
+0 70 2 1
+0 69 1 5
+1
+end_operator
+begin_operator
+homefromfreecell d10 d n10 d9 n9 celln2 celln3
+0
+3
+0 88 2 3
+0 70 2 1
+0 69 1 5
+1
+end_operator
+begin_operator
+homefromfreecell d11 d n11 d10 n10 celln0 celln1
+0
+3
+0 88 0 1
+0 70 1 6
+0 90 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d11 d n11 d10 n10 celln1 celln2
+0
+3
+0 88 1 2
+0 70 1 6
+0 90 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d11 d n11 d10 n10 celln2 celln3
+0
+3
+0 88 2 3
+0 70 1 6
+0 90 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d2 d n2 da n1 celln0 celln1
+0
+3
+0 88 0 1
+0 17 2 1
+0 12 1 4
+1
+end_operator
+begin_operator
+homefromfreecell d2 d n2 da n1 celln1 celln2
+0
+3
+0 88 1 2
+0 17 2 1
+0 12 1 4
+1
+end_operator
+begin_operator
+homefromfreecell d2 d n2 da n1 celln2 celln3
+0
+3
+0 88 2 3
+0 17 2 1
+0 12 1 4
+1
+end_operator
+begin_operator
+homefromfreecell d3 d n3 d2 n2 celln0 celln1
+0
+3
+0 88 0 1
+0 17 1 4
+0 31 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d3 d n3 d2 n2 celln1 celln2
+0
+3
+0 88 1 2
+0 17 1 4
+0 31 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d3 d n3 d2 n2 celln2 celln3
+0
+3
+0 88 2 3
+0 17 1 4
+0 31 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d4 d n4 d3 n3 celln0 celln1
+0
+3
+0 88 0 1
+0 31 1 6
+0 42 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d4 d n4 d3 n3 celln1 celln2
+0
+3
+0 88 1 2
+0 31 1 6
+0 42 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d4 d n4 d3 n3 celln2 celln3
+0
+3
+0 88 2 3
+0 31 1 6
+0 42 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d5 d n5 d4 n4 celln0 celln1
+0
+3
+0 88 0 1
+0 42 1 6
+0 40 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d5 d n5 d4 n4 celln1 celln2
+0
+3
+0 88 1 2
+0 42 1 6
+0 40 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d5 d n5 d4 n4 celln2 celln3
+0
+3
+0 88 2 3
+0 42 1 6
+0 40 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d6 d n6 d5 n5 celln0 celln1
+0
+3
+0 88 0 1
+0 40 1 6
+0 57 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d6 d n6 d5 n5 celln1 celln2
+0
+3
+0 88 1 2
+0 40 1 6
+0 57 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d6 d n6 d5 n5 celln2 celln3
+0
+3
+0 88 2 3
+0 40 1 6
+0 57 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d7 d n7 d6 n6 celln0 celln1
+0
+3
+0 88 0 1
+0 57 1 6
+0 63 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d7 d n7 d6 n6 celln1 celln2
+0
+3
+0 88 1 2
+0 57 1 6
+0 63 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d7 d n7 d6 n6 celln2 celln3
+0
+3
+0 88 2 3
+0 57 1 6
+0 63 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d8 d n8 d7 n7 celln0 celln1
+0
+3
+0 88 0 1
+0 63 1 5
+0 75 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d8 d n8 d7 n7 celln1 celln2
+0
+3
+0 88 1 2
+0 63 1 5
+0 75 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d8 d n8 d7 n7 celln2 celln3
+0
+3
+0 88 2 3
+0 63 1 5
+0 75 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d9 d n9 d8 n8 celln0 celln1
+0
+3
+0 88 0 1
+0 75 1 6
+0 69 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d9 d n9 d8 n8 celln1 celln2
+0
+3
+0 88 1 2
+0 75 1 6
+0 69 2 1
+1
+end_operator
+begin_operator
+homefromfreecell d9 d n9 d8 n8 celln2 celln3
+0
+3
+0 88 2 3
+0 75 1 6
+0 69 2 1
+1
+end_operator
+begin_operator
+homefromfreecell da d n1 d0 n0 celln0 celln1
+0
+3
+0 88 0 1
+0 12 2 1
+0 3 0 1
+1
+end_operator
+begin_operator
+homefromfreecell da d n1 d0 n0 celln1 celln2
+0
+3
+0 88 1 2
+0 12 2 1
+0 3 0 1
+1
+end_operator
+begin_operator
+homefromfreecell da d n1 d0 n0 celln2 celln3
+0
+3
+0 88 2 3
+0 12 2 1
+0 3 0 1
+1
+end_operator
+begin_operator
+homefromfreecell h10 h n10 h9 n9 celln0 celln1
+0
+3
+0 88 0 1
+0 82 2 1
+0 81 1 6
+1
+end_operator
+begin_operator
+homefromfreecell h10 h n10 h9 n9 celln1 celln2
+0
+3
+0 88 1 2
+0 82 2 1
+0 81 1 6
+1
+end_operator
+begin_operator
+homefromfreecell h10 h n10 h9 n9 celln2 celln3
+0
+3
+0 88 2 3
+0 82 2 1
+0 81 1 6
+1
+end_operator
+begin_operator
+homefromfreecell h11 h n11 h10 n10 celln0 celln1
+0
+3
+0 88 0 1
+0 82 1 6
+0 91 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h11 h n11 h10 n10 celln1 celln2
+0
+3
+0 88 1 2
+0 82 1 6
+0 91 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h11 h n11 h10 n10 celln2 celln3
+0
+3
+0 88 2 3
+0 82 1 6
+0 91 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h2 h n2 ha n1 celln0 celln1
+0
+3
+0 88 0 1
+0 21 2 1
+0 10 1 4
+1
+end_operator
+begin_operator
+homefromfreecell h2 h n2 ha n1 celln1 celln2
+0
+3
+0 88 1 2
+0 21 2 1
+0 10 1 4
+1
+end_operator
+begin_operator
+homefromfreecell h2 h n2 ha n1 celln2 celln3
+0
+3
+0 88 2 3
+0 21 2 1
+0 10 1 4
+1
+end_operator
+begin_operator
+homefromfreecell h3 h n3 h2 n2 celln0 celln1
+0
+3
+0 88 0 1
+0 21 1 4
+0 27 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h3 h n3 h2 n2 celln1 celln2
+0
+3
+0 88 1 2
+0 21 1 4
+0 27 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h3 h n3 h2 n2 celln2 celln3
+0
+3
+0 88 2 3
+0 21 1 4
+0 27 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h4 h n4 h3 n3 celln0 celln1
+0
+3
+0 88 0 1
+0 27 1 6
+0 36 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h4 h n4 h3 n3 celln1 celln2
+0
+3
+0 88 1 2
+0 27 1 6
+0 36 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h4 h n4 h3 n3 celln2 celln3
+0
+3
+0 88 2 3
+0 27 1 6
+0 36 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h5 h n5 h4 n4 celln0 celln1
+0
+3
+0 88 0 1
+0 36 1 5
+0 38 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h5 h n5 h4 n4 celln1 celln2
+0
+3
+0 88 1 2
+0 36 1 5
+0 38 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h5 h n5 h4 n4 celln2 celln3
+0
+3
+0 88 2 3
+0 36 1 5
+0 38 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h6 h n6 h5 n5 celln0 celln1
+0
+3
+0 88 0 1
+0 38 1 6
+0 58 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h6 h n6 h5 n5 celln1 celln2
+0
+3
+0 88 1 2
+0 38 1 6
+0 58 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h6 h n6 h5 n5 celln2 celln3
+0
+3
+0 88 2 3
+0 38 1 6
+0 58 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h7 h n7 h6 n6 celln0 celln1
+0
+3
+0 88 0 1
+0 58 1 6
+0 60 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h7 h n7 h6 n6 celln1 celln2
+0
+3
+0 88 1 2
+0 58 1 6
+0 60 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h7 h n7 h6 n6 celln2 celln3
+0
+3
+0 88 2 3
+0 58 1 6
+0 60 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h8 h n8 h7 n7 celln0 celln1
+0
+3
+0 88 0 1
+0 60 1 6
+0 72 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h8 h n8 h7 n7 celln1 celln2
+0
+3
+0 88 1 2
+0 60 1 6
+0 72 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h8 h n8 h7 n7 celln2 celln3
+0
+3
+0 88 2 3
+0 60 1 6
+0 72 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h9 h n9 h8 n8 celln0 celln1
+0
+3
+0 88 0 1
+0 72 1 6
+0 81 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h9 h n9 h8 n8 celln1 celln2
+0
+3
+0 88 1 2
+0 72 1 6
+0 81 2 1
+1
+end_operator
+begin_operator
+homefromfreecell h9 h n9 h8 n8 celln2 celln3
+0
+3
+0 88 2 3
+0 72 1 6
+0 81 2 1
+1
+end_operator
+begin_operator
+homefromfreecell ha h n1 h0 n0 celln0 celln1
+0
+3
+0 88 0 1
+0 10 2 1
+0 2 0 1
+1
+end_operator
+begin_operator
+homefromfreecell ha h n1 h0 n0 celln1 celln2
+0
+3
+0 88 1 2
+0 10 2 1
+0 2 0 1
+1
+end_operator
+begin_operator
+homefromfreecell ha h n1 h0 n0 celln2 celln3
+0
+3
+0 88 2 3
+0 10 2 1
+0 2 0 1
+1
+end_operator
+begin_operator
+homefromfreecell s10 s n10 s9 n9 celln0 celln1
+0
+3
+0 88 0 1
+0 86 2 1
+0 78 1 6
+1
+end_operator
+begin_operator
+homefromfreecell s10 s n10 s9 n9 celln1 celln2
+0
+3
+0 88 1 2
+0 86 2 1
+0 78 1 6
+1
+end_operator
+begin_operator
+homefromfreecell s10 s n10 s9 n9 celln2 celln3
+0
+3
+0 88 2 3
+0 86 2 1
+0 78 1 6
+1
+end_operator
+begin_operator
+homefromfreecell s11 s n11 s10 n10 celln0 celln1
+0
+3
+0 88 0 1
+0 86 1 6
+0 93 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s11 s n11 s10 n10 celln1 celln2
+0
+3
+0 88 1 2
+0 86 1 6
+0 93 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s11 s n11 s10 n10 celln2 celln3
+0
+3
+0 88 2 3
+0 86 1 6
+0 93 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s2 s n2 sa n1 celln0 celln1
+0
+3
+0 88 0 1
+0 19 2 1
+0 8 1 4
+1
+end_operator
+begin_operator
+homefromfreecell s2 s n2 sa n1 celln1 celln2
+0
+3
+0 88 1 2
+0 19 2 1
+0 8 1 4
+1
+end_operator
+begin_operator
+homefromfreecell s2 s n2 sa n1 celln2 celln3
+0
+3
+0 88 2 3
+0 19 2 1
+0 8 1 4
+1
+end_operator
+begin_operator
+homefromfreecell s3 s n3 s2 n2 celln0 celln1
+0
+3
+0 88 0 1
+0 19 1 4
+0 25 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s3 s n3 s2 n2 celln1 celln2
+0
+3
+0 88 1 2
+0 19 1 4
+0 25 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s3 s n3 s2 n2 celln2 celln3
+0
+3
+0 88 2 3
+0 19 1 4
+0 25 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s4 s n4 s3 n3 celln0 celln1
+0
+3
+0 88 0 1
+0 25 1 6
+0 29 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s4 s n4 s3 n3 celln1 celln2
+0
+3
+0 88 1 2
+0 25 1 6
+0 29 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s4 s n4 s3 n3 celln2 celln3
+0
+3
+0 88 2 3
+0 25 1 6
+0 29 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s5 s n5 s4 n4 celln0 celln1
+0
+3
+0 88 0 1
+0 29 1 6
+0 44 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s5 s n5 s4 n4 celln1 celln2
+0
+3
+0 88 1 2
+0 29 1 6
+0 44 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s5 s n5 s4 n4 celln2 celln3
+0
+3
+0 88 2 3
+0 29 1 6
+0 44 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s6 s n6 s5 n5 celln0 celln1
+0
+3
+0 88 0 1
+0 44 1 6
+0 46 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s6 s n6 s5 n5 celln1 celln2
+0
+3
+0 88 1 2
+0 44 1 6
+0 46 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s6 s n6 s5 n5 celln2 celln3
+0
+3
+0 88 2 3
+0 44 1 6
+0 46 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s7 s n7 s6 n6 celln0 celln1
+0
+3
+0 88 0 1
+0 46 1 6
+0 74 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s7 s n7 s6 n6 celln1 celln2
+0
+3
+0 88 1 2
+0 46 1 6
+0 74 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s7 s n7 s6 n6 celln2 celln3
+0
+3
+0 88 2 3
+0 46 1 6
+0 74 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s8 s n8 s7 n7 celln0 celln1
+0
+3
+0 88 0 1
+0 74 1 6
+0 79 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s8 s n8 s7 n7 celln1 celln2
+0
+3
+0 88 1 2
+0 74 1 6
+0 79 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s8 s n8 s7 n7 celln2 celln3
+0
+3
+0 88 2 3
+0 74 1 6
+0 79 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s9 s n9 s8 n8 celln0 celln1
+0
+3
+0 88 0 1
+0 79 1 6
+0 78 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s9 s n9 s8 n8 celln1 celln2
+0
+3
+0 88 1 2
+0 79 1 6
+0 78 2 1
+1
+end_operator
+begin_operator
+homefromfreecell s9 s n9 s8 n8 celln2 celln3
+0
+3
+0 88 2 3
+0 79 1 6
+0 78 2 1
+1
+end_operator
+begin_operator
+homefromfreecell sa s n1 s0 n0 celln0 celln1
+0
+3
+0 88 0 1
+0 8 2 1
+0 1 0 1
+1
+end_operator
+begin_operator
+homefromfreecell sa s n1 s0 n0 celln1 celln2
+0
+3
+0 88 1 2
+0 8 2 1
+0 1 0 1
+1
+end_operator
+begin_operator
+homefromfreecell sa s n1 s0 n0 celln2 celln3
+0
+3
+0 88 2 3
+0 8 2 1
+0 1 0 1
+1
+end_operator
+begin_operator
+move c10 d11 h11
+1
+84 0
+2
+0 90 3 0
+0 91 0 3
+1
+end_operator
+begin_operator
+move c10 h11 d11
+1
+84 0
+2
+0 90 0 3
+0 91 3 0
+1
+end_operator
+begin_operator
+move c10 s9 d11
+1
+84 0
+2
+0 90 0 3
+0 78 3 0
+1
+end_operator
+begin_operator
+move c10 s9 h11
+1
+84 0
+2
+0 91 0 3
+0 78 3 0
+1
+end_operator
+begin_operator
+move c2 c4 d3
+1
+16 0
+2
+0 32 3 0
+0 31 0 3
+1
+end_operator
+begin_operator
+move c2 c4 h3
+1
+16 0
+2
+0 32 3 0
+0 27 0 3
+1
+end_operator
+begin_operator
+move c2 d3 h3
+1
+16 0
+2
+0 31 3 0
+0 27 0 3
+1
+end_operator
+begin_operator
+move c2 h3 d3
+1
+16 0
+2
+0 31 0 3
+0 27 3 0
+1
+end_operator
+begin_operator
+move c3 d4 h4
+1
+34 0
+2
+0 42 3 0
+0 36 0 3
+1
+end_operator
+begin_operator
+move c3 d5 d4
+1
+34 0
+2
+0 42 0 3
+0 40 3 0
+1
+end_operator
+begin_operator
+move c3 d5 h4
+1
+34 0
+2
+0 40 3 0
+0 36 0 3
+1
+end_operator
+begin_operator
+move c3 h4 d4
+1
+34 0
+2
+0 42 0 3
+0 36 3 0
+1
+end_operator
+begin_operator
+move c4 d5 h5
+1
+32 0
+2
+0 40 4 0
+0 38 0 3
+1
+end_operator
+begin_operator
+move c4 h10 d5
+1
+32 0
+2
+0 40 0 4
+0 82 3 0
+1
+end_operator
+begin_operator
+move c4 h10 h5
+1
+32 0
+2
+0 82 3 0
+0 38 0 3
+1
+end_operator
+begin_operator
+move c4 h5 d5
+1
+32 0
+2
+0 40 0 4
+0 38 3 0
+1
+end_operator
+begin_operator
+move c5 c11 d6
+1
+56 0
+2
+0 92 3 0
+0 57 0 3
+1
+end_operator
+begin_operator
+move c5 c11 h6
+1
+56 0
+2
+0 92 3 0
+0 58 0 3
+1
+end_operator
+begin_operator
+move c5 d6 h6
+1
+56 0
+2
+0 57 3 0
+0 58 0 3
+1
+end_operator
+begin_operator
+move c5 h6 d6
+1
+56 0
+2
+0 57 0 3
+0 58 3 0
+1
+end_operator
+begin_operator
+move c6 d7 h7
+1
+62 0
+2
+0 63 3 0
+0 60 0 3
+1
+end_operator
+begin_operator
+move c6 h7 d7
+1
+62 0
+2
+0 63 0 3
+0 60 3 0
+1
+end_operator
+begin_operator
+move c6 s10 d7
+1
+62 0
+2
+0 63 0 3
+0 86 3 0
+1
+end_operator
+begin_operator
+move c6 s10 h7
+1
+62 0
+2
+0 60 0 3
+0 86 3 0
+1
+end_operator
+begin_operator
+move c7 d8 h8
+1
+65 0
+2
+0 75 3 0
+0 72 0 3
+1
+end_operator
+begin_operator
+move c7 h8 d8
+1
+65 0
+2
+0 75 0 3
+0 72 3 0
+1
+end_operator
+begin_operator
+move c7 s11 d8
+1
+65 0
+2
+0 75 0 3
+0 93 3 0
+1
+end_operator
+begin_operator
+move c7 s11 h8
+1
+65 0
+2
+0 72 0 3
+0 93 3 0
+1
+end_operator
+begin_operator
+move c8 d9 h9
+1
+67 0
+2
+0 69 3 0
+0 81 0 3
+1
+end_operator
+begin_operator
+move c8 h11 d9
+1
+67 0
+2
+0 69 0 3
+0 91 4 0
+1
+end_operator
+begin_operator
+move c8 h11 h9
+1
+67 0
+2
+0 91 4 0
+0 81 0 3
+1
+end_operator
+begin_operator
+move c8 h9 d9
+1
+67 0
+2
+0 69 0 3
+0 81 3 0
+1
+end_operator
+begin_operator
+move c9 d10 h10
+1
+77 0
+2
+0 70 3 0
+0 82 0 4
+1
+end_operator
+begin_operator
+move c9 h10 d10
+1
+77 0
+2
+0 70 0 3
+0 82 4 0
+1
+end_operator
+begin_operator
+move c9 s2 d10
+1
+77 0
+2
+0 70 0 3
+0 19 3 0
+1
+end_operator
+begin_operator
+move c9 s2 h10
+1
+77 0
+2
+0 82 0 4
+0 19 3 0
+1
+end_operator
+begin_operator
+move d10 c11 s11
+1
+70 0
+2
+0 92 4 0
+0 93 0 4
+1
+end_operator
+begin_operator
+move d10 h2 c11
+1
+70 0
+2
+0 92 0 4
+0 21 3 0
+1
+end_operator
+begin_operator
+move d10 h2 s11
+1
+70 0
+2
+0 21 3 0
+0 93 0 4
+1
+end_operator
+begin_operator
+move d10 s11 c11
+1
+70 0
+2
+0 92 0 4
+0 93 4 0
+1
+end_operator
+begin_operator
+move d2 c3 s3
+1
+17 0
+2
+0 34 3 0
+0 25 0 3
+1
+end_operator
+begin_operator
+move d2 s3 c3
+1
+17 0
+2
+0 34 0 3
+0 25 3 0
+1
+end_operator
+begin_operator
+move d3 c4 s4
+1
+31 0
+2
+0 32 4 0
+0 29 0 4
+1
+end_operator
+begin_operator
+move d3 ca c4
+1
+31 0
+2
+0 32 0 4
+0 6 3 0
+1
+end_operator
+begin_operator
+move d3 ca s4
+1
+31 0
+2
+0 6 3 0
+0 29 0 4
+1
+end_operator
+begin_operator
+move d3 s4 c4
+1
+31 0
+2
+0 32 0 4
+0 29 4 0
+1
+end_operator
+begin_operator
+move d4 c5 s5
+1
+42 0
+2
+0 56 3 0
+0 44 0 3
+1
+end_operator
+begin_operator
+move d4 s5 c5
+1
+42 0
+2
+0 56 0 3
+0 44 3 0
+1
+end_operator
+begin_operator
+move d4 s6 c5
+1
+42 0
+2
+0 56 0 3
+0 46 3 0
+1
+end_operator
+begin_operator
+move d4 s6 s5
+1
+42 0
+2
+0 44 0 3
+0 46 3 0
+1
+end_operator
+begin_operator
+move d5 c6 s6
+1
+40 0
+2
+0 62 3 0
+0 46 0 4
+1
+end_operator
+begin_operator
+move d5 c7 c6
+1
+40 0
+2
+0 62 0 3
+0 65 3 0
+1
+end_operator
+begin_operator
+move d5 c7 s6
+1
+40 0
+2
+0 65 3 0
+0 46 0 4
+1
+end_operator
+begin_operator
+move d5 s6 c6
+1
+40 0
+2
+0 62 0 3
+0 46 4 0
+1
+end_operator
+begin_operator
+move d6 c7 s7
+1
+57 0
+2
+0 65 4 0
+0 74 0 3
+1
+end_operator
+begin_operator
+move d6 d4 c7
+1
+57 0
+2
+0 65 0 4
+0 42 4 0
+1
+end_operator
+begin_operator
+move d6 d4 s7
+1
+57 0
+2
+0 42 4 0
+0 74 0 3
+1
+end_operator
+begin_operator
+move d6 s7 c7
+1
+57 0
+2
+0 65 0 4
+0 74 3 0
+1
+end_operator
+begin_operator
+move d7 c8 s8
+1
+63 0
+2
+0 67 3 0
+0 79 0 3
+1
+end_operator
+begin_operator
+move d7 h8 c8
+1
+63 0
+2
+0 67 0 3
+0 72 4 0
+1
+end_operator
+begin_operator
+move d7 h8 s8
+1
+63 0
+2
+0 72 4 0
+0 79 0 3
+1
+end_operator
+begin_operator
+move d7 s8 c8
+1
+63 0
+2
+0 67 0 3
+0 79 3 0
+1
+end_operator
+begin_operator
+move d8 c6 c9
+1
+75 0
+2
+0 62 4 0
+0 77 0 3
+1
+end_operator
+begin_operator
+move d8 c6 s9
+1
+75 0
+2
+0 62 4 0
+0 78 0 4
+1
+end_operator
+begin_operator
+move d8 c9 s9
+1
+75 0
+2
+0 77 3 0
+0 78 0 4
+1
+end_operator
+begin_operator
+move d8 s9 c9
+1
+75 0
+2
+0 77 0 3
+0 78 4 0
+1
+end_operator
+begin_operator
+move d9 c10 s10
+1
+69 0
+2
+0 84 3 0
+0 86 0 4
+1
+end_operator
+begin_operator
+move d9 s10 c10
+1
+69 0
+2
+0 84 0 3
+0 86 4 0
+1
+end_operator
+begin_operator
+move d9 s3 c10
+1
+69 0
+2
+0 84 0 3
+0 25 4 0
+1
+end_operator
+begin_operator
+move d9 s3 s10
+1
+69 0
+2
+0 86 0 4
+0 25 4 0
+1
+end_operator
+begin_operator
+move h10 c11 s11
+1
+82 0
+2
+0 92 5 0
+0 93 0 5
+1
+end_operator
+begin_operator
+move h10 c9 c11
+1
+82 0
+2
+0 92 0 5
+0 77 4 0
+1
+end_operator
+begin_operator
+move h10 c9 s11
+1
+82 0
+2
+0 77 4 0
+0 93 0 5
+1
+end_operator
+begin_operator
+move h10 s11 c11
+1
+82 0
+2
+0 92 0 5
+0 93 5 0
+1
+end_operator
+begin_operator
+move h2 c3 s3
+1
+21 0
+2
+0 34 4 0
+0 25 0 5
+1
+end_operator
+begin_operator
+move h2 h5 c3
+1
+21 0
+2
+0 34 0 4
+0 38 4 0
+1
+end_operator
+begin_operator
+move h2 h5 s3
+1
+21 0
+2
+0 38 4 0
+0 25 0 5
+1
+end_operator
+begin_operator
+move h2 s3 c3
+1
+21 0
+2
+0 34 0 4
+0 25 5 0
+1
+end_operator
+begin_operator
+move h3 c4 s4
+1
+27 0
+2
+0 32 5 0
+0 29 0 5
+1
+end_operator
+begin_operator
+move h3 s4 c4
+1
+27 0
+2
+0 32 0 5
+0 29 5 0
+1
+end_operator
+begin_operator
+move h3 sa c4
+1
+27 0
+2
+0 32 0 5
+0 8 3 0
+1
+end_operator
+begin_operator
+move h3 sa s4
+1
+27 0
+2
+0 29 0 5
+0 8 3 0
+1
+end_operator
+begin_operator
+move h4 c5 s5
+1
+36 0
+2
+0 56 4 0
+0 44 0 4
+1
+end_operator
+begin_operator
+move h4 d10 c5
+1
+36 0
+2
+0 56 0 4
+0 70 4 0
+1
+end_operator
+begin_operator
+move h4 d10 s5
+1
+36 0
+2
+0 70 4 0
+0 44 0 4
+1
+end_operator
+begin_operator
+move h4 s5 c5
+1
+36 0
+2
+0 56 0 4
+0 44 4 0
+1
+end_operator
+begin_operator
+move h5 c6 s6
+1
+38 0
+2
+0 62 5 0
+0 46 0 5
+1
+end_operator
+begin_operator
+move h5 c8 c6
+1
+38 0
+2
+0 62 0 5
+0 67 4 0
+1
+end_operator
+begin_operator
+move h5 c8 s6
+1
+38 0
+2
+0 67 4 0
+0 46 0 5
+1
+end_operator
+begin_operator
+move h5 s6 c6
+1
+38 0
+2
+0 62 0 5
+0 46 5 0
+1
+end_operator
+begin_operator
+move h6 c7 s7
+1
+58 0
+2
+0 65 5 0
+0 74 0 4
+1
+end_operator
+begin_operator
+move h6 d6 c7
+1
+58 0
+2
+0 65 0 5
+0 57 4 0
+1
+end_operator
+begin_operator
+move h6 d6 s7
+1
+58 0
+2
+0 57 4 0
+0 74 0 4
+1
+end_operator
+begin_operator
+move h6 s7 c7
+1
+58 0
+2
+0 65 0 5
+0 74 4 0
+1
+end_operator
+begin_operator
+move h7 c8 s8
+1
+60 0
+2
+0 67 5 0
+0 79 0 5
+1
+end_operator
+begin_operator
+move h7 d3 c8
+1
+60 0
+2
+0 67 0 5
+0 31 4 0
+1
+end_operator
+begin_operator
+move h7 d3 s8
+1
+60 0
+2
+0 31 4 0
+0 79 0 5
+1
+end_operator
+begin_operator
+move h7 s8 c8
+1
+60 0
+2
+0 67 0 5
+0 79 5 0
+1
+end_operator
+begin_operator
+move h8 c5 c9
+1
+72 0
+2
+0 56 5 0
+0 77 0 5
+1
+end_operator
+begin_operator
+move h8 c5 s9
+1
+72 0
+2
+0 56 5 0
+0 78 0 5
+1
+end_operator
+begin_operator
+move h8 c9 s9
+1
+72 0
+2
+0 77 5 0
+0 78 0 5
+1
+end_operator
+begin_operator
+move h8 s9 c9
+1
+72 0
+2
+0 77 0 5
+0 78 5 0
+1
+end_operator
+begin_operator
+move h9 c10 s10
+1
+81 0
+2
+0 84 4 0
+0 86 0 5
+1
+end_operator
+begin_operator
+move h9 d2 c10
+1
+81 0
+2
+0 84 0 4
+0 17 3 0
+1
+end_operator
+begin_operator
+move h9 d2 s10
+1
+81 0
+2
+0 17 3 0
+0 86 0 5
+1
+end_operator
+begin_operator
+move h9 s10 c10
+1
+81 0
+2
+0 84 0 4
+0 86 5 0
+1
+end_operator
+begin_operator
+move s10 d11 h11
+1
+86 0
+2
+0 90 4 0
+0 91 0 5
+1
+end_operator
+begin_operator
+move s10 h11 d11
+1
+86 0
+2
+0 90 0 4
+0 91 5 0
+1
+end_operator
+begin_operator
+move s10 s7 d11
+1
+86 0
+2
+0 90 0 4
+0 74 5 0
+1
+end_operator
+begin_operator
+move s10 s7 h11
+1
+86 0
+2
+0 91 0 5
+0 74 5 0
+1
+end_operator
+begin_operator
+move s2 d3 h3
+1
+19 0
+2
+0 31 5 0
+0 27 0 5
+1
+end_operator
+begin_operator
+move s2 h3 d3
+1
+19 0
+2
+0 31 0 5
+0 27 5 0
+1
+end_operator
+begin_operator
+move s2 s5 d3
+1
+19 0
+2
+0 31 0 5
+0 44 5 0
+1
+end_operator
+begin_operator
+move s2 s5 h3
+1
+19 0
+2
+0 27 0 5
+0 44 5 0
+1
+end_operator
+begin_operator
+move s3 d4 h4
+1
+25 0
+2
+0 42 5 0
+0 36 0 4
+1
+end_operator
+begin_operator
+move s3 h4 d4
+1
+25 0
+2
+0 42 0 5
+0 36 4 0
+1
+end_operator
+begin_operator
+move s4 d5 h5
+1
+29 0
+2
+0 40 5 0
+0 38 0 5
+1
+end_operator
+begin_operator
+move s4 h5 d5
+1
+29 0
+2
+0 40 0 5
+0 38 5 0
+1
+end_operator
+begin_operator
+move s5 c10 d6
+1
+44 0
+2
+0 84 5 0
+0 57 0 5
+1
+end_operator
+begin_operator
+move s5 c10 h6
+1
+44 0
+2
+0 84 5 0
+0 58 0 5
+1
+end_operator
+begin_operator
+move s5 d6 h6
+1
+44 0
+2
+0 57 5 0
+0 58 0 5
+1
+end_operator
+begin_operator
+move s5 h6 d6
+1
+44 0
+2
+0 57 0 5
+0 58 5 0
+1
+end_operator
+begin_operator
+move s6 c3 d7
+1
+46 0
+2
+0 34 5 0
+0 63 0 4
+1
+end_operator
+begin_operator
+move s6 c3 h7
+1
+46 0
+2
+0 34 5 0
+0 60 0 5
+1
+end_operator
+begin_operator
+move s6 d7 h7
+1
+46 0
+2
+0 63 4 0
+0 60 0 5
+1
+end_operator
+begin_operator
+move s6 h7 d7
+1
+46 0
+2
+0 63 0 4
+0 60 5 0
+1
+end_operator
+begin_operator
+move s7 d11 d8
+1
+74 0
+2
+0 90 5 0
+0 75 0 4
+1
+end_operator
+begin_operator
+move s7 d11 h8
+1
+74 0
+2
+0 90 5 0
+0 72 0 5
+1
+end_operator
+begin_operator
+move s7 d8 h8
+1
+74 0
+2
+0 75 4 0
+0 72 0 5
+1
+end_operator
+begin_operator
+move s7 h8 d8
+1
+74 0
+2
+0 75 0 4
+0 72 5 0
+1
+end_operator
+begin_operator
+move s8 d8 d9
+1
+79 0
+2
+0 75 5 0
+0 69 0 4
+1
+end_operator
+begin_operator
+move s8 d8 h9
+1
+79 0
+2
+0 75 5 0
+0 81 0 4
+1
+end_operator
+begin_operator
+move s8 d9 h9
+1
+79 0
+2
+0 69 4 0
+0 81 0 4
+1
+end_operator
+begin_operator
+move s8 h9 d9
+1
+79 0
+2
+0 69 0 4
+0 81 4 0
+1
+end_operator
+begin_operator
+move s9 d10 h10
+1
+78 0
+2
+0 70 5 0
+0 82 0 5
+1
+end_operator
+begin_operator
+move s9 da d10
+1
+78 0
+2
+0 70 0 5
+0 12 3 0
+1
+end_operator
+begin_operator
+move s9 da h10
+1
+78 0
+2
+0 12 3 0
+0 82 0 5
+1
+end_operator
+begin_operator
+move s9 h10 d10
+1
+78 0
+2
+0 70 0 5
+0 82 5 0
+1
+end_operator
+begin_operator
+move-b c10 d11 coln0 coln1
+1
+84 0
+3
+0 85 0 1
+0 90 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c10 d11 coln1 coln2
+1
+84 0
+3
+0 85 0 1
+0 90 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c10 d11 coln2 coln3
+1
+84 0
+3
+0 85 0 1
+0 90 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c10 d11 coln3 coln4
+1
+84 0
+3
+0 85 0 1
+0 90 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c10 d11 coln4 coln5
+1
+84 0
+3
+0 85 0 1
+0 90 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c10 d11 coln5 coln6
+1
+84 0
+3
+0 85 0 1
+0 90 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c10 d11 coln6 coln7
+1
+84 0
+3
+0 85 0 1
+0 90 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c10 d11 coln7 coln8
+1
+84 0
+3
+0 85 0 1
+0 90 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c10 h11 coln0 coln1
+1
+84 0
+3
+0 85 0 1
+0 91 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c10 h11 coln1 coln2
+1
+84 0
+3
+0 85 0 1
+0 91 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c10 h11 coln2 coln3
+1
+84 0
+3
+0 85 0 1
+0 91 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c10 h11 coln3 coln4
+1
+84 0
+3
+0 85 0 1
+0 91 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c10 h11 coln4 coln5
+1
+84 0
+3
+0 85 0 1
+0 91 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c10 h11 coln5 coln6
+1
+84 0
+3
+0 85 0 1
+0 91 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c10 h11 coln6 coln7
+1
+84 0
+3
+0 85 0 1
+0 91 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c10 h11 coln7 coln8
+1
+84 0
+3
+0 85 0 1
+0 91 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c2 d3 coln0 coln1
+1
+16 0
+3
+0 23 0 3
+0 31 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c2 d3 coln1 coln2
+1
+16 0
+3
+0 23 0 3
+0 31 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c2 d3 coln2 coln3
+1
+16 0
+3
+0 23 0 3
+0 31 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c2 d3 coln3 coln4
+1
+16 0
+3
+0 23 0 3
+0 31 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c2 d3 coln4 coln5
+1
+16 0
+3
+0 23 0 3
+0 31 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c2 d3 coln5 coln6
+1
+16 0
+3
+0 23 0 3
+0 31 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c2 d3 coln6 coln7
+1
+16 0
+3
+0 23 0 3
+0 31 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c2 d3 coln7 coln8
+1
+16 0
+3
+0 23 0 3
+0 31 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c2 h3 coln0 coln1
+1
+16 0
+3
+0 23 0 3
+0 27 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c2 h3 coln1 coln2
+1
+16 0
+3
+0 23 0 3
+0 27 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c2 h3 coln2 coln3
+1
+16 0
+3
+0 23 0 3
+0 27 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c2 h3 coln3 coln4
+1
+16 0
+3
+0 23 0 3
+0 27 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c2 h3 coln4 coln5
+1
+16 0
+3
+0 23 0 3
+0 27 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c2 h3 coln5 coln6
+1
+16 0
+3
+0 23 0 3
+0 27 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c2 h3 coln6 coln7
+1
+16 0
+3
+0 23 0 3
+0 27 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c2 h3 coln7 coln8
+1
+16 0
+3
+0 23 0 3
+0 27 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c3 d4 coln0 coln1
+1
+34 0
+3
+0 35 0 1
+0 42 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c3 d4 coln1 coln2
+1
+34 0
+3
+0 35 0 1
+0 42 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c3 d4 coln2 coln3
+1
+34 0
+3
+0 35 0 1
+0 42 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c3 d4 coln3 coln4
+1
+34 0
+3
+0 35 0 1
+0 42 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c3 d4 coln4 coln5
+1
+34 0
+3
+0 35 0 1
+0 42 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c3 d4 coln5 coln6
+1
+34 0
+3
+0 35 0 1
+0 42 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c3 d4 coln6 coln7
+1
+34 0
+3
+0 35 0 1
+0 42 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c3 d4 coln7 coln8
+1
+34 0
+3
+0 35 0 1
+0 42 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c3 h4 coln0 coln1
+1
+34 0
+3
+0 35 0 1
+0 36 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c3 h4 coln1 coln2
+1
+34 0
+3
+0 35 0 1
+0 36 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c3 h4 coln2 coln3
+1
+34 0
+3
+0 35 0 1
+0 36 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c3 h4 coln3 coln4
+1
+34 0
+3
+0 35 0 1
+0 36 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c3 h4 coln4 coln5
+1
+34 0
+3
+0 35 0 1
+0 36 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c3 h4 coln5 coln6
+1
+34 0
+3
+0 35 0 1
+0 36 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c3 h4 coln6 coln7
+1
+34 0
+3
+0 35 0 1
+0 36 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c3 h4 coln7 coln8
+1
+34 0
+3
+0 35 0 1
+0 36 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c4 d5 coln0 coln1
+1
+32 0
+3
+0 33 0 1
+0 40 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c4 d5 coln1 coln2
+1
+32 0
+3
+0 33 0 1
+0 40 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c4 d5 coln2 coln3
+1
+32 0
+3
+0 33 0 1
+0 40 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c4 d5 coln3 coln4
+1
+32 0
+3
+0 33 0 1
+0 40 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c4 d5 coln4 coln5
+1
+32 0
+3
+0 33 0 1
+0 40 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c4 d5 coln5 coln6
+1
+32 0
+3
+0 33 0 1
+0 40 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c4 d5 coln6 coln7
+1
+32 0
+3
+0 33 0 1
+0 40 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c4 d5 coln7 coln8
+1
+32 0
+3
+0 33 0 1
+0 40 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c4 h5 coln0 coln1
+1
+32 0
+3
+0 33 0 1
+0 38 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c4 h5 coln1 coln2
+1
+32 0
+3
+0 33 0 1
+0 38 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c4 h5 coln2 coln3
+1
+32 0
+3
+0 33 0 1
+0 38 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c4 h5 coln3 coln4
+1
+32 0
+3
+0 33 0 1
+0 38 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c4 h5 coln4 coln5
+1
+32 0
+3
+0 33 0 1
+0 38 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c4 h5 coln5 coln6
+1
+32 0
+3
+0 33 0 1
+0 38 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c4 h5 coln6 coln7
+1
+32 0
+3
+0 33 0 1
+0 38 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c4 h5 coln7 coln8
+1
+32 0
+3
+0 33 0 1
+0 38 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c5 d6 coln0 coln1
+1
+56 0
+3
+0 55 0 1
+0 57 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c5 d6 coln1 coln2
+1
+56 0
+3
+0 55 0 1
+0 57 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c5 d6 coln2 coln3
+1
+56 0
+3
+0 55 0 1
+0 57 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c5 d6 coln3 coln4
+1
+56 0
+3
+0 55 0 1
+0 57 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c5 d6 coln4 coln5
+1
+56 0
+3
+0 55 0 1
+0 57 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c5 d6 coln5 coln6
+1
+56 0
+3
+0 55 0 1
+0 57 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c5 d6 coln6 coln7
+1
+56 0
+3
+0 55 0 1
+0 57 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c5 d6 coln7 coln8
+1
+56 0
+3
+0 55 0 1
+0 57 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c5 h6 coln0 coln1
+1
+56 0
+3
+0 55 0 1
+0 58 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c5 h6 coln1 coln2
+1
+56 0
+3
+0 55 0 1
+0 58 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c5 h6 coln2 coln3
+1
+56 0
+3
+0 55 0 1
+0 58 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c5 h6 coln3 coln4
+1
+56 0
+3
+0 55 0 1
+0 58 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c5 h6 coln4 coln5
+1
+56 0
+3
+0 55 0 1
+0 58 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c5 h6 coln5 coln6
+1
+56 0
+3
+0 55 0 1
+0 58 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c5 h6 coln6 coln7
+1
+56 0
+3
+0 55 0 1
+0 58 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c5 h6 coln7 coln8
+1
+56 0
+3
+0 55 0 1
+0 58 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c6 d7 coln0 coln1
+1
+62 0
+3
+0 61 0 1
+0 63 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c6 d7 coln1 coln2
+1
+62 0
+3
+0 61 0 1
+0 63 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c6 d7 coln2 coln3
+1
+62 0
+3
+0 61 0 1
+0 63 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c6 d7 coln3 coln4
+1
+62 0
+3
+0 61 0 1
+0 63 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c6 d7 coln4 coln5
+1
+62 0
+3
+0 61 0 1
+0 63 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c6 d7 coln5 coln6
+1
+62 0
+3
+0 61 0 1
+0 63 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c6 d7 coln6 coln7
+1
+62 0
+3
+0 61 0 1
+0 63 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c6 d7 coln7 coln8
+1
+62 0
+3
+0 61 0 1
+0 63 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c6 h7 coln0 coln1
+1
+62 0
+3
+0 61 0 1
+0 60 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c6 h7 coln1 coln2
+1
+62 0
+3
+0 61 0 1
+0 60 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c6 h7 coln2 coln3
+1
+62 0
+3
+0 61 0 1
+0 60 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c6 h7 coln3 coln4
+1
+62 0
+3
+0 61 0 1
+0 60 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c6 h7 coln4 coln5
+1
+62 0
+3
+0 61 0 1
+0 60 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c6 h7 coln5 coln6
+1
+62 0
+3
+0 61 0 1
+0 60 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c6 h7 coln6 coln7
+1
+62 0
+3
+0 61 0 1
+0 60 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c6 h7 coln7 coln8
+1
+62 0
+3
+0 61 0 1
+0 60 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c7 d8 coln0 coln1
+1
+65 0
+3
+0 66 0 1
+0 75 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c7 d8 coln1 coln2
+1
+65 0
+3
+0 66 0 1
+0 75 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c7 d8 coln2 coln3
+1
+65 0
+3
+0 66 0 1
+0 75 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c7 d8 coln3 coln4
+1
+65 0
+3
+0 66 0 1
+0 75 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c7 d8 coln4 coln5
+1
+65 0
+3
+0 66 0 1
+0 75 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c7 d8 coln5 coln6
+1
+65 0
+3
+0 66 0 1
+0 75 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c7 d8 coln6 coln7
+1
+65 0
+3
+0 66 0 1
+0 75 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c7 d8 coln7 coln8
+1
+65 0
+3
+0 66 0 1
+0 75 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c7 h8 coln0 coln1
+1
+65 0
+3
+0 66 0 1
+0 72 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c7 h8 coln1 coln2
+1
+65 0
+3
+0 66 0 1
+0 72 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c7 h8 coln2 coln3
+1
+65 0
+3
+0 66 0 1
+0 72 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c7 h8 coln3 coln4
+1
+65 0
+3
+0 66 0 1
+0 72 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c7 h8 coln4 coln5
+1
+65 0
+3
+0 66 0 1
+0 72 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c7 h8 coln5 coln6
+1
+65 0
+3
+0 66 0 1
+0 72 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c7 h8 coln6 coln7
+1
+65 0
+3
+0 66 0 1
+0 72 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c7 h8 coln7 coln8
+1
+65 0
+3
+0 66 0 1
+0 72 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c8 d9 coln0 coln1
+1
+67 0
+3
+0 68 0 1
+0 69 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c8 d9 coln1 coln2
+1
+67 0
+3
+0 68 0 1
+0 69 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c8 d9 coln2 coln3
+1
+67 0
+3
+0 68 0 1
+0 69 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c8 d9 coln3 coln4
+1
+67 0
+3
+0 68 0 1
+0 69 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c8 d9 coln4 coln5
+1
+67 0
+3
+0 68 0 1
+0 69 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c8 d9 coln5 coln6
+1
+67 0
+3
+0 68 0 1
+0 69 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c8 d9 coln6 coln7
+1
+67 0
+3
+0 68 0 1
+0 69 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c8 d9 coln7 coln8
+1
+67 0
+3
+0 68 0 1
+0 69 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c8 h9 coln0 coln1
+1
+67 0
+3
+0 68 0 1
+0 81 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c8 h9 coln1 coln2
+1
+67 0
+3
+0 68 0 1
+0 81 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c8 h9 coln2 coln3
+1
+67 0
+3
+0 68 0 1
+0 81 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c8 h9 coln3 coln4
+1
+67 0
+3
+0 68 0 1
+0 81 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c8 h9 coln4 coln5
+1
+67 0
+3
+0 68 0 1
+0 81 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c8 h9 coln5 coln6
+1
+67 0
+3
+0 68 0 1
+0 81 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c8 h9 coln6 coln7
+1
+67 0
+3
+0 68 0 1
+0 81 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c8 h9 coln7 coln8
+1
+67 0
+3
+0 68 0 1
+0 81 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c9 d10 coln0 coln1
+1
+77 0
+3
+0 51 0 1
+0 70 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c9 d10 coln1 coln2
+1
+77 0
+3
+0 51 0 1
+0 70 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c9 d10 coln2 coln3
+1
+77 0
+3
+0 51 0 1
+0 70 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c9 d10 coln3 coln4
+1
+77 0
+3
+0 51 0 1
+0 70 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c9 d10 coln4 coln5
+1
+77 0
+3
+0 51 0 1
+0 70 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c9 d10 coln5 coln6
+1
+77 0
+3
+0 51 0 1
+0 70 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c9 d10 coln6 coln7
+1
+77 0
+3
+0 51 0 1
+0 70 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c9 d10 coln7 coln8
+1
+77 0
+3
+0 51 0 1
+0 70 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b c9 h10 coln0 coln1
+1
+77 0
+3
+0 51 0 1
+0 82 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b c9 h10 coln1 coln2
+1
+77 0
+3
+0 51 0 1
+0 82 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b c9 h10 coln2 coln3
+1
+77 0
+3
+0 51 0 1
+0 82 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b c9 h10 coln3 coln4
+1
+77 0
+3
+0 51 0 1
+0 82 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b c9 h10 coln4 coln5
+1
+77 0
+3
+0 51 0 1
+0 82 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b c9 h10 coln5 coln6
+1
+77 0
+3
+0 51 0 1
+0 82 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b c9 h10 coln6 coln7
+1
+77 0
+3
+0 51 0 1
+0 82 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b c9 h10 coln7 coln8
+1
+77 0
+3
+0 51 0 1
+0 82 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d10 c11 coln0 coln1
+1
+70 0
+3
+0 52 0 1
+0 92 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d10 c11 coln1 coln2
+1
+70 0
+3
+0 52 0 1
+0 92 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d10 c11 coln2 coln3
+1
+70 0
+3
+0 52 0 1
+0 92 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d10 c11 coln3 coln4
+1
+70 0
+3
+0 52 0 1
+0 92 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d10 c11 coln4 coln5
+1
+70 0
+3
+0 52 0 1
+0 92 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d10 c11 coln5 coln6
+1
+70 0
+3
+0 52 0 1
+0 92 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d10 c11 coln6 coln7
+1
+70 0
+3
+0 52 0 1
+0 92 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d10 c11 coln7 coln8
+1
+70 0
+3
+0 52 0 1
+0 92 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d10 s11 coln0 coln1
+1
+70 0
+3
+0 52 0 1
+0 93 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d10 s11 coln1 coln2
+1
+70 0
+3
+0 52 0 1
+0 93 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d10 s11 coln2 coln3
+1
+70 0
+3
+0 52 0 1
+0 93 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d10 s11 coln3 coln4
+1
+70 0
+3
+0 52 0 1
+0 93 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d10 s11 coln4 coln5
+1
+70 0
+3
+0 52 0 1
+0 93 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d10 s11 coln5 coln6
+1
+70 0
+3
+0 52 0 1
+0 93 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d10 s11 coln6 coln7
+1
+70 0
+3
+0 52 0 1
+0 93 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d10 s11 coln7 coln8
+1
+70 0
+3
+0 52 0 1
+0 93 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d2 c3 coln0 coln1
+1
+17 0
+3
+0 18 0 1
+0 34 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d2 c3 coln1 coln2
+1
+17 0
+3
+0 18 0 1
+0 34 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d2 c3 coln2 coln3
+1
+17 0
+3
+0 18 0 1
+0 34 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d2 c3 coln3 coln4
+1
+17 0
+3
+0 18 0 1
+0 34 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d2 c3 coln4 coln5
+1
+17 0
+3
+0 18 0 1
+0 34 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d2 c3 coln5 coln6
+1
+17 0
+3
+0 18 0 1
+0 34 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d2 c3 coln6 coln7
+1
+17 0
+3
+0 18 0 1
+0 34 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d2 c3 coln7 coln8
+1
+17 0
+3
+0 18 0 1
+0 34 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d2 s3 coln0 coln1
+1
+17 0
+3
+0 18 0 1
+0 25 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d2 s3 coln1 coln2
+1
+17 0
+3
+0 18 0 1
+0 25 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d2 s3 coln2 coln3
+1
+17 0
+3
+0 18 0 1
+0 25 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d2 s3 coln3 coln4
+1
+17 0
+3
+0 18 0 1
+0 25 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d2 s3 coln4 coln5
+1
+17 0
+3
+0 18 0 1
+0 25 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d2 s3 coln5 coln6
+1
+17 0
+3
+0 18 0 1
+0 25 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d2 s3 coln6 coln7
+1
+17 0
+3
+0 18 0 1
+0 25 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d2 s3 coln7 coln8
+1
+17 0
+3
+0 18 0 1
+0 25 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d3 c4 coln0 coln1
+1
+31 0
+3
+0 30 0 1
+0 32 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d3 c4 coln1 coln2
+1
+31 0
+3
+0 30 0 1
+0 32 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d3 c4 coln2 coln3
+1
+31 0
+3
+0 30 0 1
+0 32 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d3 c4 coln3 coln4
+1
+31 0
+3
+0 30 0 1
+0 32 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d3 c4 coln4 coln5
+1
+31 0
+3
+0 30 0 1
+0 32 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d3 c4 coln5 coln6
+1
+31 0
+3
+0 30 0 1
+0 32 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d3 c4 coln6 coln7
+1
+31 0
+3
+0 30 0 1
+0 32 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d3 c4 coln7 coln8
+1
+31 0
+3
+0 30 0 1
+0 32 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d3 s4 coln0 coln1
+1
+31 0
+3
+0 30 0 1
+0 29 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d3 s4 coln1 coln2
+1
+31 0
+3
+0 30 0 1
+0 29 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d3 s4 coln2 coln3
+1
+31 0
+3
+0 30 0 1
+0 29 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d3 s4 coln3 coln4
+1
+31 0
+3
+0 30 0 1
+0 29 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d3 s4 coln4 coln5
+1
+31 0
+3
+0 30 0 1
+0 29 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d3 s4 coln5 coln6
+1
+31 0
+3
+0 30 0 1
+0 29 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d3 s4 coln6 coln7
+1
+31 0
+3
+0 30 0 1
+0 29 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d3 s4 coln7 coln8
+1
+31 0
+3
+0 30 0 1
+0 29 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d4 c5 coln0 coln1
+1
+42 0
+3
+0 43 0 1
+0 56 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d4 c5 coln1 coln2
+1
+42 0
+3
+0 43 0 1
+0 56 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d4 c5 coln2 coln3
+1
+42 0
+3
+0 43 0 1
+0 56 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d4 c5 coln3 coln4
+1
+42 0
+3
+0 43 0 1
+0 56 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d4 c5 coln4 coln5
+1
+42 0
+3
+0 43 0 1
+0 56 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d4 c5 coln5 coln6
+1
+42 0
+3
+0 43 0 1
+0 56 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d4 c5 coln6 coln7
+1
+42 0
+3
+0 43 0 1
+0 56 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d4 c5 coln7 coln8
+1
+42 0
+3
+0 43 0 1
+0 56 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d4 s5 coln0 coln1
+1
+42 0
+3
+0 43 0 1
+0 44 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d4 s5 coln1 coln2
+1
+42 0
+3
+0 43 0 1
+0 44 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d4 s5 coln2 coln3
+1
+42 0
+3
+0 43 0 1
+0 44 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d4 s5 coln3 coln4
+1
+42 0
+3
+0 43 0 1
+0 44 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d4 s5 coln4 coln5
+1
+42 0
+3
+0 43 0 1
+0 44 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d4 s5 coln5 coln6
+1
+42 0
+3
+0 43 0 1
+0 44 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d4 s5 coln6 coln7
+1
+42 0
+3
+0 43 0 1
+0 44 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d4 s5 coln7 coln8
+1
+42 0
+3
+0 43 0 1
+0 44 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d5 c6 coln0 coln1
+1
+40 0
+3
+0 41 0 1
+0 62 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d5 c6 coln1 coln2
+1
+40 0
+3
+0 41 0 1
+0 62 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d5 c6 coln2 coln3
+1
+40 0
+3
+0 41 0 1
+0 62 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d5 c6 coln3 coln4
+1
+40 0
+3
+0 41 0 1
+0 62 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d5 c6 coln4 coln5
+1
+40 0
+3
+0 41 0 1
+0 62 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d5 c6 coln5 coln6
+1
+40 0
+3
+0 41 0 1
+0 62 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d5 c6 coln6 coln7
+1
+40 0
+3
+0 41 0 1
+0 62 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d5 c6 coln7 coln8
+1
+40 0
+3
+0 41 0 1
+0 62 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d5 s6 coln0 coln1
+1
+40 0
+3
+0 41 0 1
+0 46 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d5 s6 coln1 coln2
+1
+40 0
+3
+0 41 0 1
+0 46 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d5 s6 coln2 coln3
+1
+40 0
+3
+0 41 0 1
+0 46 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d5 s6 coln3 coln4
+1
+40 0
+3
+0 41 0 1
+0 46 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d5 s6 coln4 coln5
+1
+40 0
+3
+0 41 0 1
+0 46 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d5 s6 coln5 coln6
+1
+40 0
+3
+0 41 0 1
+0 46 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d5 s6 coln6 coln7
+1
+40 0
+3
+0 41 0 1
+0 46 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d5 s6 coln7 coln8
+1
+40 0
+3
+0 41 0 1
+0 46 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d6 c7 coln0 coln1
+1
+57 0
+3
+0 48 0 1
+0 65 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d6 c7 coln1 coln2
+1
+57 0
+3
+0 48 0 1
+0 65 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d6 c7 coln2 coln3
+1
+57 0
+3
+0 48 0 1
+0 65 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d6 c7 coln3 coln4
+1
+57 0
+3
+0 48 0 1
+0 65 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d6 c7 coln4 coln5
+1
+57 0
+3
+0 48 0 1
+0 65 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d6 c7 coln5 coln6
+1
+57 0
+3
+0 48 0 1
+0 65 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d6 c7 coln6 coln7
+1
+57 0
+3
+0 48 0 1
+0 65 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d6 c7 coln7 coln8
+1
+57 0
+3
+0 48 0 1
+0 65 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d6 s7 coln0 coln1
+1
+57 0
+3
+0 48 0 1
+0 74 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d6 s7 coln1 coln2
+1
+57 0
+3
+0 48 0 1
+0 74 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d6 s7 coln2 coln3
+1
+57 0
+3
+0 48 0 1
+0 74 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d6 s7 coln3 coln4
+1
+57 0
+3
+0 48 0 1
+0 74 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d6 s7 coln4 coln5
+1
+57 0
+3
+0 48 0 1
+0 74 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d6 s7 coln5 coln6
+1
+57 0
+3
+0 48 0 1
+0 74 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d6 s7 coln6 coln7
+1
+57 0
+3
+0 48 0 1
+0 74 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d6 s7 coln7 coln8
+1
+57 0
+3
+0 48 0 1
+0 74 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d7 c8 coln0 coln1
+1
+63 0
+3
+0 64 0 1
+0 67 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d7 c8 coln1 coln2
+1
+63 0
+3
+0 64 0 1
+0 67 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d7 c8 coln2 coln3
+1
+63 0
+3
+0 64 0 1
+0 67 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d7 c8 coln3 coln4
+1
+63 0
+3
+0 64 0 1
+0 67 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d7 c8 coln4 coln5
+1
+63 0
+3
+0 64 0 1
+0 67 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d7 c8 coln5 coln6
+1
+63 0
+3
+0 64 0 1
+0 67 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d7 c8 coln6 coln7
+1
+63 0
+3
+0 64 0 1
+0 67 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d7 c8 coln7 coln8
+1
+63 0
+3
+0 64 0 1
+0 67 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d7 s8 coln0 coln1
+1
+63 0
+3
+0 64 0 1
+0 79 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d7 s8 coln1 coln2
+1
+63 0
+3
+0 64 0 1
+0 79 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d7 s8 coln2 coln3
+1
+63 0
+3
+0 64 0 1
+0 79 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d7 s8 coln3 coln4
+1
+63 0
+3
+0 64 0 1
+0 79 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d7 s8 coln4 coln5
+1
+63 0
+3
+0 64 0 1
+0 79 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d7 s8 coln5 coln6
+1
+63 0
+3
+0 64 0 1
+0 79 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d7 s8 coln6 coln7
+1
+63 0
+3
+0 64 0 1
+0 79 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d7 s8 coln7 coln8
+1
+63 0
+3
+0 64 0 1
+0 79 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d8 c9 coln0 coln1
+1
+75 0
+3
+0 76 0 1
+0 77 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d8 c9 coln1 coln2
+1
+75 0
+3
+0 76 0 1
+0 77 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d8 c9 coln2 coln3
+1
+75 0
+3
+0 76 0 1
+0 77 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d8 c9 coln3 coln4
+1
+75 0
+3
+0 76 0 1
+0 77 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d8 c9 coln4 coln5
+1
+75 0
+3
+0 76 0 1
+0 77 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d8 c9 coln5 coln6
+1
+75 0
+3
+0 76 0 1
+0 77 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d8 c9 coln6 coln7
+1
+75 0
+3
+0 76 0 1
+0 77 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d8 c9 coln7 coln8
+1
+75 0
+3
+0 76 0 1
+0 77 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d8 s9 coln0 coln1
+1
+75 0
+3
+0 76 0 1
+0 78 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d8 s9 coln1 coln2
+1
+75 0
+3
+0 76 0 1
+0 78 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d8 s9 coln2 coln3
+1
+75 0
+3
+0 76 0 1
+0 78 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d8 s9 coln3 coln4
+1
+75 0
+3
+0 76 0 1
+0 78 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d8 s9 coln4 coln5
+1
+75 0
+3
+0 76 0 1
+0 78 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d8 s9 coln5 coln6
+1
+75 0
+3
+0 76 0 1
+0 78 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d8 s9 coln6 coln7
+1
+75 0
+3
+0 76 0 1
+0 78 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d8 s9 coln7 coln8
+1
+75 0
+3
+0 76 0 1
+0 78 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d9 c10 coln0 coln1
+1
+69 0
+3
+0 53 0 1
+0 84 0 3
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d9 c10 coln1 coln2
+1
+69 0
+3
+0 53 0 1
+0 84 0 3
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d9 c10 coln2 coln3
+1
+69 0
+3
+0 53 0 1
+0 84 0 3
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d9 c10 coln3 coln4
+1
+69 0
+3
+0 53 0 1
+0 84 0 3
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d9 c10 coln4 coln5
+1
+69 0
+3
+0 53 0 1
+0 84 0 3
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d9 c10 coln5 coln6
+1
+69 0
+3
+0 53 0 1
+0 84 0 3
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d9 c10 coln6 coln7
+1
+69 0
+3
+0 53 0 1
+0 84 0 3
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d9 c10 coln7 coln8
+1
+69 0
+3
+0 53 0 1
+0 84 0 3
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b d9 s10 coln0 coln1
+1
+69 0
+3
+0 53 0 1
+0 86 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b d9 s10 coln1 coln2
+1
+69 0
+3
+0 53 0 1
+0 86 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b d9 s10 coln2 coln3
+1
+69 0
+3
+0 53 0 1
+0 86 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b d9 s10 coln3 coln4
+1
+69 0
+3
+0 53 0 1
+0 86 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b d9 s10 coln4 coln5
+1
+69 0
+3
+0 53 0 1
+0 86 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b d9 s10 coln5 coln6
+1
+69 0
+3
+0 53 0 1
+0 86 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b d9 s10 coln6 coln7
+1
+69 0
+3
+0 53 0 1
+0 86 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b d9 s10 coln7 coln8
+1
+69 0
+3
+0 53 0 1
+0 86 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h10 c11 coln0 coln1
+1
+82 0
+3
+0 83 0 1
+0 92 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h10 c11 coln1 coln2
+1
+82 0
+3
+0 83 0 1
+0 92 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h10 c11 coln2 coln3
+1
+82 0
+3
+0 83 0 1
+0 92 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h10 c11 coln3 coln4
+1
+82 0
+3
+0 83 0 1
+0 92 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h10 c11 coln4 coln5
+1
+82 0
+3
+0 83 0 1
+0 92 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h10 c11 coln5 coln6
+1
+82 0
+3
+0 83 0 1
+0 92 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h10 c11 coln6 coln7
+1
+82 0
+3
+0 83 0 1
+0 92 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h10 c11 coln7 coln8
+1
+82 0
+3
+0 83 0 1
+0 92 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h10 s11 coln0 coln1
+1
+82 0
+3
+0 83 0 1
+0 93 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h10 s11 coln1 coln2
+1
+82 0
+3
+0 83 0 1
+0 93 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h10 s11 coln2 coln3
+1
+82 0
+3
+0 83 0 1
+0 93 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h10 s11 coln3 coln4
+1
+82 0
+3
+0 83 0 1
+0 93 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h10 s11 coln4 coln5
+1
+82 0
+3
+0 83 0 1
+0 93 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h10 s11 coln5 coln6
+1
+82 0
+3
+0 83 0 1
+0 93 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h10 s11 coln6 coln7
+1
+82 0
+3
+0 83 0 1
+0 93 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h10 s11 coln7 coln8
+1
+82 0
+3
+0 83 0 1
+0 93 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h2 c3 coln0 coln1
+1
+21 0
+3
+0 22 0 1
+0 34 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h2 c3 coln1 coln2
+1
+21 0
+3
+0 22 0 1
+0 34 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h2 c3 coln2 coln3
+1
+21 0
+3
+0 22 0 1
+0 34 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h2 c3 coln3 coln4
+1
+21 0
+3
+0 22 0 1
+0 34 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h2 c3 coln4 coln5
+1
+21 0
+3
+0 22 0 1
+0 34 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h2 c3 coln5 coln6
+1
+21 0
+3
+0 22 0 1
+0 34 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h2 c3 coln6 coln7
+1
+21 0
+3
+0 22 0 1
+0 34 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h2 c3 coln7 coln8
+1
+21 0
+3
+0 22 0 1
+0 34 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h2 s3 coln0 coln1
+1
+21 0
+3
+0 22 0 1
+0 25 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h2 s3 coln1 coln2
+1
+21 0
+3
+0 22 0 1
+0 25 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h2 s3 coln2 coln3
+1
+21 0
+3
+0 22 0 1
+0 25 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h2 s3 coln3 coln4
+1
+21 0
+3
+0 22 0 1
+0 25 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h2 s3 coln4 coln5
+1
+21 0
+3
+0 22 0 1
+0 25 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h2 s3 coln5 coln6
+1
+21 0
+3
+0 22 0 1
+0 25 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h2 s3 coln6 coln7
+1
+21 0
+3
+0 22 0 1
+0 25 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h2 s3 coln7 coln8
+1
+21 0
+3
+0 22 0 1
+0 25 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h3 c4 coln0 coln1
+1
+27 0
+3
+0 28 0 1
+0 32 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h3 c4 coln1 coln2
+1
+27 0
+3
+0 28 0 1
+0 32 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h3 c4 coln2 coln3
+1
+27 0
+3
+0 28 0 1
+0 32 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h3 c4 coln3 coln4
+1
+27 0
+3
+0 28 0 1
+0 32 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h3 c4 coln4 coln5
+1
+27 0
+3
+0 28 0 1
+0 32 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h3 c4 coln5 coln6
+1
+27 0
+3
+0 28 0 1
+0 32 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h3 c4 coln6 coln7
+1
+27 0
+3
+0 28 0 1
+0 32 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h3 c4 coln7 coln8
+1
+27 0
+3
+0 28 0 1
+0 32 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h3 s4 coln0 coln1
+1
+27 0
+3
+0 28 0 1
+0 29 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h3 s4 coln1 coln2
+1
+27 0
+3
+0 28 0 1
+0 29 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h3 s4 coln2 coln3
+1
+27 0
+3
+0 28 0 1
+0 29 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h3 s4 coln3 coln4
+1
+27 0
+3
+0 28 0 1
+0 29 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h3 s4 coln4 coln5
+1
+27 0
+3
+0 28 0 1
+0 29 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h3 s4 coln5 coln6
+1
+27 0
+3
+0 28 0 1
+0 29 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h3 s4 coln6 coln7
+1
+27 0
+3
+0 28 0 1
+0 29 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h3 s4 coln7 coln8
+1
+27 0
+3
+0 28 0 1
+0 29 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h4 c5 coln0 coln1
+1
+36 0
+3
+0 37 0 1
+0 56 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h4 c5 coln1 coln2
+1
+36 0
+3
+0 37 0 1
+0 56 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h4 c5 coln2 coln3
+1
+36 0
+3
+0 37 0 1
+0 56 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h4 c5 coln3 coln4
+1
+36 0
+3
+0 37 0 1
+0 56 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h4 c5 coln4 coln5
+1
+36 0
+3
+0 37 0 1
+0 56 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h4 c5 coln5 coln6
+1
+36 0
+3
+0 37 0 1
+0 56 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h4 c5 coln6 coln7
+1
+36 0
+3
+0 37 0 1
+0 56 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h4 c5 coln7 coln8
+1
+36 0
+3
+0 37 0 1
+0 56 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h4 s5 coln0 coln1
+1
+36 0
+3
+0 37 0 1
+0 44 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h4 s5 coln1 coln2
+1
+36 0
+3
+0 37 0 1
+0 44 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h4 s5 coln2 coln3
+1
+36 0
+3
+0 37 0 1
+0 44 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h4 s5 coln3 coln4
+1
+36 0
+3
+0 37 0 1
+0 44 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h4 s5 coln4 coln5
+1
+36 0
+3
+0 37 0 1
+0 44 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h4 s5 coln5 coln6
+1
+36 0
+3
+0 37 0 1
+0 44 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h4 s5 coln6 coln7
+1
+36 0
+3
+0 37 0 1
+0 44 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h4 s5 coln7 coln8
+1
+36 0
+3
+0 37 0 1
+0 44 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h5 c6 coln0 coln1
+1
+38 0
+3
+0 39 0 1
+0 62 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h5 c6 coln1 coln2
+1
+38 0
+3
+0 39 0 1
+0 62 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h5 c6 coln2 coln3
+1
+38 0
+3
+0 39 0 1
+0 62 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h5 c6 coln3 coln4
+1
+38 0
+3
+0 39 0 1
+0 62 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h5 c6 coln4 coln5
+1
+38 0
+3
+0 39 0 1
+0 62 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h5 c6 coln5 coln6
+1
+38 0
+3
+0 39 0 1
+0 62 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h5 c6 coln6 coln7
+1
+38 0
+3
+0 39 0 1
+0 62 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h5 c6 coln7 coln8
+1
+38 0
+3
+0 39 0 1
+0 62 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h5 s6 coln0 coln1
+1
+38 0
+3
+0 39 0 1
+0 46 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h5 s6 coln1 coln2
+1
+38 0
+3
+0 39 0 1
+0 46 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h5 s6 coln2 coln3
+1
+38 0
+3
+0 39 0 1
+0 46 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h5 s6 coln3 coln4
+1
+38 0
+3
+0 39 0 1
+0 46 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h5 s6 coln4 coln5
+1
+38 0
+3
+0 39 0 1
+0 46 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h5 s6 coln5 coln6
+1
+38 0
+3
+0 39 0 1
+0 46 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h5 s6 coln6 coln7
+1
+38 0
+3
+0 39 0 1
+0 46 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h5 s6 coln7 coln8
+1
+38 0
+3
+0 39 0 1
+0 46 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h6 c7 coln0 coln1
+1
+58 0
+3
+0 59 0 1
+0 65 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h6 c7 coln1 coln2
+1
+58 0
+3
+0 59 0 1
+0 65 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h6 c7 coln2 coln3
+1
+58 0
+3
+0 59 0 1
+0 65 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h6 c7 coln3 coln4
+1
+58 0
+3
+0 59 0 1
+0 65 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h6 c7 coln4 coln5
+1
+58 0
+3
+0 59 0 1
+0 65 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h6 c7 coln5 coln6
+1
+58 0
+3
+0 59 0 1
+0 65 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h6 c7 coln6 coln7
+1
+58 0
+3
+0 59 0 1
+0 65 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h6 c7 coln7 coln8
+1
+58 0
+3
+0 59 0 1
+0 65 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h6 s7 coln0 coln1
+1
+58 0
+3
+0 59 0 1
+0 74 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h6 s7 coln1 coln2
+1
+58 0
+3
+0 59 0 1
+0 74 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h6 s7 coln2 coln3
+1
+58 0
+3
+0 59 0 1
+0 74 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h6 s7 coln3 coln4
+1
+58 0
+3
+0 59 0 1
+0 74 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h6 s7 coln4 coln5
+1
+58 0
+3
+0 59 0 1
+0 74 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h6 s7 coln5 coln6
+1
+58 0
+3
+0 59 0 1
+0 74 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h6 s7 coln6 coln7
+1
+58 0
+3
+0 59 0 1
+0 74 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h6 s7 coln7 coln8
+1
+58 0
+3
+0 59 0 1
+0 74 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h7 c8 coln0 coln1
+1
+60 0
+3
+0 54 0 1
+0 67 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h7 c8 coln1 coln2
+1
+60 0
+3
+0 54 0 1
+0 67 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h7 c8 coln2 coln3
+1
+60 0
+3
+0 54 0 1
+0 67 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h7 c8 coln3 coln4
+1
+60 0
+3
+0 54 0 1
+0 67 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h7 c8 coln4 coln5
+1
+60 0
+3
+0 54 0 1
+0 67 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h7 c8 coln5 coln6
+1
+60 0
+3
+0 54 0 1
+0 67 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h7 c8 coln6 coln7
+1
+60 0
+3
+0 54 0 1
+0 67 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h7 c8 coln7 coln8
+1
+60 0
+3
+0 54 0 1
+0 67 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h7 s8 coln0 coln1
+1
+60 0
+3
+0 54 0 1
+0 79 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h7 s8 coln1 coln2
+1
+60 0
+3
+0 54 0 1
+0 79 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h7 s8 coln2 coln3
+1
+60 0
+3
+0 54 0 1
+0 79 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h7 s8 coln3 coln4
+1
+60 0
+3
+0 54 0 1
+0 79 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h7 s8 coln4 coln5
+1
+60 0
+3
+0 54 0 1
+0 79 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h7 s8 coln5 coln6
+1
+60 0
+3
+0 54 0 1
+0 79 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h7 s8 coln6 coln7
+1
+60 0
+3
+0 54 0 1
+0 79 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h7 s8 coln7 coln8
+1
+60 0
+3
+0 54 0 1
+0 79 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h8 c9 coln0 coln1
+1
+72 0
+3
+0 71 0 1
+0 77 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h8 c9 coln1 coln2
+1
+72 0
+3
+0 71 0 1
+0 77 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h8 c9 coln2 coln3
+1
+72 0
+3
+0 71 0 1
+0 77 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h8 c9 coln3 coln4
+1
+72 0
+3
+0 71 0 1
+0 77 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h8 c9 coln4 coln5
+1
+72 0
+3
+0 71 0 1
+0 77 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h8 c9 coln5 coln6
+1
+72 0
+3
+0 71 0 1
+0 77 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h8 c9 coln6 coln7
+1
+72 0
+3
+0 71 0 1
+0 77 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h8 c9 coln7 coln8
+1
+72 0
+3
+0 71 0 1
+0 77 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h8 s9 coln0 coln1
+1
+72 0
+3
+0 71 0 1
+0 78 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h8 s9 coln1 coln2
+1
+72 0
+3
+0 71 0 1
+0 78 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h8 s9 coln2 coln3
+1
+72 0
+3
+0 71 0 1
+0 78 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h8 s9 coln3 coln4
+1
+72 0
+3
+0 71 0 1
+0 78 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h8 s9 coln4 coln5
+1
+72 0
+3
+0 71 0 1
+0 78 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h8 s9 coln5 coln6
+1
+72 0
+3
+0 71 0 1
+0 78 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h8 s9 coln6 coln7
+1
+72 0
+3
+0 71 0 1
+0 78 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h8 s9 coln7 coln8
+1
+72 0
+3
+0 71 0 1
+0 78 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h9 c10 coln0 coln1
+1
+81 0
+3
+0 50 0 1
+0 84 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h9 c10 coln1 coln2
+1
+81 0
+3
+0 50 0 1
+0 84 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h9 c10 coln2 coln3
+1
+81 0
+3
+0 50 0 1
+0 84 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h9 c10 coln3 coln4
+1
+81 0
+3
+0 50 0 1
+0 84 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h9 c10 coln4 coln5
+1
+81 0
+3
+0 50 0 1
+0 84 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h9 c10 coln5 coln6
+1
+81 0
+3
+0 50 0 1
+0 84 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h9 c10 coln6 coln7
+1
+81 0
+3
+0 50 0 1
+0 84 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h9 c10 coln7 coln8
+1
+81 0
+3
+0 50 0 1
+0 84 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b h9 s10 coln0 coln1
+1
+81 0
+3
+0 50 0 1
+0 86 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b h9 s10 coln1 coln2
+1
+81 0
+3
+0 50 0 1
+0 86 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b h9 s10 coln2 coln3
+1
+81 0
+3
+0 50 0 1
+0 86 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b h9 s10 coln3 coln4
+1
+81 0
+3
+0 50 0 1
+0 86 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b h9 s10 coln4 coln5
+1
+81 0
+3
+0 50 0 1
+0 86 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b h9 s10 coln5 coln6
+1
+81 0
+3
+0 50 0 1
+0 86 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b h9 s10 coln6 coln7
+1
+81 0
+3
+0 50 0 1
+0 86 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b h9 s10 coln7 coln8
+1
+81 0
+3
+0 50 0 1
+0 86 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s10 d11 coln0 coln1
+1
+86 0
+3
+0 87 0 1
+0 90 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s10 d11 coln1 coln2
+1
+86 0
+3
+0 87 0 1
+0 90 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s10 d11 coln2 coln3
+1
+86 0
+3
+0 87 0 1
+0 90 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s10 d11 coln3 coln4
+1
+86 0
+3
+0 87 0 1
+0 90 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s10 d11 coln4 coln5
+1
+86 0
+3
+0 87 0 1
+0 90 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s10 d11 coln5 coln6
+1
+86 0
+3
+0 87 0 1
+0 90 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s10 d11 coln6 coln7
+1
+86 0
+3
+0 87 0 1
+0 90 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s10 d11 coln7 coln8
+1
+86 0
+3
+0 87 0 1
+0 90 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s10 h11 coln0 coln1
+1
+86 0
+3
+0 87 0 1
+0 91 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s10 h11 coln1 coln2
+1
+86 0
+3
+0 87 0 1
+0 91 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s10 h11 coln2 coln3
+1
+86 0
+3
+0 87 0 1
+0 91 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s10 h11 coln3 coln4
+1
+86 0
+3
+0 87 0 1
+0 91 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s10 h11 coln4 coln5
+1
+86 0
+3
+0 87 0 1
+0 91 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s10 h11 coln5 coln6
+1
+86 0
+3
+0 87 0 1
+0 91 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s10 h11 coln6 coln7
+1
+86 0
+3
+0 87 0 1
+0 91 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s10 h11 coln7 coln8
+1
+86 0
+3
+0 87 0 1
+0 91 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s2 d3 coln0 coln1
+1
+19 0
+3
+0 20 0 1
+0 31 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s2 d3 coln1 coln2
+1
+19 0
+3
+0 20 0 1
+0 31 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s2 d3 coln2 coln3
+1
+19 0
+3
+0 20 0 1
+0 31 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s2 d3 coln3 coln4
+1
+19 0
+3
+0 20 0 1
+0 31 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s2 d3 coln4 coln5
+1
+19 0
+3
+0 20 0 1
+0 31 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s2 d3 coln5 coln6
+1
+19 0
+3
+0 20 0 1
+0 31 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s2 d3 coln6 coln7
+1
+19 0
+3
+0 20 0 1
+0 31 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s2 d3 coln7 coln8
+1
+19 0
+3
+0 20 0 1
+0 31 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s2 h3 coln0 coln1
+1
+19 0
+3
+0 20 0 1
+0 27 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s2 h3 coln1 coln2
+1
+19 0
+3
+0 20 0 1
+0 27 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s2 h3 coln2 coln3
+1
+19 0
+3
+0 20 0 1
+0 27 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s2 h3 coln3 coln4
+1
+19 0
+3
+0 20 0 1
+0 27 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s2 h3 coln4 coln5
+1
+19 0
+3
+0 20 0 1
+0 27 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s2 h3 coln5 coln6
+1
+19 0
+3
+0 20 0 1
+0 27 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s2 h3 coln6 coln7
+1
+19 0
+3
+0 20 0 1
+0 27 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s2 h3 coln7 coln8
+1
+19 0
+3
+0 20 0 1
+0 27 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s3 d4 coln0 coln1
+1
+25 0
+3
+0 24 0 1
+0 42 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s3 d4 coln1 coln2
+1
+25 0
+3
+0 24 0 1
+0 42 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s3 d4 coln2 coln3
+1
+25 0
+3
+0 24 0 1
+0 42 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s3 d4 coln3 coln4
+1
+25 0
+3
+0 24 0 1
+0 42 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s3 d4 coln4 coln5
+1
+25 0
+3
+0 24 0 1
+0 42 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s3 d4 coln5 coln6
+1
+25 0
+3
+0 24 0 1
+0 42 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s3 d4 coln6 coln7
+1
+25 0
+3
+0 24 0 1
+0 42 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s3 d4 coln7 coln8
+1
+25 0
+3
+0 24 0 1
+0 42 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s3 h4 coln0 coln1
+1
+25 0
+3
+0 24 0 1
+0 36 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s3 h4 coln1 coln2
+1
+25 0
+3
+0 24 0 1
+0 36 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s3 h4 coln2 coln3
+1
+25 0
+3
+0 24 0 1
+0 36 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s3 h4 coln3 coln4
+1
+25 0
+3
+0 24 0 1
+0 36 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s3 h4 coln4 coln5
+1
+25 0
+3
+0 24 0 1
+0 36 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s3 h4 coln5 coln6
+1
+25 0
+3
+0 24 0 1
+0 36 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s3 h4 coln6 coln7
+1
+25 0
+3
+0 24 0 1
+0 36 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s3 h4 coln7 coln8
+1
+25 0
+3
+0 24 0 1
+0 36 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s4 d5 coln0 coln1
+1
+29 0
+3
+0 26 0 1
+0 40 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s4 d5 coln1 coln2
+1
+29 0
+3
+0 26 0 1
+0 40 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s4 d5 coln2 coln3
+1
+29 0
+3
+0 26 0 1
+0 40 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s4 d5 coln3 coln4
+1
+29 0
+3
+0 26 0 1
+0 40 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s4 d5 coln4 coln5
+1
+29 0
+3
+0 26 0 1
+0 40 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s4 d5 coln5 coln6
+1
+29 0
+3
+0 26 0 1
+0 40 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s4 d5 coln6 coln7
+1
+29 0
+3
+0 26 0 1
+0 40 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s4 d5 coln7 coln8
+1
+29 0
+3
+0 26 0 1
+0 40 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s4 h5 coln0 coln1
+1
+29 0
+3
+0 26 0 1
+0 38 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s4 h5 coln1 coln2
+1
+29 0
+3
+0 26 0 1
+0 38 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s4 h5 coln2 coln3
+1
+29 0
+3
+0 26 0 1
+0 38 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s4 h5 coln3 coln4
+1
+29 0
+3
+0 26 0 1
+0 38 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s4 h5 coln4 coln5
+1
+29 0
+3
+0 26 0 1
+0 38 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s4 h5 coln5 coln6
+1
+29 0
+3
+0 26 0 1
+0 38 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s4 h5 coln6 coln7
+1
+29 0
+3
+0 26 0 1
+0 38 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s4 h5 coln7 coln8
+1
+29 0
+3
+0 26 0 1
+0 38 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s5 d6 coln0 coln1
+1
+44 0
+3
+0 45 0 1
+0 57 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s5 d6 coln1 coln2
+1
+44 0
+3
+0 45 0 1
+0 57 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s5 d6 coln2 coln3
+1
+44 0
+3
+0 45 0 1
+0 57 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s5 d6 coln3 coln4
+1
+44 0
+3
+0 45 0 1
+0 57 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s5 d6 coln4 coln5
+1
+44 0
+3
+0 45 0 1
+0 57 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s5 d6 coln5 coln6
+1
+44 0
+3
+0 45 0 1
+0 57 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s5 d6 coln6 coln7
+1
+44 0
+3
+0 45 0 1
+0 57 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s5 d6 coln7 coln8
+1
+44 0
+3
+0 45 0 1
+0 57 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s5 h6 coln0 coln1
+1
+44 0
+3
+0 45 0 1
+0 58 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s5 h6 coln1 coln2
+1
+44 0
+3
+0 45 0 1
+0 58 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s5 h6 coln2 coln3
+1
+44 0
+3
+0 45 0 1
+0 58 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s5 h6 coln3 coln4
+1
+44 0
+3
+0 45 0 1
+0 58 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s5 h6 coln4 coln5
+1
+44 0
+3
+0 45 0 1
+0 58 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s5 h6 coln5 coln6
+1
+44 0
+3
+0 45 0 1
+0 58 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s5 h6 coln6 coln7
+1
+44 0
+3
+0 45 0 1
+0 58 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s5 h6 coln7 coln8
+1
+44 0
+3
+0 45 0 1
+0 58 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s6 d7 coln0 coln1
+1
+46 0
+3
+0 47 0 1
+0 63 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s6 d7 coln1 coln2
+1
+46 0
+3
+0 47 0 1
+0 63 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s6 d7 coln2 coln3
+1
+46 0
+3
+0 47 0 1
+0 63 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s6 d7 coln3 coln4
+1
+46 0
+3
+0 47 0 1
+0 63 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s6 d7 coln4 coln5
+1
+46 0
+3
+0 47 0 1
+0 63 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s6 d7 coln5 coln6
+1
+46 0
+3
+0 47 0 1
+0 63 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s6 d7 coln6 coln7
+1
+46 0
+3
+0 47 0 1
+0 63 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s6 d7 coln7 coln8
+1
+46 0
+3
+0 47 0 1
+0 63 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s6 h7 coln0 coln1
+1
+46 0
+3
+0 47 0 1
+0 60 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s6 h7 coln1 coln2
+1
+46 0
+3
+0 47 0 1
+0 60 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s6 h7 coln2 coln3
+1
+46 0
+3
+0 47 0 1
+0 60 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s6 h7 coln3 coln4
+1
+46 0
+3
+0 47 0 1
+0 60 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s6 h7 coln4 coln5
+1
+46 0
+3
+0 47 0 1
+0 60 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s6 h7 coln5 coln6
+1
+46 0
+3
+0 47 0 1
+0 60 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s6 h7 coln6 coln7
+1
+46 0
+3
+0 47 0 1
+0 60 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s6 h7 coln7 coln8
+1
+46 0
+3
+0 47 0 1
+0 60 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s7 d8 coln0 coln1
+1
+74 0
+3
+0 73 0 1
+0 75 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s7 d8 coln1 coln2
+1
+74 0
+3
+0 73 0 1
+0 75 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s7 d8 coln2 coln3
+1
+74 0
+3
+0 73 0 1
+0 75 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s7 d8 coln3 coln4
+1
+74 0
+3
+0 73 0 1
+0 75 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s7 d8 coln4 coln5
+1
+74 0
+3
+0 73 0 1
+0 75 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s7 d8 coln5 coln6
+1
+74 0
+3
+0 73 0 1
+0 75 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s7 d8 coln6 coln7
+1
+74 0
+3
+0 73 0 1
+0 75 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s7 d8 coln7 coln8
+1
+74 0
+3
+0 73 0 1
+0 75 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s7 h8 coln0 coln1
+1
+74 0
+3
+0 73 0 1
+0 72 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s7 h8 coln1 coln2
+1
+74 0
+3
+0 73 0 1
+0 72 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s7 h8 coln2 coln3
+1
+74 0
+3
+0 73 0 1
+0 72 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s7 h8 coln3 coln4
+1
+74 0
+3
+0 73 0 1
+0 72 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s7 h8 coln4 coln5
+1
+74 0
+3
+0 73 0 1
+0 72 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s7 h8 coln5 coln6
+1
+74 0
+3
+0 73 0 1
+0 72 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s7 h8 coln6 coln7
+1
+74 0
+3
+0 73 0 1
+0 72 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s7 h8 coln7 coln8
+1
+74 0
+3
+0 73 0 1
+0 72 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s8 d9 coln0 coln1
+1
+79 0
+3
+0 80 0 1
+0 69 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s8 d9 coln1 coln2
+1
+79 0
+3
+0 80 0 1
+0 69 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s8 d9 coln2 coln3
+1
+79 0
+3
+0 80 0 1
+0 69 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s8 d9 coln3 coln4
+1
+79 0
+3
+0 80 0 1
+0 69 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s8 d9 coln4 coln5
+1
+79 0
+3
+0 80 0 1
+0 69 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s8 d9 coln5 coln6
+1
+79 0
+3
+0 80 0 1
+0 69 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s8 d9 coln6 coln7
+1
+79 0
+3
+0 80 0 1
+0 69 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s8 d9 coln7 coln8
+1
+79 0
+3
+0 80 0 1
+0 69 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s8 h9 coln0 coln1
+1
+79 0
+3
+0 80 0 1
+0 81 0 4
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s8 h9 coln1 coln2
+1
+79 0
+3
+0 80 0 1
+0 81 0 4
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s8 h9 coln2 coln3
+1
+79 0
+3
+0 80 0 1
+0 81 0 4
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s8 h9 coln3 coln4
+1
+79 0
+3
+0 80 0 1
+0 81 0 4
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s8 h9 coln4 coln5
+1
+79 0
+3
+0 80 0 1
+0 81 0 4
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s8 h9 coln5 coln6
+1
+79 0
+3
+0 80 0 1
+0 81 0 4
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s8 h9 coln6 coln7
+1
+79 0
+3
+0 80 0 1
+0 81 0 4
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s8 h9 coln7 coln8
+1
+79 0
+3
+0 80 0 1
+0 81 0 4
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s9 d10 coln0 coln1
+1
+78 0
+3
+0 49 0 1
+0 70 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s9 d10 coln1 coln2
+1
+78 0
+3
+0 49 0 1
+0 70 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s9 d10 coln2 coln3
+1
+78 0
+3
+0 49 0 1
+0 70 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s9 d10 coln3 coln4
+1
+78 0
+3
+0 49 0 1
+0 70 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s9 d10 coln4 coln5
+1
+78 0
+3
+0 49 0 1
+0 70 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s9 d10 coln5 coln6
+1
+78 0
+3
+0 49 0 1
+0 70 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s9 d10 coln6 coln7
+1
+78 0
+3
+0 49 0 1
+0 70 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s9 d10 coln7 coln8
+1
+78 0
+3
+0 49 0 1
+0 70 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+move-b s9 h10 coln0 coln1
+1
+78 0
+3
+0 49 0 1
+0 82 0 5
+0 89 0 1
+1
+end_operator
+begin_operator
+move-b s9 h10 coln1 coln2
+1
+78 0
+3
+0 49 0 1
+0 82 0 5
+0 89 1 2
+1
+end_operator
+begin_operator
+move-b s9 h10 coln2 coln3
+1
+78 0
+3
+0 49 0 1
+0 82 0 5
+0 89 2 3
+1
+end_operator
+begin_operator
+move-b s9 h10 coln3 coln4
+1
+78 0
+3
+0 49 0 1
+0 82 0 5
+0 89 3 4
+1
+end_operator
+begin_operator
+move-b s9 h10 coln4 coln5
+1
+78 0
+3
+0 49 0 1
+0 82 0 5
+0 89 4 5
+1
+end_operator
+begin_operator
+move-b s9 h10 coln5 coln6
+1
+78 0
+3
+0 49 0 1
+0 82 0 5
+0 89 5 6
+1
+end_operator
+begin_operator
+move-b s9 h10 coln6 coln7
+1
+78 0
+3
+0 49 0 1
+0 82 0 5
+0 89 6 7
+1
+end_operator
+begin_operator
+move-b s9 h10 coln7 coln8
+1
+78 0
+3
+0 49 0 1
+0 82 0 5
+0 89 7 8
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln1 coln0 celln0 celln1
+0
+4
+0 85 -1 0
+0 88 0 1
+0 84 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln1 coln0 celln1 celln2
+0
+4
+0 85 -1 0
+0 88 1 2
+0 84 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln1 coln0 celln2 celln3
+0
+4
+0 85 -1 0
+0 88 2 3
+0 84 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln2 coln1 celln0 celln1
+0
+4
+0 85 -1 0
+0 88 0 1
+0 84 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln2 coln1 celln1 celln2
+0
+4
+0 85 -1 0
+0 88 1 2
+0 84 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln2 coln1 celln2 celln3
+0
+4
+0 85 -1 0
+0 88 2 3
+0 84 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln3 coln2 celln0 celln1
+0
+4
+0 85 -1 0
+0 88 0 1
+0 84 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln3 coln2 celln1 celln2
+0
+4
+0 85 -1 0
+0 88 1 2
+0 84 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln3 coln2 celln2 celln3
+0
+4
+0 85 -1 0
+0 88 2 3
+0 84 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln4 coln3 celln0 celln1
+0
+4
+0 85 -1 0
+0 88 0 1
+0 84 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln4 coln3 celln1 celln2
+0
+4
+0 85 -1 0
+0 88 1 2
+0 84 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln4 coln3 celln2 celln3
+0
+4
+0 85 -1 0
+0 88 2 3
+0 84 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln5 coln4 celln0 celln1
+0
+4
+0 85 -1 0
+0 88 0 1
+0 84 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln5 coln4 celln1 celln2
+0
+4
+0 85 -1 0
+0 88 1 2
+0 84 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln5 coln4 celln2 celln3
+0
+4
+0 85 -1 0
+0 88 2 3
+0 84 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln6 coln5 celln0 celln1
+0
+4
+0 85 -1 0
+0 88 0 1
+0 84 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln6 coln5 celln1 celln2
+0
+4
+0 85 -1 0
+0 88 1 2
+0 84 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln6 coln5 celln2 celln3
+0
+4
+0 85 -1 0
+0 88 2 3
+0 84 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln7 coln6 celln0 celln1
+0
+4
+0 85 -1 0
+0 88 0 1
+0 84 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln7 coln6 celln1 celln2
+0
+4
+0 85 -1 0
+0 88 1 2
+0 84 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln7 coln6 celln2 celln3
+0
+4
+0 85 -1 0
+0 88 2 3
+0 84 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln8 coln7 celln0 celln1
+0
+4
+0 85 -1 0
+0 88 0 1
+0 84 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln8 coln7 celln1 celln2
+0
+4
+0 85 -1 0
+0 88 1 2
+0 84 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c10 coln8 coln7 celln2 celln3
+0
+4
+0 85 -1 0
+0 88 2 3
+0 84 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln1 coln0 celln0 celln1
+0
+4
+0 13 -1 0
+0 88 0 1
+0 92 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln1 coln0 celln1 celln2
+0
+4
+0 13 -1 0
+0 88 1 2
+0 92 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln1 coln0 celln2 celln3
+0
+4
+0 13 -1 0
+0 88 2 3
+0 92 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln2 coln1 celln0 celln1
+0
+4
+0 13 -1 0
+0 88 0 1
+0 92 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln2 coln1 celln1 celln2
+0
+4
+0 13 -1 0
+0 88 1 2
+0 92 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln2 coln1 celln2 celln3
+0
+4
+0 13 -1 0
+0 88 2 3
+0 92 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln3 coln2 celln0 celln1
+0
+4
+0 13 -1 0
+0 88 0 1
+0 92 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln3 coln2 celln1 celln2
+0
+4
+0 13 -1 0
+0 88 1 2
+0 92 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln3 coln2 celln2 celln3
+0
+4
+0 13 -1 0
+0 88 2 3
+0 92 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln4 coln3 celln0 celln1
+0
+4
+0 13 -1 0
+0 88 0 1
+0 92 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln4 coln3 celln1 celln2
+0
+4
+0 13 -1 0
+0 88 1 2
+0 92 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln4 coln3 celln2 celln3
+0
+4
+0 13 -1 0
+0 88 2 3
+0 92 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln5 coln4 celln0 celln1
+0
+4
+0 13 -1 0
+0 88 0 1
+0 92 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln5 coln4 celln1 celln2
+0
+4
+0 13 -1 0
+0 88 1 2
+0 92 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln5 coln4 celln2 celln3
+0
+4
+0 13 -1 0
+0 88 2 3
+0 92 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln6 coln5 celln0 celln1
+0
+4
+0 13 -1 0
+0 88 0 1
+0 92 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln6 coln5 celln1 celln2
+0
+4
+0 13 -1 0
+0 88 1 2
+0 92 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln6 coln5 celln2 celln3
+0
+4
+0 13 -1 0
+0 88 2 3
+0 92 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln7 coln6 celln0 celln1
+0
+4
+0 13 -1 0
+0 88 0 1
+0 92 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln7 coln6 celln1 celln2
+0
+4
+0 13 -1 0
+0 88 1 2
+0 92 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln7 coln6 celln2 celln3
+0
+4
+0 13 -1 0
+0 88 2 3
+0 92 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln8 coln7 celln0 celln1
+0
+4
+0 13 -1 0
+0 88 0 1
+0 92 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln8 coln7 celln1 celln2
+0
+4
+0 13 -1 0
+0 88 1 2
+0 92 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c11 coln8 coln7 celln2 celln3
+0
+4
+0 13 -1 0
+0 88 2 3
+0 92 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln1 coln0 celln0 celln1
+0
+4
+0 23 2 0
+0 88 0 1
+0 16 -1 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln1 coln0 celln1 celln2
+0
+4
+0 23 2 0
+0 88 1 2
+0 16 -1 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln1 coln0 celln2 celln3
+0
+4
+0 23 2 0
+0 88 2 3
+0 16 -1 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln2 coln1 celln0 celln1
+0
+4
+0 23 2 0
+0 88 0 1
+0 16 -1 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln2 coln1 celln1 celln2
+0
+4
+0 23 2 0
+0 88 1 2
+0 16 -1 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln2 coln1 celln2 celln3
+0
+4
+0 23 2 0
+0 88 2 3
+0 16 -1 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln3 coln2 celln0 celln1
+0
+4
+0 23 2 0
+0 88 0 1
+0 16 -1 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln3 coln2 celln1 celln2
+0
+4
+0 23 2 0
+0 88 1 2
+0 16 -1 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln3 coln2 celln2 celln3
+0
+4
+0 23 2 0
+0 88 2 3
+0 16 -1 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln4 coln3 celln0 celln1
+0
+4
+0 23 2 0
+0 88 0 1
+0 16 -1 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln4 coln3 celln1 celln2
+0
+4
+0 23 2 0
+0 88 1 2
+0 16 -1 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln4 coln3 celln2 celln3
+0
+4
+0 23 2 0
+0 88 2 3
+0 16 -1 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln5 coln4 celln0 celln1
+0
+4
+0 23 2 0
+0 88 0 1
+0 16 -1 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln5 coln4 celln1 celln2
+0
+4
+0 23 2 0
+0 88 1 2
+0 16 -1 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln5 coln4 celln2 celln3
+0
+4
+0 23 2 0
+0 88 2 3
+0 16 -1 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln6 coln5 celln0 celln1
+0
+4
+0 23 2 0
+0 88 0 1
+0 16 -1 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln6 coln5 celln1 celln2
+0
+4
+0 23 2 0
+0 88 1 2
+0 16 -1 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln6 coln5 celln2 celln3
+0
+4
+0 23 2 0
+0 88 2 3
+0 16 -1 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln7 coln6 celln0 celln1
+0
+4
+0 23 2 0
+0 88 0 1
+0 16 -1 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln7 coln6 celln1 celln2
+0
+4
+0 23 2 0
+0 88 1 2
+0 16 -1 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln7 coln6 celln2 celln3
+0
+4
+0 23 2 0
+0 88 2 3
+0 16 -1 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln8 coln7 celln0 celln1
+0
+4
+0 23 2 0
+0 88 0 1
+0 16 -1 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln8 coln7 celln1 celln2
+0
+4
+0 23 2 0
+0 88 1 2
+0 16 -1 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c2 coln8 coln7 celln2 celln3
+0
+4
+0 23 2 0
+0 88 2 3
+0 16 -1 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln1 coln0 celln0 celln1
+0
+4
+0 35 -1 0
+0 88 0 1
+0 34 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln1 coln0 celln1 celln2
+0
+4
+0 35 -1 0
+0 88 1 2
+0 34 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln1 coln0 celln2 celln3
+0
+4
+0 35 -1 0
+0 88 2 3
+0 34 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln2 coln1 celln0 celln1
+0
+4
+0 35 -1 0
+0 88 0 1
+0 34 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln2 coln1 celln1 celln2
+0
+4
+0 35 -1 0
+0 88 1 2
+0 34 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln2 coln1 celln2 celln3
+0
+4
+0 35 -1 0
+0 88 2 3
+0 34 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln3 coln2 celln0 celln1
+0
+4
+0 35 -1 0
+0 88 0 1
+0 34 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln3 coln2 celln1 celln2
+0
+4
+0 35 -1 0
+0 88 1 2
+0 34 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln3 coln2 celln2 celln3
+0
+4
+0 35 -1 0
+0 88 2 3
+0 34 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln4 coln3 celln0 celln1
+0
+4
+0 35 -1 0
+0 88 0 1
+0 34 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln4 coln3 celln1 celln2
+0
+4
+0 35 -1 0
+0 88 1 2
+0 34 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln4 coln3 celln2 celln3
+0
+4
+0 35 -1 0
+0 88 2 3
+0 34 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln5 coln4 celln0 celln1
+0
+4
+0 35 -1 0
+0 88 0 1
+0 34 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln5 coln4 celln1 celln2
+0
+4
+0 35 -1 0
+0 88 1 2
+0 34 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln5 coln4 celln2 celln3
+0
+4
+0 35 -1 0
+0 88 2 3
+0 34 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln6 coln5 celln0 celln1
+0
+4
+0 35 -1 0
+0 88 0 1
+0 34 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln6 coln5 celln1 celln2
+0
+4
+0 35 -1 0
+0 88 1 2
+0 34 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln6 coln5 celln2 celln3
+0
+4
+0 35 -1 0
+0 88 2 3
+0 34 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln7 coln6 celln0 celln1
+0
+4
+0 35 -1 0
+0 88 0 1
+0 34 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln7 coln6 celln1 celln2
+0
+4
+0 35 -1 0
+0 88 1 2
+0 34 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln7 coln6 celln2 celln3
+0
+4
+0 35 -1 0
+0 88 2 3
+0 34 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln8 coln7 celln0 celln1
+0
+4
+0 35 -1 0
+0 88 0 1
+0 34 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln8 coln7 celln1 celln2
+0
+4
+0 35 -1 0
+0 88 1 2
+0 34 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c3 coln8 coln7 celln2 celln3
+0
+4
+0 35 -1 0
+0 88 2 3
+0 34 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln1 coln0 celln0 celln1
+0
+4
+0 33 -1 0
+0 88 0 1
+0 32 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln1 coln0 celln1 celln2
+0
+4
+0 33 -1 0
+0 88 1 2
+0 32 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln1 coln0 celln2 celln3
+0
+4
+0 33 -1 0
+0 88 2 3
+0 32 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln2 coln1 celln0 celln1
+0
+4
+0 33 -1 0
+0 88 0 1
+0 32 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln2 coln1 celln1 celln2
+0
+4
+0 33 -1 0
+0 88 1 2
+0 32 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln2 coln1 celln2 celln3
+0
+4
+0 33 -1 0
+0 88 2 3
+0 32 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln3 coln2 celln0 celln1
+0
+4
+0 33 -1 0
+0 88 0 1
+0 32 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln3 coln2 celln1 celln2
+0
+4
+0 33 -1 0
+0 88 1 2
+0 32 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln3 coln2 celln2 celln3
+0
+4
+0 33 -1 0
+0 88 2 3
+0 32 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln4 coln3 celln0 celln1
+0
+4
+0 33 -1 0
+0 88 0 1
+0 32 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln4 coln3 celln1 celln2
+0
+4
+0 33 -1 0
+0 88 1 2
+0 32 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln4 coln3 celln2 celln3
+0
+4
+0 33 -1 0
+0 88 2 3
+0 32 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln5 coln4 celln0 celln1
+0
+4
+0 33 -1 0
+0 88 0 1
+0 32 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln5 coln4 celln1 celln2
+0
+4
+0 33 -1 0
+0 88 1 2
+0 32 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln5 coln4 celln2 celln3
+0
+4
+0 33 -1 0
+0 88 2 3
+0 32 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln6 coln5 celln0 celln1
+0
+4
+0 33 -1 0
+0 88 0 1
+0 32 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln6 coln5 celln1 celln2
+0
+4
+0 33 -1 0
+0 88 1 2
+0 32 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln6 coln5 celln2 celln3
+0
+4
+0 33 -1 0
+0 88 2 3
+0 32 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln7 coln6 celln0 celln1
+0
+4
+0 33 -1 0
+0 88 0 1
+0 32 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln7 coln6 celln1 celln2
+0
+4
+0 33 -1 0
+0 88 1 2
+0 32 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln7 coln6 celln2 celln3
+0
+4
+0 33 -1 0
+0 88 2 3
+0 32 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln8 coln7 celln0 celln1
+0
+4
+0 33 -1 0
+0 88 0 1
+0 32 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln8 coln7 celln1 celln2
+0
+4
+0 33 -1 0
+0 88 1 2
+0 32 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c4 coln8 coln7 celln2 celln3
+0
+4
+0 33 -1 0
+0 88 2 3
+0 32 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln1 coln0 celln0 celln1
+0
+4
+0 55 -1 0
+0 88 0 1
+0 56 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln1 coln0 celln1 celln2
+0
+4
+0 55 -1 0
+0 88 1 2
+0 56 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln1 coln0 celln2 celln3
+0
+4
+0 55 -1 0
+0 88 2 3
+0 56 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln2 coln1 celln0 celln1
+0
+4
+0 55 -1 0
+0 88 0 1
+0 56 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln2 coln1 celln1 celln2
+0
+4
+0 55 -1 0
+0 88 1 2
+0 56 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln2 coln1 celln2 celln3
+0
+4
+0 55 -1 0
+0 88 2 3
+0 56 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln3 coln2 celln0 celln1
+0
+4
+0 55 -1 0
+0 88 0 1
+0 56 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln3 coln2 celln1 celln2
+0
+4
+0 55 -1 0
+0 88 1 2
+0 56 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln3 coln2 celln2 celln3
+0
+4
+0 55 -1 0
+0 88 2 3
+0 56 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln4 coln3 celln0 celln1
+0
+4
+0 55 -1 0
+0 88 0 1
+0 56 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln4 coln3 celln1 celln2
+0
+4
+0 55 -1 0
+0 88 1 2
+0 56 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln4 coln3 celln2 celln3
+0
+4
+0 55 -1 0
+0 88 2 3
+0 56 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln5 coln4 celln0 celln1
+0
+4
+0 55 -1 0
+0 88 0 1
+0 56 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln5 coln4 celln1 celln2
+0
+4
+0 55 -1 0
+0 88 1 2
+0 56 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln5 coln4 celln2 celln3
+0
+4
+0 55 -1 0
+0 88 2 3
+0 56 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln6 coln5 celln0 celln1
+0
+4
+0 55 -1 0
+0 88 0 1
+0 56 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln6 coln5 celln1 celln2
+0
+4
+0 55 -1 0
+0 88 1 2
+0 56 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln6 coln5 celln2 celln3
+0
+4
+0 55 -1 0
+0 88 2 3
+0 56 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln7 coln6 celln0 celln1
+0
+4
+0 55 -1 0
+0 88 0 1
+0 56 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln7 coln6 celln1 celln2
+0
+4
+0 55 -1 0
+0 88 1 2
+0 56 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln7 coln6 celln2 celln3
+0
+4
+0 55 -1 0
+0 88 2 3
+0 56 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln8 coln7 celln0 celln1
+0
+4
+0 55 -1 0
+0 88 0 1
+0 56 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln8 coln7 celln1 celln2
+0
+4
+0 55 -1 0
+0 88 1 2
+0 56 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c5 coln8 coln7 celln2 celln3
+0
+4
+0 55 -1 0
+0 88 2 3
+0 56 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln1 coln0 celln0 celln1
+0
+4
+0 61 -1 0
+0 88 0 1
+0 62 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln1 coln0 celln1 celln2
+0
+4
+0 61 -1 0
+0 88 1 2
+0 62 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln1 coln0 celln2 celln3
+0
+4
+0 61 -1 0
+0 88 2 3
+0 62 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln2 coln1 celln0 celln1
+0
+4
+0 61 -1 0
+0 88 0 1
+0 62 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln2 coln1 celln1 celln2
+0
+4
+0 61 -1 0
+0 88 1 2
+0 62 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln2 coln1 celln2 celln3
+0
+4
+0 61 -1 0
+0 88 2 3
+0 62 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln3 coln2 celln0 celln1
+0
+4
+0 61 -1 0
+0 88 0 1
+0 62 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln3 coln2 celln1 celln2
+0
+4
+0 61 -1 0
+0 88 1 2
+0 62 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln3 coln2 celln2 celln3
+0
+4
+0 61 -1 0
+0 88 2 3
+0 62 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln4 coln3 celln0 celln1
+0
+4
+0 61 -1 0
+0 88 0 1
+0 62 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln4 coln3 celln1 celln2
+0
+4
+0 61 -1 0
+0 88 1 2
+0 62 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln4 coln3 celln2 celln3
+0
+4
+0 61 -1 0
+0 88 2 3
+0 62 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln5 coln4 celln0 celln1
+0
+4
+0 61 -1 0
+0 88 0 1
+0 62 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln5 coln4 celln1 celln2
+0
+4
+0 61 -1 0
+0 88 1 2
+0 62 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln5 coln4 celln2 celln3
+0
+4
+0 61 -1 0
+0 88 2 3
+0 62 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln6 coln5 celln0 celln1
+0
+4
+0 61 -1 0
+0 88 0 1
+0 62 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln6 coln5 celln1 celln2
+0
+4
+0 61 -1 0
+0 88 1 2
+0 62 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln6 coln5 celln2 celln3
+0
+4
+0 61 -1 0
+0 88 2 3
+0 62 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln7 coln6 celln0 celln1
+0
+4
+0 61 -1 0
+0 88 0 1
+0 62 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln7 coln6 celln1 celln2
+0
+4
+0 61 -1 0
+0 88 1 2
+0 62 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln7 coln6 celln2 celln3
+0
+4
+0 61 -1 0
+0 88 2 3
+0 62 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln8 coln7 celln0 celln1
+0
+4
+0 61 -1 0
+0 88 0 1
+0 62 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln8 coln7 celln1 celln2
+0
+4
+0 61 -1 0
+0 88 1 2
+0 62 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c6 coln8 coln7 celln2 celln3
+0
+4
+0 61 -1 0
+0 88 2 3
+0 62 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln1 coln0 celln0 celln1
+0
+4
+0 66 -1 0
+0 88 0 1
+0 65 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln1 coln0 celln1 celln2
+0
+4
+0 66 -1 0
+0 88 1 2
+0 65 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln1 coln0 celln2 celln3
+0
+4
+0 66 -1 0
+0 88 2 3
+0 65 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln2 coln1 celln0 celln1
+0
+4
+0 66 -1 0
+0 88 0 1
+0 65 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln2 coln1 celln1 celln2
+0
+4
+0 66 -1 0
+0 88 1 2
+0 65 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln2 coln1 celln2 celln3
+0
+4
+0 66 -1 0
+0 88 2 3
+0 65 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln3 coln2 celln0 celln1
+0
+4
+0 66 -1 0
+0 88 0 1
+0 65 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln3 coln2 celln1 celln2
+0
+4
+0 66 -1 0
+0 88 1 2
+0 65 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln3 coln2 celln2 celln3
+0
+4
+0 66 -1 0
+0 88 2 3
+0 65 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln4 coln3 celln0 celln1
+0
+4
+0 66 -1 0
+0 88 0 1
+0 65 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln4 coln3 celln1 celln2
+0
+4
+0 66 -1 0
+0 88 1 2
+0 65 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln4 coln3 celln2 celln3
+0
+4
+0 66 -1 0
+0 88 2 3
+0 65 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln5 coln4 celln0 celln1
+0
+4
+0 66 -1 0
+0 88 0 1
+0 65 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln5 coln4 celln1 celln2
+0
+4
+0 66 -1 0
+0 88 1 2
+0 65 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln5 coln4 celln2 celln3
+0
+4
+0 66 -1 0
+0 88 2 3
+0 65 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln6 coln5 celln0 celln1
+0
+4
+0 66 -1 0
+0 88 0 1
+0 65 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln6 coln5 celln1 celln2
+0
+4
+0 66 -1 0
+0 88 1 2
+0 65 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln6 coln5 celln2 celln3
+0
+4
+0 66 -1 0
+0 88 2 3
+0 65 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln7 coln6 celln0 celln1
+0
+4
+0 66 -1 0
+0 88 0 1
+0 65 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln7 coln6 celln1 celln2
+0
+4
+0 66 -1 0
+0 88 1 2
+0 65 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln7 coln6 celln2 celln3
+0
+4
+0 66 -1 0
+0 88 2 3
+0 65 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln8 coln7 celln0 celln1
+0
+4
+0 66 -1 0
+0 88 0 1
+0 65 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln8 coln7 celln1 celln2
+0
+4
+0 66 -1 0
+0 88 1 2
+0 65 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c7 coln8 coln7 celln2 celln3
+0
+4
+0 66 -1 0
+0 88 2 3
+0 65 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln1 coln0 celln0 celln1
+0
+4
+0 68 -1 0
+0 88 0 1
+0 67 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln1 coln0 celln1 celln2
+0
+4
+0 68 -1 0
+0 88 1 2
+0 67 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln1 coln0 celln2 celln3
+0
+4
+0 68 -1 0
+0 88 2 3
+0 67 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln2 coln1 celln0 celln1
+0
+4
+0 68 -1 0
+0 88 0 1
+0 67 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln2 coln1 celln1 celln2
+0
+4
+0 68 -1 0
+0 88 1 2
+0 67 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln2 coln1 celln2 celln3
+0
+4
+0 68 -1 0
+0 88 2 3
+0 67 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln3 coln2 celln0 celln1
+0
+4
+0 68 -1 0
+0 88 0 1
+0 67 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln3 coln2 celln1 celln2
+0
+4
+0 68 -1 0
+0 88 1 2
+0 67 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln3 coln2 celln2 celln3
+0
+4
+0 68 -1 0
+0 88 2 3
+0 67 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln4 coln3 celln0 celln1
+0
+4
+0 68 -1 0
+0 88 0 1
+0 67 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln4 coln3 celln1 celln2
+0
+4
+0 68 -1 0
+0 88 1 2
+0 67 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln4 coln3 celln2 celln3
+0
+4
+0 68 -1 0
+0 88 2 3
+0 67 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln5 coln4 celln0 celln1
+0
+4
+0 68 -1 0
+0 88 0 1
+0 67 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln5 coln4 celln1 celln2
+0
+4
+0 68 -1 0
+0 88 1 2
+0 67 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln5 coln4 celln2 celln3
+0
+4
+0 68 -1 0
+0 88 2 3
+0 67 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln6 coln5 celln0 celln1
+0
+4
+0 68 -1 0
+0 88 0 1
+0 67 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln6 coln5 celln1 celln2
+0
+4
+0 68 -1 0
+0 88 1 2
+0 67 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln6 coln5 celln2 celln3
+0
+4
+0 68 -1 0
+0 88 2 3
+0 67 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln7 coln6 celln0 celln1
+0
+4
+0 68 -1 0
+0 88 0 1
+0 67 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln7 coln6 celln1 celln2
+0
+4
+0 68 -1 0
+0 88 1 2
+0 67 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln7 coln6 celln2 celln3
+0
+4
+0 68 -1 0
+0 88 2 3
+0 67 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln8 coln7 celln0 celln1
+0
+4
+0 68 -1 0
+0 88 0 1
+0 67 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln8 coln7 celln1 celln2
+0
+4
+0 68 -1 0
+0 88 1 2
+0 67 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c8 coln8 coln7 celln2 celln3
+0
+4
+0 68 -1 0
+0 88 2 3
+0 67 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln1 coln0 celln0 celln1
+0
+4
+0 51 -1 0
+0 88 0 1
+0 77 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln1 coln0 celln1 celln2
+0
+4
+0 51 -1 0
+0 88 1 2
+0 77 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln1 coln0 celln2 celln3
+0
+4
+0 51 -1 0
+0 88 2 3
+0 77 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln2 coln1 celln0 celln1
+0
+4
+0 51 -1 0
+0 88 0 1
+0 77 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln2 coln1 celln1 celln2
+0
+4
+0 51 -1 0
+0 88 1 2
+0 77 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln2 coln1 celln2 celln3
+0
+4
+0 51 -1 0
+0 88 2 3
+0 77 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln3 coln2 celln0 celln1
+0
+4
+0 51 -1 0
+0 88 0 1
+0 77 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln3 coln2 celln1 celln2
+0
+4
+0 51 -1 0
+0 88 1 2
+0 77 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln3 coln2 celln2 celln3
+0
+4
+0 51 -1 0
+0 88 2 3
+0 77 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln4 coln3 celln0 celln1
+0
+4
+0 51 -1 0
+0 88 0 1
+0 77 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln4 coln3 celln1 celln2
+0
+4
+0 51 -1 0
+0 88 1 2
+0 77 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln4 coln3 celln2 celln3
+0
+4
+0 51 -1 0
+0 88 2 3
+0 77 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln5 coln4 celln0 celln1
+0
+4
+0 51 -1 0
+0 88 0 1
+0 77 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln5 coln4 celln1 celln2
+0
+4
+0 51 -1 0
+0 88 1 2
+0 77 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln5 coln4 celln2 celln3
+0
+4
+0 51 -1 0
+0 88 2 3
+0 77 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln6 coln5 celln0 celln1
+0
+4
+0 51 -1 0
+0 88 0 1
+0 77 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln6 coln5 celln1 celln2
+0
+4
+0 51 -1 0
+0 88 1 2
+0 77 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln6 coln5 celln2 celln3
+0
+4
+0 51 -1 0
+0 88 2 3
+0 77 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln7 coln6 celln0 celln1
+0
+4
+0 51 -1 0
+0 88 0 1
+0 77 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln7 coln6 celln1 celln2
+0
+4
+0 51 -1 0
+0 88 1 2
+0 77 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln7 coln6 celln2 celln3
+0
+4
+0 51 -1 0
+0 88 2 3
+0 77 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln8 coln7 celln0 celln1
+0
+4
+0 51 -1 0
+0 88 0 1
+0 77 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln8 coln7 celln1 celln2
+0
+4
+0 51 -1 0
+0 88 1 2
+0 77 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell c9 coln8 coln7 celln2 celln3
+0
+4
+0 51 -1 0
+0 88 2 3
+0 77 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln1 coln0 celln0 celln1
+0
+4
+0 5 -1 0
+0 88 0 1
+0 6 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln1 coln0 celln1 celln2
+0
+4
+0 5 -1 0
+0 88 1 2
+0 6 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln1 coln0 celln2 celln3
+0
+4
+0 5 -1 0
+0 88 2 3
+0 6 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln2 coln1 celln0 celln1
+0
+4
+0 5 -1 0
+0 88 0 1
+0 6 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln2 coln1 celln1 celln2
+0
+4
+0 5 -1 0
+0 88 1 2
+0 6 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln2 coln1 celln2 celln3
+0
+4
+0 5 -1 0
+0 88 2 3
+0 6 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln3 coln2 celln0 celln1
+0
+4
+0 5 -1 0
+0 88 0 1
+0 6 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln3 coln2 celln1 celln2
+0
+4
+0 5 -1 0
+0 88 1 2
+0 6 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln3 coln2 celln2 celln3
+0
+4
+0 5 -1 0
+0 88 2 3
+0 6 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln4 coln3 celln0 celln1
+0
+4
+0 5 -1 0
+0 88 0 1
+0 6 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln4 coln3 celln1 celln2
+0
+4
+0 5 -1 0
+0 88 1 2
+0 6 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln4 coln3 celln2 celln3
+0
+4
+0 5 -1 0
+0 88 2 3
+0 6 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln5 coln4 celln0 celln1
+0
+4
+0 5 -1 0
+0 88 0 1
+0 6 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln5 coln4 celln1 celln2
+0
+4
+0 5 -1 0
+0 88 1 2
+0 6 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln5 coln4 celln2 celln3
+0
+4
+0 5 -1 0
+0 88 2 3
+0 6 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln6 coln5 celln0 celln1
+0
+4
+0 5 -1 0
+0 88 0 1
+0 6 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln6 coln5 celln1 celln2
+0
+4
+0 5 -1 0
+0 88 1 2
+0 6 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln6 coln5 celln2 celln3
+0
+4
+0 5 -1 0
+0 88 2 3
+0 6 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln7 coln6 celln0 celln1
+0
+4
+0 5 -1 0
+0 88 0 1
+0 6 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln7 coln6 celln1 celln2
+0
+4
+0 5 -1 0
+0 88 1 2
+0 6 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln7 coln6 celln2 celln3
+0
+4
+0 5 -1 0
+0 88 2 3
+0 6 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln8 coln7 celln0 celln1
+0
+4
+0 5 -1 0
+0 88 0 1
+0 6 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln8 coln7 celln1 celln2
+0
+4
+0 5 -1 0
+0 88 1 2
+0 6 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell ca coln8 coln7 celln2 celln3
+0
+4
+0 5 -1 0
+0 88 2 3
+0 6 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln1 coln0 celln0 celln1
+0
+4
+0 52 -1 0
+0 88 0 1
+0 70 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln1 coln0 celln1 celln2
+0
+4
+0 52 -1 0
+0 88 1 2
+0 70 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln1 coln0 celln2 celln3
+0
+4
+0 52 -1 0
+0 88 2 3
+0 70 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln2 coln1 celln0 celln1
+0
+4
+0 52 -1 0
+0 88 0 1
+0 70 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln2 coln1 celln1 celln2
+0
+4
+0 52 -1 0
+0 88 1 2
+0 70 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln2 coln1 celln2 celln3
+0
+4
+0 52 -1 0
+0 88 2 3
+0 70 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln3 coln2 celln0 celln1
+0
+4
+0 52 -1 0
+0 88 0 1
+0 70 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln3 coln2 celln1 celln2
+0
+4
+0 52 -1 0
+0 88 1 2
+0 70 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln3 coln2 celln2 celln3
+0
+4
+0 52 -1 0
+0 88 2 3
+0 70 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln4 coln3 celln0 celln1
+0
+4
+0 52 -1 0
+0 88 0 1
+0 70 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln4 coln3 celln1 celln2
+0
+4
+0 52 -1 0
+0 88 1 2
+0 70 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln4 coln3 celln2 celln3
+0
+4
+0 52 -1 0
+0 88 2 3
+0 70 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln5 coln4 celln0 celln1
+0
+4
+0 52 -1 0
+0 88 0 1
+0 70 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln5 coln4 celln1 celln2
+0
+4
+0 52 -1 0
+0 88 1 2
+0 70 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln5 coln4 celln2 celln3
+0
+4
+0 52 -1 0
+0 88 2 3
+0 70 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln6 coln5 celln0 celln1
+0
+4
+0 52 -1 0
+0 88 0 1
+0 70 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln6 coln5 celln1 celln2
+0
+4
+0 52 -1 0
+0 88 1 2
+0 70 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln6 coln5 celln2 celln3
+0
+4
+0 52 -1 0
+0 88 2 3
+0 70 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln7 coln6 celln0 celln1
+0
+4
+0 52 -1 0
+0 88 0 1
+0 70 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln7 coln6 celln1 celln2
+0
+4
+0 52 -1 0
+0 88 1 2
+0 70 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln7 coln6 celln2 celln3
+0
+4
+0 52 -1 0
+0 88 2 3
+0 70 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln8 coln7 celln0 celln1
+0
+4
+0 52 -1 0
+0 88 0 1
+0 70 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln8 coln7 celln1 celln2
+0
+4
+0 52 -1 0
+0 88 1 2
+0 70 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d10 coln8 coln7 celln2 celln3
+0
+4
+0 52 -1 0
+0 88 2 3
+0 70 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln1 coln0 celln0 celln1
+0
+4
+0 4 -1 0
+0 88 0 1
+0 90 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln1 coln0 celln1 celln2
+0
+4
+0 4 -1 0
+0 88 1 2
+0 90 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln1 coln0 celln2 celln3
+0
+4
+0 4 -1 0
+0 88 2 3
+0 90 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln2 coln1 celln0 celln1
+0
+4
+0 4 -1 0
+0 88 0 1
+0 90 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln2 coln1 celln1 celln2
+0
+4
+0 4 -1 0
+0 88 1 2
+0 90 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln2 coln1 celln2 celln3
+0
+4
+0 4 -1 0
+0 88 2 3
+0 90 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln3 coln2 celln0 celln1
+0
+4
+0 4 -1 0
+0 88 0 1
+0 90 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln3 coln2 celln1 celln2
+0
+4
+0 4 -1 0
+0 88 1 2
+0 90 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln3 coln2 celln2 celln3
+0
+4
+0 4 -1 0
+0 88 2 3
+0 90 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln4 coln3 celln0 celln1
+0
+4
+0 4 -1 0
+0 88 0 1
+0 90 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln4 coln3 celln1 celln2
+0
+4
+0 4 -1 0
+0 88 1 2
+0 90 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln4 coln3 celln2 celln3
+0
+4
+0 4 -1 0
+0 88 2 3
+0 90 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln5 coln4 celln0 celln1
+0
+4
+0 4 -1 0
+0 88 0 1
+0 90 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln5 coln4 celln1 celln2
+0
+4
+0 4 -1 0
+0 88 1 2
+0 90 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln5 coln4 celln2 celln3
+0
+4
+0 4 -1 0
+0 88 2 3
+0 90 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln6 coln5 celln0 celln1
+0
+4
+0 4 -1 0
+0 88 0 1
+0 90 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln6 coln5 celln1 celln2
+0
+4
+0 4 -1 0
+0 88 1 2
+0 90 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln6 coln5 celln2 celln3
+0
+4
+0 4 -1 0
+0 88 2 3
+0 90 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln7 coln6 celln0 celln1
+0
+4
+0 4 -1 0
+0 88 0 1
+0 90 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln7 coln6 celln1 celln2
+0
+4
+0 4 -1 0
+0 88 1 2
+0 90 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln7 coln6 celln2 celln3
+0
+4
+0 4 -1 0
+0 88 2 3
+0 90 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln8 coln7 celln0 celln1
+0
+4
+0 4 -1 0
+0 88 0 1
+0 90 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln8 coln7 celln1 celln2
+0
+4
+0 4 -1 0
+0 88 1 2
+0 90 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d11 coln8 coln7 celln2 celln3
+0
+4
+0 4 -1 0
+0 88 2 3
+0 90 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln1 coln0 celln0 celln1
+0
+4
+0 18 -1 0
+0 88 0 1
+0 17 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln1 coln0 celln1 celln2
+0
+4
+0 18 -1 0
+0 88 1 2
+0 17 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln1 coln0 celln2 celln3
+0
+4
+0 18 -1 0
+0 88 2 3
+0 17 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln2 coln1 celln0 celln1
+0
+4
+0 18 -1 0
+0 88 0 1
+0 17 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln2 coln1 celln1 celln2
+0
+4
+0 18 -1 0
+0 88 1 2
+0 17 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln2 coln1 celln2 celln3
+0
+4
+0 18 -1 0
+0 88 2 3
+0 17 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln3 coln2 celln0 celln1
+0
+4
+0 18 -1 0
+0 88 0 1
+0 17 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln3 coln2 celln1 celln2
+0
+4
+0 18 -1 0
+0 88 1 2
+0 17 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln3 coln2 celln2 celln3
+0
+4
+0 18 -1 0
+0 88 2 3
+0 17 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln4 coln3 celln0 celln1
+0
+4
+0 18 -1 0
+0 88 0 1
+0 17 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln4 coln3 celln1 celln2
+0
+4
+0 18 -1 0
+0 88 1 2
+0 17 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln4 coln3 celln2 celln3
+0
+4
+0 18 -1 0
+0 88 2 3
+0 17 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln5 coln4 celln0 celln1
+0
+4
+0 18 -1 0
+0 88 0 1
+0 17 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln5 coln4 celln1 celln2
+0
+4
+0 18 -1 0
+0 88 1 2
+0 17 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln5 coln4 celln2 celln3
+0
+4
+0 18 -1 0
+0 88 2 3
+0 17 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln6 coln5 celln0 celln1
+0
+4
+0 18 -1 0
+0 88 0 1
+0 17 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln6 coln5 celln1 celln2
+0
+4
+0 18 -1 0
+0 88 1 2
+0 17 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln6 coln5 celln2 celln3
+0
+4
+0 18 -1 0
+0 88 2 3
+0 17 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln7 coln6 celln0 celln1
+0
+4
+0 18 -1 0
+0 88 0 1
+0 17 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln7 coln6 celln1 celln2
+0
+4
+0 18 -1 0
+0 88 1 2
+0 17 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln7 coln6 celln2 celln3
+0
+4
+0 18 -1 0
+0 88 2 3
+0 17 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln8 coln7 celln0 celln1
+0
+4
+0 18 -1 0
+0 88 0 1
+0 17 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln8 coln7 celln1 celln2
+0
+4
+0 18 -1 0
+0 88 1 2
+0 17 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d2 coln8 coln7 celln2 celln3
+0
+4
+0 18 -1 0
+0 88 2 3
+0 17 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln1 coln0 celln0 celln1
+0
+4
+0 30 -1 0
+0 88 0 1
+0 31 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln1 coln0 celln1 celln2
+0
+4
+0 30 -1 0
+0 88 1 2
+0 31 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln1 coln0 celln2 celln3
+0
+4
+0 30 -1 0
+0 88 2 3
+0 31 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln2 coln1 celln0 celln1
+0
+4
+0 30 -1 0
+0 88 0 1
+0 31 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln2 coln1 celln1 celln2
+0
+4
+0 30 -1 0
+0 88 1 2
+0 31 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln2 coln1 celln2 celln3
+0
+4
+0 30 -1 0
+0 88 2 3
+0 31 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln3 coln2 celln0 celln1
+0
+4
+0 30 -1 0
+0 88 0 1
+0 31 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln3 coln2 celln1 celln2
+0
+4
+0 30 -1 0
+0 88 1 2
+0 31 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln3 coln2 celln2 celln3
+0
+4
+0 30 -1 0
+0 88 2 3
+0 31 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln4 coln3 celln0 celln1
+0
+4
+0 30 -1 0
+0 88 0 1
+0 31 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln4 coln3 celln1 celln2
+0
+4
+0 30 -1 0
+0 88 1 2
+0 31 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln4 coln3 celln2 celln3
+0
+4
+0 30 -1 0
+0 88 2 3
+0 31 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln5 coln4 celln0 celln1
+0
+4
+0 30 -1 0
+0 88 0 1
+0 31 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln5 coln4 celln1 celln2
+0
+4
+0 30 -1 0
+0 88 1 2
+0 31 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln5 coln4 celln2 celln3
+0
+4
+0 30 -1 0
+0 88 2 3
+0 31 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln6 coln5 celln0 celln1
+0
+4
+0 30 -1 0
+0 88 0 1
+0 31 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln6 coln5 celln1 celln2
+0
+4
+0 30 -1 0
+0 88 1 2
+0 31 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln6 coln5 celln2 celln3
+0
+4
+0 30 -1 0
+0 88 2 3
+0 31 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln7 coln6 celln0 celln1
+0
+4
+0 30 -1 0
+0 88 0 1
+0 31 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln7 coln6 celln1 celln2
+0
+4
+0 30 -1 0
+0 88 1 2
+0 31 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln7 coln6 celln2 celln3
+0
+4
+0 30 -1 0
+0 88 2 3
+0 31 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln8 coln7 celln0 celln1
+0
+4
+0 30 -1 0
+0 88 0 1
+0 31 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln8 coln7 celln1 celln2
+0
+4
+0 30 -1 0
+0 88 1 2
+0 31 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d3 coln8 coln7 celln2 celln3
+0
+4
+0 30 -1 0
+0 88 2 3
+0 31 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln1 coln0 celln0 celln1
+0
+4
+0 43 -1 0
+0 88 0 1
+0 42 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln1 coln0 celln1 celln2
+0
+4
+0 43 -1 0
+0 88 1 2
+0 42 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln1 coln0 celln2 celln3
+0
+4
+0 43 -1 0
+0 88 2 3
+0 42 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln2 coln1 celln0 celln1
+0
+4
+0 43 -1 0
+0 88 0 1
+0 42 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln2 coln1 celln1 celln2
+0
+4
+0 43 -1 0
+0 88 1 2
+0 42 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln2 coln1 celln2 celln3
+0
+4
+0 43 -1 0
+0 88 2 3
+0 42 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln3 coln2 celln0 celln1
+0
+4
+0 43 -1 0
+0 88 0 1
+0 42 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln3 coln2 celln1 celln2
+0
+4
+0 43 -1 0
+0 88 1 2
+0 42 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln3 coln2 celln2 celln3
+0
+4
+0 43 -1 0
+0 88 2 3
+0 42 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln4 coln3 celln0 celln1
+0
+4
+0 43 -1 0
+0 88 0 1
+0 42 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln4 coln3 celln1 celln2
+0
+4
+0 43 -1 0
+0 88 1 2
+0 42 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln4 coln3 celln2 celln3
+0
+4
+0 43 -1 0
+0 88 2 3
+0 42 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln5 coln4 celln0 celln1
+0
+4
+0 43 -1 0
+0 88 0 1
+0 42 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln5 coln4 celln1 celln2
+0
+4
+0 43 -1 0
+0 88 1 2
+0 42 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln5 coln4 celln2 celln3
+0
+4
+0 43 -1 0
+0 88 2 3
+0 42 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln6 coln5 celln0 celln1
+0
+4
+0 43 -1 0
+0 88 0 1
+0 42 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln6 coln5 celln1 celln2
+0
+4
+0 43 -1 0
+0 88 1 2
+0 42 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln6 coln5 celln2 celln3
+0
+4
+0 43 -1 0
+0 88 2 3
+0 42 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln7 coln6 celln0 celln1
+0
+4
+0 43 -1 0
+0 88 0 1
+0 42 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln7 coln6 celln1 celln2
+0
+4
+0 43 -1 0
+0 88 1 2
+0 42 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln7 coln6 celln2 celln3
+0
+4
+0 43 -1 0
+0 88 2 3
+0 42 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln8 coln7 celln0 celln1
+0
+4
+0 43 -1 0
+0 88 0 1
+0 42 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln8 coln7 celln1 celln2
+0
+4
+0 43 -1 0
+0 88 1 2
+0 42 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d4 coln8 coln7 celln2 celln3
+0
+4
+0 43 -1 0
+0 88 2 3
+0 42 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln1 coln0 celln0 celln1
+0
+4
+0 41 -1 0
+0 88 0 1
+0 40 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln1 coln0 celln1 celln2
+0
+4
+0 41 -1 0
+0 88 1 2
+0 40 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln1 coln0 celln2 celln3
+0
+4
+0 41 -1 0
+0 88 2 3
+0 40 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln2 coln1 celln0 celln1
+0
+4
+0 41 -1 0
+0 88 0 1
+0 40 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln2 coln1 celln1 celln2
+0
+4
+0 41 -1 0
+0 88 1 2
+0 40 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln2 coln1 celln2 celln3
+0
+4
+0 41 -1 0
+0 88 2 3
+0 40 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln3 coln2 celln0 celln1
+0
+4
+0 41 -1 0
+0 88 0 1
+0 40 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln3 coln2 celln1 celln2
+0
+4
+0 41 -1 0
+0 88 1 2
+0 40 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln3 coln2 celln2 celln3
+0
+4
+0 41 -1 0
+0 88 2 3
+0 40 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln4 coln3 celln0 celln1
+0
+4
+0 41 -1 0
+0 88 0 1
+0 40 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln4 coln3 celln1 celln2
+0
+4
+0 41 -1 0
+0 88 1 2
+0 40 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln4 coln3 celln2 celln3
+0
+4
+0 41 -1 0
+0 88 2 3
+0 40 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln5 coln4 celln0 celln1
+0
+4
+0 41 -1 0
+0 88 0 1
+0 40 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln5 coln4 celln1 celln2
+0
+4
+0 41 -1 0
+0 88 1 2
+0 40 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln5 coln4 celln2 celln3
+0
+4
+0 41 -1 0
+0 88 2 3
+0 40 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln6 coln5 celln0 celln1
+0
+4
+0 41 -1 0
+0 88 0 1
+0 40 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln6 coln5 celln1 celln2
+0
+4
+0 41 -1 0
+0 88 1 2
+0 40 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln6 coln5 celln2 celln3
+0
+4
+0 41 -1 0
+0 88 2 3
+0 40 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln7 coln6 celln0 celln1
+0
+4
+0 41 -1 0
+0 88 0 1
+0 40 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln7 coln6 celln1 celln2
+0
+4
+0 41 -1 0
+0 88 1 2
+0 40 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln7 coln6 celln2 celln3
+0
+4
+0 41 -1 0
+0 88 2 3
+0 40 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln8 coln7 celln0 celln1
+0
+4
+0 41 -1 0
+0 88 0 1
+0 40 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln8 coln7 celln1 celln2
+0
+4
+0 41 -1 0
+0 88 1 2
+0 40 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d5 coln8 coln7 celln2 celln3
+0
+4
+0 41 -1 0
+0 88 2 3
+0 40 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln1 coln0 celln0 celln1
+0
+4
+0 48 -1 0
+0 88 0 1
+0 57 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln1 coln0 celln1 celln2
+0
+4
+0 48 -1 0
+0 88 1 2
+0 57 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln1 coln0 celln2 celln3
+0
+4
+0 48 -1 0
+0 88 2 3
+0 57 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln2 coln1 celln0 celln1
+0
+4
+0 48 -1 0
+0 88 0 1
+0 57 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln2 coln1 celln1 celln2
+0
+4
+0 48 -1 0
+0 88 1 2
+0 57 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln2 coln1 celln2 celln3
+0
+4
+0 48 -1 0
+0 88 2 3
+0 57 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln3 coln2 celln0 celln1
+0
+4
+0 48 -1 0
+0 88 0 1
+0 57 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln3 coln2 celln1 celln2
+0
+4
+0 48 -1 0
+0 88 1 2
+0 57 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln3 coln2 celln2 celln3
+0
+4
+0 48 -1 0
+0 88 2 3
+0 57 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln4 coln3 celln0 celln1
+0
+4
+0 48 -1 0
+0 88 0 1
+0 57 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln4 coln3 celln1 celln2
+0
+4
+0 48 -1 0
+0 88 1 2
+0 57 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln4 coln3 celln2 celln3
+0
+4
+0 48 -1 0
+0 88 2 3
+0 57 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln5 coln4 celln0 celln1
+0
+4
+0 48 -1 0
+0 88 0 1
+0 57 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln5 coln4 celln1 celln2
+0
+4
+0 48 -1 0
+0 88 1 2
+0 57 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln5 coln4 celln2 celln3
+0
+4
+0 48 -1 0
+0 88 2 3
+0 57 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln6 coln5 celln0 celln1
+0
+4
+0 48 -1 0
+0 88 0 1
+0 57 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln6 coln5 celln1 celln2
+0
+4
+0 48 -1 0
+0 88 1 2
+0 57 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln6 coln5 celln2 celln3
+0
+4
+0 48 -1 0
+0 88 2 3
+0 57 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln7 coln6 celln0 celln1
+0
+4
+0 48 -1 0
+0 88 0 1
+0 57 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln7 coln6 celln1 celln2
+0
+4
+0 48 -1 0
+0 88 1 2
+0 57 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln7 coln6 celln2 celln3
+0
+4
+0 48 -1 0
+0 88 2 3
+0 57 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln8 coln7 celln0 celln1
+0
+4
+0 48 -1 0
+0 88 0 1
+0 57 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln8 coln7 celln1 celln2
+0
+4
+0 48 -1 0
+0 88 1 2
+0 57 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d6 coln8 coln7 celln2 celln3
+0
+4
+0 48 -1 0
+0 88 2 3
+0 57 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln1 coln0 celln0 celln1
+0
+4
+0 64 -1 0
+0 88 0 1
+0 63 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln1 coln0 celln1 celln2
+0
+4
+0 64 -1 0
+0 88 1 2
+0 63 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln1 coln0 celln2 celln3
+0
+4
+0 64 -1 0
+0 88 2 3
+0 63 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln2 coln1 celln0 celln1
+0
+4
+0 64 -1 0
+0 88 0 1
+0 63 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln2 coln1 celln1 celln2
+0
+4
+0 64 -1 0
+0 88 1 2
+0 63 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln2 coln1 celln2 celln3
+0
+4
+0 64 -1 0
+0 88 2 3
+0 63 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln3 coln2 celln0 celln1
+0
+4
+0 64 -1 0
+0 88 0 1
+0 63 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln3 coln2 celln1 celln2
+0
+4
+0 64 -1 0
+0 88 1 2
+0 63 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln3 coln2 celln2 celln3
+0
+4
+0 64 -1 0
+0 88 2 3
+0 63 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln4 coln3 celln0 celln1
+0
+4
+0 64 -1 0
+0 88 0 1
+0 63 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln4 coln3 celln1 celln2
+0
+4
+0 64 -1 0
+0 88 1 2
+0 63 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln4 coln3 celln2 celln3
+0
+4
+0 64 -1 0
+0 88 2 3
+0 63 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln5 coln4 celln0 celln1
+0
+4
+0 64 -1 0
+0 88 0 1
+0 63 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln5 coln4 celln1 celln2
+0
+4
+0 64 -1 0
+0 88 1 2
+0 63 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln5 coln4 celln2 celln3
+0
+4
+0 64 -1 0
+0 88 2 3
+0 63 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln6 coln5 celln0 celln1
+0
+4
+0 64 -1 0
+0 88 0 1
+0 63 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln6 coln5 celln1 celln2
+0
+4
+0 64 -1 0
+0 88 1 2
+0 63 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln6 coln5 celln2 celln3
+0
+4
+0 64 -1 0
+0 88 2 3
+0 63 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln7 coln6 celln0 celln1
+0
+4
+0 64 -1 0
+0 88 0 1
+0 63 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln7 coln6 celln1 celln2
+0
+4
+0 64 -1 0
+0 88 1 2
+0 63 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln7 coln6 celln2 celln3
+0
+4
+0 64 -1 0
+0 88 2 3
+0 63 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln8 coln7 celln0 celln1
+0
+4
+0 64 -1 0
+0 88 0 1
+0 63 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln8 coln7 celln1 celln2
+0
+4
+0 64 -1 0
+0 88 1 2
+0 63 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d7 coln8 coln7 celln2 celln3
+0
+4
+0 64 -1 0
+0 88 2 3
+0 63 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln1 coln0 celln0 celln1
+0
+4
+0 76 -1 0
+0 88 0 1
+0 75 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln1 coln0 celln1 celln2
+0
+4
+0 76 -1 0
+0 88 1 2
+0 75 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln1 coln0 celln2 celln3
+0
+4
+0 76 -1 0
+0 88 2 3
+0 75 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln2 coln1 celln0 celln1
+0
+4
+0 76 -1 0
+0 88 0 1
+0 75 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln2 coln1 celln1 celln2
+0
+4
+0 76 -1 0
+0 88 1 2
+0 75 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln2 coln1 celln2 celln3
+0
+4
+0 76 -1 0
+0 88 2 3
+0 75 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln3 coln2 celln0 celln1
+0
+4
+0 76 -1 0
+0 88 0 1
+0 75 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln3 coln2 celln1 celln2
+0
+4
+0 76 -1 0
+0 88 1 2
+0 75 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln3 coln2 celln2 celln3
+0
+4
+0 76 -1 0
+0 88 2 3
+0 75 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln4 coln3 celln0 celln1
+0
+4
+0 76 -1 0
+0 88 0 1
+0 75 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln4 coln3 celln1 celln2
+0
+4
+0 76 -1 0
+0 88 1 2
+0 75 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln4 coln3 celln2 celln3
+0
+4
+0 76 -1 0
+0 88 2 3
+0 75 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln5 coln4 celln0 celln1
+0
+4
+0 76 -1 0
+0 88 0 1
+0 75 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln5 coln4 celln1 celln2
+0
+4
+0 76 -1 0
+0 88 1 2
+0 75 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln5 coln4 celln2 celln3
+0
+4
+0 76 -1 0
+0 88 2 3
+0 75 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln6 coln5 celln0 celln1
+0
+4
+0 76 -1 0
+0 88 0 1
+0 75 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln6 coln5 celln1 celln2
+0
+4
+0 76 -1 0
+0 88 1 2
+0 75 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln6 coln5 celln2 celln3
+0
+4
+0 76 -1 0
+0 88 2 3
+0 75 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln7 coln6 celln0 celln1
+0
+4
+0 76 -1 0
+0 88 0 1
+0 75 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln7 coln6 celln1 celln2
+0
+4
+0 76 -1 0
+0 88 1 2
+0 75 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln7 coln6 celln2 celln3
+0
+4
+0 76 -1 0
+0 88 2 3
+0 75 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln8 coln7 celln0 celln1
+0
+4
+0 76 -1 0
+0 88 0 1
+0 75 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln8 coln7 celln1 celln2
+0
+4
+0 76 -1 0
+0 88 1 2
+0 75 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d8 coln8 coln7 celln2 celln3
+0
+4
+0 76 -1 0
+0 88 2 3
+0 75 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln1 coln0 celln0 celln1
+0
+4
+0 53 -1 0
+0 88 0 1
+0 69 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln1 coln0 celln1 celln2
+0
+4
+0 53 -1 0
+0 88 1 2
+0 69 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln1 coln0 celln2 celln3
+0
+4
+0 53 -1 0
+0 88 2 3
+0 69 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln2 coln1 celln0 celln1
+0
+4
+0 53 -1 0
+0 88 0 1
+0 69 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln2 coln1 celln1 celln2
+0
+4
+0 53 -1 0
+0 88 1 2
+0 69 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln2 coln1 celln2 celln3
+0
+4
+0 53 -1 0
+0 88 2 3
+0 69 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln3 coln2 celln0 celln1
+0
+4
+0 53 -1 0
+0 88 0 1
+0 69 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln3 coln2 celln1 celln2
+0
+4
+0 53 -1 0
+0 88 1 2
+0 69 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln3 coln2 celln2 celln3
+0
+4
+0 53 -1 0
+0 88 2 3
+0 69 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln4 coln3 celln0 celln1
+0
+4
+0 53 -1 0
+0 88 0 1
+0 69 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln4 coln3 celln1 celln2
+0
+4
+0 53 -1 0
+0 88 1 2
+0 69 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln4 coln3 celln2 celln3
+0
+4
+0 53 -1 0
+0 88 2 3
+0 69 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln5 coln4 celln0 celln1
+0
+4
+0 53 -1 0
+0 88 0 1
+0 69 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln5 coln4 celln1 celln2
+0
+4
+0 53 -1 0
+0 88 1 2
+0 69 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln5 coln4 celln2 celln3
+0
+4
+0 53 -1 0
+0 88 2 3
+0 69 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln6 coln5 celln0 celln1
+0
+4
+0 53 -1 0
+0 88 0 1
+0 69 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln6 coln5 celln1 celln2
+0
+4
+0 53 -1 0
+0 88 1 2
+0 69 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln6 coln5 celln2 celln3
+0
+4
+0 53 -1 0
+0 88 2 3
+0 69 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln7 coln6 celln0 celln1
+0
+4
+0 53 -1 0
+0 88 0 1
+0 69 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln7 coln6 celln1 celln2
+0
+4
+0 53 -1 0
+0 88 1 2
+0 69 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln7 coln6 celln2 celln3
+0
+4
+0 53 -1 0
+0 88 2 3
+0 69 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln8 coln7 celln0 celln1
+0
+4
+0 53 -1 0
+0 88 0 1
+0 69 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln8 coln7 celln1 celln2
+0
+4
+0 53 -1 0
+0 88 1 2
+0 69 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell d9 coln8 coln7 celln2 celln3
+0
+4
+0 53 -1 0
+0 88 2 3
+0 69 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln1 coln0 celln0 celln1
+0
+4
+0 11 -1 0
+0 88 0 1
+0 12 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln1 coln0 celln1 celln2
+0
+4
+0 11 -1 0
+0 88 1 2
+0 12 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln1 coln0 celln2 celln3
+0
+4
+0 11 -1 0
+0 88 2 3
+0 12 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln2 coln1 celln0 celln1
+0
+4
+0 11 -1 0
+0 88 0 1
+0 12 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln2 coln1 celln1 celln2
+0
+4
+0 11 -1 0
+0 88 1 2
+0 12 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln2 coln1 celln2 celln3
+0
+4
+0 11 -1 0
+0 88 2 3
+0 12 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln3 coln2 celln0 celln1
+0
+4
+0 11 -1 0
+0 88 0 1
+0 12 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln3 coln2 celln1 celln2
+0
+4
+0 11 -1 0
+0 88 1 2
+0 12 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln3 coln2 celln2 celln3
+0
+4
+0 11 -1 0
+0 88 2 3
+0 12 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln4 coln3 celln0 celln1
+0
+4
+0 11 -1 0
+0 88 0 1
+0 12 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln4 coln3 celln1 celln2
+0
+4
+0 11 -1 0
+0 88 1 2
+0 12 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln4 coln3 celln2 celln3
+0
+4
+0 11 -1 0
+0 88 2 3
+0 12 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln5 coln4 celln0 celln1
+0
+4
+0 11 -1 0
+0 88 0 1
+0 12 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln5 coln4 celln1 celln2
+0
+4
+0 11 -1 0
+0 88 1 2
+0 12 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln5 coln4 celln2 celln3
+0
+4
+0 11 -1 0
+0 88 2 3
+0 12 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln6 coln5 celln0 celln1
+0
+4
+0 11 -1 0
+0 88 0 1
+0 12 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln6 coln5 celln1 celln2
+0
+4
+0 11 -1 0
+0 88 1 2
+0 12 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln6 coln5 celln2 celln3
+0
+4
+0 11 -1 0
+0 88 2 3
+0 12 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln7 coln6 celln0 celln1
+0
+4
+0 11 -1 0
+0 88 0 1
+0 12 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln7 coln6 celln1 celln2
+0
+4
+0 11 -1 0
+0 88 1 2
+0 12 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln7 coln6 celln2 celln3
+0
+4
+0 11 -1 0
+0 88 2 3
+0 12 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln8 coln7 celln0 celln1
+0
+4
+0 11 -1 0
+0 88 0 1
+0 12 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln8 coln7 celln1 celln2
+0
+4
+0 11 -1 0
+0 88 1 2
+0 12 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell da coln8 coln7 celln2 celln3
+0
+4
+0 11 -1 0
+0 88 2 3
+0 12 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln1 coln0 celln0 celln1
+0
+4
+0 83 -1 0
+0 88 0 1
+0 82 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln1 coln0 celln1 celln2
+0
+4
+0 83 -1 0
+0 88 1 2
+0 82 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln1 coln0 celln2 celln3
+0
+4
+0 83 -1 0
+0 88 2 3
+0 82 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln2 coln1 celln0 celln1
+0
+4
+0 83 -1 0
+0 88 0 1
+0 82 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln2 coln1 celln1 celln2
+0
+4
+0 83 -1 0
+0 88 1 2
+0 82 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln2 coln1 celln2 celln3
+0
+4
+0 83 -1 0
+0 88 2 3
+0 82 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln3 coln2 celln0 celln1
+0
+4
+0 83 -1 0
+0 88 0 1
+0 82 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln3 coln2 celln1 celln2
+0
+4
+0 83 -1 0
+0 88 1 2
+0 82 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln3 coln2 celln2 celln3
+0
+4
+0 83 -1 0
+0 88 2 3
+0 82 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln4 coln3 celln0 celln1
+0
+4
+0 83 -1 0
+0 88 0 1
+0 82 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln4 coln3 celln1 celln2
+0
+4
+0 83 -1 0
+0 88 1 2
+0 82 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln4 coln3 celln2 celln3
+0
+4
+0 83 -1 0
+0 88 2 3
+0 82 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln5 coln4 celln0 celln1
+0
+4
+0 83 -1 0
+0 88 0 1
+0 82 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln5 coln4 celln1 celln2
+0
+4
+0 83 -1 0
+0 88 1 2
+0 82 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln5 coln4 celln2 celln3
+0
+4
+0 83 -1 0
+0 88 2 3
+0 82 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln6 coln5 celln0 celln1
+0
+4
+0 83 -1 0
+0 88 0 1
+0 82 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln6 coln5 celln1 celln2
+0
+4
+0 83 -1 0
+0 88 1 2
+0 82 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln6 coln5 celln2 celln3
+0
+4
+0 83 -1 0
+0 88 2 3
+0 82 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln7 coln6 celln0 celln1
+0
+4
+0 83 -1 0
+0 88 0 1
+0 82 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln7 coln6 celln1 celln2
+0
+4
+0 83 -1 0
+0 88 1 2
+0 82 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln7 coln6 celln2 celln3
+0
+4
+0 83 -1 0
+0 88 2 3
+0 82 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln8 coln7 celln0 celln1
+0
+4
+0 83 -1 0
+0 88 0 1
+0 82 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln8 coln7 celln1 celln2
+0
+4
+0 83 -1 0
+0 88 1 2
+0 82 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h10 coln8 coln7 celln2 celln3
+0
+4
+0 83 -1 0
+0 88 2 3
+0 82 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln1 coln0 celln0 celln1
+0
+4
+0 14 -1 0
+0 88 0 1
+0 91 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln1 coln0 celln1 celln2
+0
+4
+0 14 -1 0
+0 88 1 2
+0 91 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln1 coln0 celln2 celln3
+0
+4
+0 14 -1 0
+0 88 2 3
+0 91 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln2 coln1 celln0 celln1
+0
+4
+0 14 -1 0
+0 88 0 1
+0 91 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln2 coln1 celln1 celln2
+0
+4
+0 14 -1 0
+0 88 1 2
+0 91 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln2 coln1 celln2 celln3
+0
+4
+0 14 -1 0
+0 88 2 3
+0 91 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln3 coln2 celln0 celln1
+0
+4
+0 14 -1 0
+0 88 0 1
+0 91 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln3 coln2 celln1 celln2
+0
+4
+0 14 -1 0
+0 88 1 2
+0 91 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln3 coln2 celln2 celln3
+0
+4
+0 14 -1 0
+0 88 2 3
+0 91 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln4 coln3 celln0 celln1
+0
+4
+0 14 -1 0
+0 88 0 1
+0 91 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln4 coln3 celln1 celln2
+0
+4
+0 14 -1 0
+0 88 1 2
+0 91 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln4 coln3 celln2 celln3
+0
+4
+0 14 -1 0
+0 88 2 3
+0 91 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln5 coln4 celln0 celln1
+0
+4
+0 14 -1 0
+0 88 0 1
+0 91 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln5 coln4 celln1 celln2
+0
+4
+0 14 -1 0
+0 88 1 2
+0 91 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln5 coln4 celln2 celln3
+0
+4
+0 14 -1 0
+0 88 2 3
+0 91 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln6 coln5 celln0 celln1
+0
+4
+0 14 -1 0
+0 88 0 1
+0 91 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln6 coln5 celln1 celln2
+0
+4
+0 14 -1 0
+0 88 1 2
+0 91 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln6 coln5 celln2 celln3
+0
+4
+0 14 -1 0
+0 88 2 3
+0 91 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln7 coln6 celln0 celln1
+0
+4
+0 14 -1 0
+0 88 0 1
+0 91 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln7 coln6 celln1 celln2
+0
+4
+0 14 -1 0
+0 88 1 2
+0 91 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln7 coln6 celln2 celln3
+0
+4
+0 14 -1 0
+0 88 2 3
+0 91 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln8 coln7 celln0 celln1
+0
+4
+0 14 -1 0
+0 88 0 1
+0 91 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln8 coln7 celln1 celln2
+0
+4
+0 14 -1 0
+0 88 1 2
+0 91 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h11 coln8 coln7 celln2 celln3
+0
+4
+0 14 -1 0
+0 88 2 3
+0 91 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln1 coln0 celln0 celln1
+0
+4
+0 22 -1 0
+0 88 0 1
+0 21 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln1 coln0 celln1 celln2
+0
+4
+0 22 -1 0
+0 88 1 2
+0 21 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln1 coln0 celln2 celln3
+0
+4
+0 22 -1 0
+0 88 2 3
+0 21 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln2 coln1 celln0 celln1
+0
+4
+0 22 -1 0
+0 88 0 1
+0 21 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln2 coln1 celln1 celln2
+0
+4
+0 22 -1 0
+0 88 1 2
+0 21 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln2 coln1 celln2 celln3
+0
+4
+0 22 -1 0
+0 88 2 3
+0 21 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln3 coln2 celln0 celln1
+0
+4
+0 22 -1 0
+0 88 0 1
+0 21 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln3 coln2 celln1 celln2
+0
+4
+0 22 -1 0
+0 88 1 2
+0 21 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln3 coln2 celln2 celln3
+0
+4
+0 22 -1 0
+0 88 2 3
+0 21 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln4 coln3 celln0 celln1
+0
+4
+0 22 -1 0
+0 88 0 1
+0 21 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln4 coln3 celln1 celln2
+0
+4
+0 22 -1 0
+0 88 1 2
+0 21 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln4 coln3 celln2 celln3
+0
+4
+0 22 -1 0
+0 88 2 3
+0 21 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln5 coln4 celln0 celln1
+0
+4
+0 22 -1 0
+0 88 0 1
+0 21 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln5 coln4 celln1 celln2
+0
+4
+0 22 -1 0
+0 88 1 2
+0 21 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln5 coln4 celln2 celln3
+0
+4
+0 22 -1 0
+0 88 2 3
+0 21 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln6 coln5 celln0 celln1
+0
+4
+0 22 -1 0
+0 88 0 1
+0 21 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln6 coln5 celln1 celln2
+0
+4
+0 22 -1 0
+0 88 1 2
+0 21 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln6 coln5 celln2 celln3
+0
+4
+0 22 -1 0
+0 88 2 3
+0 21 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln7 coln6 celln0 celln1
+0
+4
+0 22 -1 0
+0 88 0 1
+0 21 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln7 coln6 celln1 celln2
+0
+4
+0 22 -1 0
+0 88 1 2
+0 21 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln7 coln6 celln2 celln3
+0
+4
+0 22 -1 0
+0 88 2 3
+0 21 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln8 coln7 celln0 celln1
+0
+4
+0 22 -1 0
+0 88 0 1
+0 21 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln8 coln7 celln1 celln2
+0
+4
+0 22 -1 0
+0 88 1 2
+0 21 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h2 coln8 coln7 celln2 celln3
+0
+4
+0 22 -1 0
+0 88 2 3
+0 21 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln1 coln0 celln0 celln1
+0
+4
+0 28 -1 0
+0 88 0 1
+0 27 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln1 coln0 celln1 celln2
+0
+4
+0 28 -1 0
+0 88 1 2
+0 27 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln1 coln0 celln2 celln3
+0
+4
+0 28 -1 0
+0 88 2 3
+0 27 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln2 coln1 celln0 celln1
+0
+4
+0 28 -1 0
+0 88 0 1
+0 27 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln2 coln1 celln1 celln2
+0
+4
+0 28 -1 0
+0 88 1 2
+0 27 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln2 coln1 celln2 celln3
+0
+4
+0 28 -1 0
+0 88 2 3
+0 27 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln3 coln2 celln0 celln1
+0
+4
+0 28 -1 0
+0 88 0 1
+0 27 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln3 coln2 celln1 celln2
+0
+4
+0 28 -1 0
+0 88 1 2
+0 27 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln3 coln2 celln2 celln3
+0
+4
+0 28 -1 0
+0 88 2 3
+0 27 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln4 coln3 celln0 celln1
+0
+4
+0 28 -1 0
+0 88 0 1
+0 27 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln4 coln3 celln1 celln2
+0
+4
+0 28 -1 0
+0 88 1 2
+0 27 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln4 coln3 celln2 celln3
+0
+4
+0 28 -1 0
+0 88 2 3
+0 27 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln5 coln4 celln0 celln1
+0
+4
+0 28 -1 0
+0 88 0 1
+0 27 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln5 coln4 celln1 celln2
+0
+4
+0 28 -1 0
+0 88 1 2
+0 27 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln5 coln4 celln2 celln3
+0
+4
+0 28 -1 0
+0 88 2 3
+0 27 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln6 coln5 celln0 celln1
+0
+4
+0 28 -1 0
+0 88 0 1
+0 27 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln6 coln5 celln1 celln2
+0
+4
+0 28 -1 0
+0 88 1 2
+0 27 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln6 coln5 celln2 celln3
+0
+4
+0 28 -1 0
+0 88 2 3
+0 27 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln7 coln6 celln0 celln1
+0
+4
+0 28 -1 0
+0 88 0 1
+0 27 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln7 coln6 celln1 celln2
+0
+4
+0 28 -1 0
+0 88 1 2
+0 27 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln7 coln6 celln2 celln3
+0
+4
+0 28 -1 0
+0 88 2 3
+0 27 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln8 coln7 celln0 celln1
+0
+4
+0 28 -1 0
+0 88 0 1
+0 27 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln8 coln7 celln1 celln2
+0
+4
+0 28 -1 0
+0 88 1 2
+0 27 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h3 coln8 coln7 celln2 celln3
+0
+4
+0 28 -1 0
+0 88 2 3
+0 27 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln1 coln0 celln0 celln1
+0
+4
+0 37 -1 0
+0 88 0 1
+0 36 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln1 coln0 celln1 celln2
+0
+4
+0 37 -1 0
+0 88 1 2
+0 36 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln1 coln0 celln2 celln3
+0
+4
+0 37 -1 0
+0 88 2 3
+0 36 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln2 coln1 celln0 celln1
+0
+4
+0 37 -1 0
+0 88 0 1
+0 36 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln2 coln1 celln1 celln2
+0
+4
+0 37 -1 0
+0 88 1 2
+0 36 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln2 coln1 celln2 celln3
+0
+4
+0 37 -1 0
+0 88 2 3
+0 36 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln3 coln2 celln0 celln1
+0
+4
+0 37 -1 0
+0 88 0 1
+0 36 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln3 coln2 celln1 celln2
+0
+4
+0 37 -1 0
+0 88 1 2
+0 36 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln3 coln2 celln2 celln3
+0
+4
+0 37 -1 0
+0 88 2 3
+0 36 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln4 coln3 celln0 celln1
+0
+4
+0 37 -1 0
+0 88 0 1
+0 36 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln4 coln3 celln1 celln2
+0
+4
+0 37 -1 0
+0 88 1 2
+0 36 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln4 coln3 celln2 celln3
+0
+4
+0 37 -1 0
+0 88 2 3
+0 36 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln5 coln4 celln0 celln1
+0
+4
+0 37 -1 0
+0 88 0 1
+0 36 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln5 coln4 celln1 celln2
+0
+4
+0 37 -1 0
+0 88 1 2
+0 36 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln5 coln4 celln2 celln3
+0
+4
+0 37 -1 0
+0 88 2 3
+0 36 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln6 coln5 celln0 celln1
+0
+4
+0 37 -1 0
+0 88 0 1
+0 36 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln6 coln5 celln1 celln2
+0
+4
+0 37 -1 0
+0 88 1 2
+0 36 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln6 coln5 celln2 celln3
+0
+4
+0 37 -1 0
+0 88 2 3
+0 36 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln7 coln6 celln0 celln1
+0
+4
+0 37 -1 0
+0 88 0 1
+0 36 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln7 coln6 celln1 celln2
+0
+4
+0 37 -1 0
+0 88 1 2
+0 36 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln7 coln6 celln2 celln3
+0
+4
+0 37 -1 0
+0 88 2 3
+0 36 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln8 coln7 celln0 celln1
+0
+4
+0 37 -1 0
+0 88 0 1
+0 36 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln8 coln7 celln1 celln2
+0
+4
+0 37 -1 0
+0 88 1 2
+0 36 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h4 coln8 coln7 celln2 celln3
+0
+4
+0 37 -1 0
+0 88 2 3
+0 36 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln1 coln0 celln0 celln1
+0
+4
+0 39 -1 0
+0 88 0 1
+0 38 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln1 coln0 celln1 celln2
+0
+4
+0 39 -1 0
+0 88 1 2
+0 38 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln1 coln0 celln2 celln3
+0
+4
+0 39 -1 0
+0 88 2 3
+0 38 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln2 coln1 celln0 celln1
+0
+4
+0 39 -1 0
+0 88 0 1
+0 38 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln2 coln1 celln1 celln2
+0
+4
+0 39 -1 0
+0 88 1 2
+0 38 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln2 coln1 celln2 celln3
+0
+4
+0 39 -1 0
+0 88 2 3
+0 38 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln3 coln2 celln0 celln1
+0
+4
+0 39 -1 0
+0 88 0 1
+0 38 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln3 coln2 celln1 celln2
+0
+4
+0 39 -1 0
+0 88 1 2
+0 38 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln3 coln2 celln2 celln3
+0
+4
+0 39 -1 0
+0 88 2 3
+0 38 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln4 coln3 celln0 celln1
+0
+4
+0 39 -1 0
+0 88 0 1
+0 38 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln4 coln3 celln1 celln2
+0
+4
+0 39 -1 0
+0 88 1 2
+0 38 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln4 coln3 celln2 celln3
+0
+4
+0 39 -1 0
+0 88 2 3
+0 38 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln5 coln4 celln0 celln1
+0
+4
+0 39 -1 0
+0 88 0 1
+0 38 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln5 coln4 celln1 celln2
+0
+4
+0 39 -1 0
+0 88 1 2
+0 38 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln5 coln4 celln2 celln3
+0
+4
+0 39 -1 0
+0 88 2 3
+0 38 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln6 coln5 celln0 celln1
+0
+4
+0 39 -1 0
+0 88 0 1
+0 38 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln6 coln5 celln1 celln2
+0
+4
+0 39 -1 0
+0 88 1 2
+0 38 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln6 coln5 celln2 celln3
+0
+4
+0 39 -1 0
+0 88 2 3
+0 38 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln7 coln6 celln0 celln1
+0
+4
+0 39 -1 0
+0 88 0 1
+0 38 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln7 coln6 celln1 celln2
+0
+4
+0 39 -1 0
+0 88 1 2
+0 38 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln7 coln6 celln2 celln3
+0
+4
+0 39 -1 0
+0 88 2 3
+0 38 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln8 coln7 celln0 celln1
+0
+4
+0 39 -1 0
+0 88 0 1
+0 38 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln8 coln7 celln1 celln2
+0
+4
+0 39 -1 0
+0 88 1 2
+0 38 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h5 coln8 coln7 celln2 celln3
+0
+4
+0 39 -1 0
+0 88 2 3
+0 38 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln1 coln0 celln0 celln1
+0
+4
+0 59 -1 0
+0 88 0 1
+0 58 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln1 coln0 celln1 celln2
+0
+4
+0 59 -1 0
+0 88 1 2
+0 58 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln1 coln0 celln2 celln3
+0
+4
+0 59 -1 0
+0 88 2 3
+0 58 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln2 coln1 celln0 celln1
+0
+4
+0 59 -1 0
+0 88 0 1
+0 58 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln2 coln1 celln1 celln2
+0
+4
+0 59 -1 0
+0 88 1 2
+0 58 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln2 coln1 celln2 celln3
+0
+4
+0 59 -1 0
+0 88 2 3
+0 58 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln3 coln2 celln0 celln1
+0
+4
+0 59 -1 0
+0 88 0 1
+0 58 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln3 coln2 celln1 celln2
+0
+4
+0 59 -1 0
+0 88 1 2
+0 58 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln3 coln2 celln2 celln3
+0
+4
+0 59 -1 0
+0 88 2 3
+0 58 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln4 coln3 celln0 celln1
+0
+4
+0 59 -1 0
+0 88 0 1
+0 58 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln4 coln3 celln1 celln2
+0
+4
+0 59 -1 0
+0 88 1 2
+0 58 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln4 coln3 celln2 celln3
+0
+4
+0 59 -1 0
+0 88 2 3
+0 58 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln5 coln4 celln0 celln1
+0
+4
+0 59 -1 0
+0 88 0 1
+0 58 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln5 coln4 celln1 celln2
+0
+4
+0 59 -1 0
+0 88 1 2
+0 58 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln5 coln4 celln2 celln3
+0
+4
+0 59 -1 0
+0 88 2 3
+0 58 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln6 coln5 celln0 celln1
+0
+4
+0 59 -1 0
+0 88 0 1
+0 58 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln6 coln5 celln1 celln2
+0
+4
+0 59 -1 0
+0 88 1 2
+0 58 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln6 coln5 celln2 celln3
+0
+4
+0 59 -1 0
+0 88 2 3
+0 58 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln7 coln6 celln0 celln1
+0
+4
+0 59 -1 0
+0 88 0 1
+0 58 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln7 coln6 celln1 celln2
+0
+4
+0 59 -1 0
+0 88 1 2
+0 58 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln7 coln6 celln2 celln3
+0
+4
+0 59 -1 0
+0 88 2 3
+0 58 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln8 coln7 celln0 celln1
+0
+4
+0 59 -1 0
+0 88 0 1
+0 58 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln8 coln7 celln1 celln2
+0
+4
+0 59 -1 0
+0 88 1 2
+0 58 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h6 coln8 coln7 celln2 celln3
+0
+4
+0 59 -1 0
+0 88 2 3
+0 58 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln1 coln0 celln0 celln1
+0
+4
+0 54 -1 0
+0 88 0 1
+0 60 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln1 coln0 celln1 celln2
+0
+4
+0 54 -1 0
+0 88 1 2
+0 60 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln1 coln0 celln2 celln3
+0
+4
+0 54 -1 0
+0 88 2 3
+0 60 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln2 coln1 celln0 celln1
+0
+4
+0 54 -1 0
+0 88 0 1
+0 60 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln2 coln1 celln1 celln2
+0
+4
+0 54 -1 0
+0 88 1 2
+0 60 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln2 coln1 celln2 celln3
+0
+4
+0 54 -1 0
+0 88 2 3
+0 60 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln3 coln2 celln0 celln1
+0
+4
+0 54 -1 0
+0 88 0 1
+0 60 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln3 coln2 celln1 celln2
+0
+4
+0 54 -1 0
+0 88 1 2
+0 60 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln3 coln2 celln2 celln3
+0
+4
+0 54 -1 0
+0 88 2 3
+0 60 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln4 coln3 celln0 celln1
+0
+4
+0 54 -1 0
+0 88 0 1
+0 60 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln4 coln3 celln1 celln2
+0
+4
+0 54 -1 0
+0 88 1 2
+0 60 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln4 coln3 celln2 celln3
+0
+4
+0 54 -1 0
+0 88 2 3
+0 60 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln5 coln4 celln0 celln1
+0
+4
+0 54 -1 0
+0 88 0 1
+0 60 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln5 coln4 celln1 celln2
+0
+4
+0 54 -1 0
+0 88 1 2
+0 60 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln5 coln4 celln2 celln3
+0
+4
+0 54 -1 0
+0 88 2 3
+0 60 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln6 coln5 celln0 celln1
+0
+4
+0 54 -1 0
+0 88 0 1
+0 60 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln6 coln5 celln1 celln2
+0
+4
+0 54 -1 0
+0 88 1 2
+0 60 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln6 coln5 celln2 celln3
+0
+4
+0 54 -1 0
+0 88 2 3
+0 60 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln7 coln6 celln0 celln1
+0
+4
+0 54 -1 0
+0 88 0 1
+0 60 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln7 coln6 celln1 celln2
+0
+4
+0 54 -1 0
+0 88 1 2
+0 60 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln7 coln6 celln2 celln3
+0
+4
+0 54 -1 0
+0 88 2 3
+0 60 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln8 coln7 celln0 celln1
+0
+4
+0 54 -1 0
+0 88 0 1
+0 60 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln8 coln7 celln1 celln2
+0
+4
+0 54 -1 0
+0 88 1 2
+0 60 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h7 coln8 coln7 celln2 celln3
+0
+4
+0 54 -1 0
+0 88 2 3
+0 60 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln1 coln0 celln0 celln1
+0
+4
+0 71 -1 0
+0 88 0 1
+0 72 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln1 coln0 celln1 celln2
+0
+4
+0 71 -1 0
+0 88 1 2
+0 72 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln1 coln0 celln2 celln3
+0
+4
+0 71 -1 0
+0 88 2 3
+0 72 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln2 coln1 celln0 celln1
+0
+4
+0 71 -1 0
+0 88 0 1
+0 72 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln2 coln1 celln1 celln2
+0
+4
+0 71 -1 0
+0 88 1 2
+0 72 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln2 coln1 celln2 celln3
+0
+4
+0 71 -1 0
+0 88 2 3
+0 72 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln3 coln2 celln0 celln1
+0
+4
+0 71 -1 0
+0 88 0 1
+0 72 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln3 coln2 celln1 celln2
+0
+4
+0 71 -1 0
+0 88 1 2
+0 72 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln3 coln2 celln2 celln3
+0
+4
+0 71 -1 0
+0 88 2 3
+0 72 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln4 coln3 celln0 celln1
+0
+4
+0 71 -1 0
+0 88 0 1
+0 72 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln4 coln3 celln1 celln2
+0
+4
+0 71 -1 0
+0 88 1 2
+0 72 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln4 coln3 celln2 celln3
+0
+4
+0 71 -1 0
+0 88 2 3
+0 72 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln5 coln4 celln0 celln1
+0
+4
+0 71 -1 0
+0 88 0 1
+0 72 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln5 coln4 celln1 celln2
+0
+4
+0 71 -1 0
+0 88 1 2
+0 72 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln5 coln4 celln2 celln3
+0
+4
+0 71 -1 0
+0 88 2 3
+0 72 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln6 coln5 celln0 celln1
+0
+4
+0 71 -1 0
+0 88 0 1
+0 72 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln6 coln5 celln1 celln2
+0
+4
+0 71 -1 0
+0 88 1 2
+0 72 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln6 coln5 celln2 celln3
+0
+4
+0 71 -1 0
+0 88 2 3
+0 72 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln7 coln6 celln0 celln1
+0
+4
+0 71 -1 0
+0 88 0 1
+0 72 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln7 coln6 celln1 celln2
+0
+4
+0 71 -1 0
+0 88 1 2
+0 72 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln7 coln6 celln2 celln3
+0
+4
+0 71 -1 0
+0 88 2 3
+0 72 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln8 coln7 celln0 celln1
+0
+4
+0 71 -1 0
+0 88 0 1
+0 72 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln8 coln7 celln1 celln2
+0
+4
+0 71 -1 0
+0 88 1 2
+0 72 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h8 coln8 coln7 celln2 celln3
+0
+4
+0 71 -1 0
+0 88 2 3
+0 72 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln1 coln0 celln0 celln1
+0
+4
+0 50 -1 0
+0 88 0 1
+0 81 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln1 coln0 celln1 celln2
+0
+4
+0 50 -1 0
+0 88 1 2
+0 81 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln1 coln0 celln2 celln3
+0
+4
+0 50 -1 0
+0 88 2 3
+0 81 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln2 coln1 celln0 celln1
+0
+4
+0 50 -1 0
+0 88 0 1
+0 81 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln2 coln1 celln1 celln2
+0
+4
+0 50 -1 0
+0 88 1 2
+0 81 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln2 coln1 celln2 celln3
+0
+4
+0 50 -1 0
+0 88 2 3
+0 81 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln3 coln2 celln0 celln1
+0
+4
+0 50 -1 0
+0 88 0 1
+0 81 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln3 coln2 celln1 celln2
+0
+4
+0 50 -1 0
+0 88 1 2
+0 81 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln3 coln2 celln2 celln3
+0
+4
+0 50 -1 0
+0 88 2 3
+0 81 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln4 coln3 celln0 celln1
+0
+4
+0 50 -1 0
+0 88 0 1
+0 81 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln4 coln3 celln1 celln2
+0
+4
+0 50 -1 0
+0 88 1 2
+0 81 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln4 coln3 celln2 celln3
+0
+4
+0 50 -1 0
+0 88 2 3
+0 81 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln5 coln4 celln0 celln1
+0
+4
+0 50 -1 0
+0 88 0 1
+0 81 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln5 coln4 celln1 celln2
+0
+4
+0 50 -1 0
+0 88 1 2
+0 81 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln5 coln4 celln2 celln3
+0
+4
+0 50 -1 0
+0 88 2 3
+0 81 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln6 coln5 celln0 celln1
+0
+4
+0 50 -1 0
+0 88 0 1
+0 81 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln6 coln5 celln1 celln2
+0
+4
+0 50 -1 0
+0 88 1 2
+0 81 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln6 coln5 celln2 celln3
+0
+4
+0 50 -1 0
+0 88 2 3
+0 81 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln7 coln6 celln0 celln1
+0
+4
+0 50 -1 0
+0 88 0 1
+0 81 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln7 coln6 celln1 celln2
+0
+4
+0 50 -1 0
+0 88 1 2
+0 81 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln7 coln6 celln2 celln3
+0
+4
+0 50 -1 0
+0 88 2 3
+0 81 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln8 coln7 celln0 celln1
+0
+4
+0 50 -1 0
+0 88 0 1
+0 81 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln8 coln7 celln1 celln2
+0
+4
+0 50 -1 0
+0 88 1 2
+0 81 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell h9 coln8 coln7 celln2 celln3
+0
+4
+0 50 -1 0
+0 88 2 3
+0 81 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln1 coln0 celln0 celln1
+0
+4
+0 9 -1 0
+0 88 0 1
+0 10 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln1 coln0 celln1 celln2
+0
+4
+0 9 -1 0
+0 88 1 2
+0 10 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln1 coln0 celln2 celln3
+0
+4
+0 9 -1 0
+0 88 2 3
+0 10 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln2 coln1 celln0 celln1
+0
+4
+0 9 -1 0
+0 88 0 1
+0 10 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln2 coln1 celln1 celln2
+0
+4
+0 9 -1 0
+0 88 1 2
+0 10 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln2 coln1 celln2 celln3
+0
+4
+0 9 -1 0
+0 88 2 3
+0 10 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln3 coln2 celln0 celln1
+0
+4
+0 9 -1 0
+0 88 0 1
+0 10 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln3 coln2 celln1 celln2
+0
+4
+0 9 -1 0
+0 88 1 2
+0 10 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln3 coln2 celln2 celln3
+0
+4
+0 9 -1 0
+0 88 2 3
+0 10 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln4 coln3 celln0 celln1
+0
+4
+0 9 -1 0
+0 88 0 1
+0 10 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln4 coln3 celln1 celln2
+0
+4
+0 9 -1 0
+0 88 1 2
+0 10 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln4 coln3 celln2 celln3
+0
+4
+0 9 -1 0
+0 88 2 3
+0 10 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln5 coln4 celln0 celln1
+0
+4
+0 9 -1 0
+0 88 0 1
+0 10 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln5 coln4 celln1 celln2
+0
+4
+0 9 -1 0
+0 88 1 2
+0 10 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln5 coln4 celln2 celln3
+0
+4
+0 9 -1 0
+0 88 2 3
+0 10 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln6 coln5 celln0 celln1
+0
+4
+0 9 -1 0
+0 88 0 1
+0 10 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln6 coln5 celln1 celln2
+0
+4
+0 9 -1 0
+0 88 1 2
+0 10 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln6 coln5 celln2 celln3
+0
+4
+0 9 -1 0
+0 88 2 3
+0 10 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln7 coln6 celln0 celln1
+0
+4
+0 9 -1 0
+0 88 0 1
+0 10 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln7 coln6 celln1 celln2
+0
+4
+0 9 -1 0
+0 88 1 2
+0 10 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln7 coln6 celln2 celln3
+0
+4
+0 9 -1 0
+0 88 2 3
+0 10 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln8 coln7 celln0 celln1
+0
+4
+0 9 -1 0
+0 88 0 1
+0 10 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln8 coln7 celln1 celln2
+0
+4
+0 9 -1 0
+0 88 1 2
+0 10 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell ha coln8 coln7 celln2 celln3
+0
+4
+0 9 -1 0
+0 88 2 3
+0 10 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln1 coln0 celln0 celln1
+0
+4
+0 87 -1 0
+0 88 0 1
+0 86 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln1 coln0 celln1 celln2
+0
+4
+0 87 -1 0
+0 88 1 2
+0 86 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln1 coln0 celln2 celln3
+0
+4
+0 87 -1 0
+0 88 2 3
+0 86 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln2 coln1 celln0 celln1
+0
+4
+0 87 -1 0
+0 88 0 1
+0 86 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln2 coln1 celln1 celln2
+0
+4
+0 87 -1 0
+0 88 1 2
+0 86 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln2 coln1 celln2 celln3
+0
+4
+0 87 -1 0
+0 88 2 3
+0 86 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln3 coln2 celln0 celln1
+0
+4
+0 87 -1 0
+0 88 0 1
+0 86 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln3 coln2 celln1 celln2
+0
+4
+0 87 -1 0
+0 88 1 2
+0 86 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln3 coln2 celln2 celln3
+0
+4
+0 87 -1 0
+0 88 2 3
+0 86 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln4 coln3 celln0 celln1
+0
+4
+0 87 -1 0
+0 88 0 1
+0 86 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln4 coln3 celln1 celln2
+0
+4
+0 87 -1 0
+0 88 1 2
+0 86 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln4 coln3 celln2 celln3
+0
+4
+0 87 -1 0
+0 88 2 3
+0 86 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln5 coln4 celln0 celln1
+0
+4
+0 87 -1 0
+0 88 0 1
+0 86 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln5 coln4 celln1 celln2
+0
+4
+0 87 -1 0
+0 88 1 2
+0 86 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln5 coln4 celln2 celln3
+0
+4
+0 87 -1 0
+0 88 2 3
+0 86 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln6 coln5 celln0 celln1
+0
+4
+0 87 -1 0
+0 88 0 1
+0 86 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln6 coln5 celln1 celln2
+0
+4
+0 87 -1 0
+0 88 1 2
+0 86 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln6 coln5 celln2 celln3
+0
+4
+0 87 -1 0
+0 88 2 3
+0 86 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln7 coln6 celln0 celln1
+0
+4
+0 87 -1 0
+0 88 0 1
+0 86 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln7 coln6 celln1 celln2
+0
+4
+0 87 -1 0
+0 88 1 2
+0 86 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln7 coln6 celln2 celln3
+0
+4
+0 87 -1 0
+0 88 2 3
+0 86 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln8 coln7 celln0 celln1
+0
+4
+0 87 -1 0
+0 88 0 1
+0 86 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln8 coln7 celln1 celln2
+0
+4
+0 87 -1 0
+0 88 1 2
+0 86 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s10 coln8 coln7 celln2 celln3
+0
+4
+0 87 -1 0
+0 88 2 3
+0 86 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln1 coln0 celln0 celln1
+0
+4
+0 15 -1 0
+0 88 0 1
+0 93 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln1 coln0 celln1 celln2
+0
+4
+0 15 -1 0
+0 88 1 2
+0 93 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln1 coln0 celln2 celln3
+0
+4
+0 15 -1 0
+0 88 2 3
+0 93 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln2 coln1 celln0 celln1
+0
+4
+0 15 -1 0
+0 88 0 1
+0 93 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln2 coln1 celln1 celln2
+0
+4
+0 15 -1 0
+0 88 1 2
+0 93 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln2 coln1 celln2 celln3
+0
+4
+0 15 -1 0
+0 88 2 3
+0 93 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln3 coln2 celln0 celln1
+0
+4
+0 15 -1 0
+0 88 0 1
+0 93 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln3 coln2 celln1 celln2
+0
+4
+0 15 -1 0
+0 88 1 2
+0 93 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln3 coln2 celln2 celln3
+0
+4
+0 15 -1 0
+0 88 2 3
+0 93 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln4 coln3 celln0 celln1
+0
+4
+0 15 -1 0
+0 88 0 1
+0 93 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln4 coln3 celln1 celln2
+0
+4
+0 15 -1 0
+0 88 1 2
+0 93 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln4 coln3 celln2 celln3
+0
+4
+0 15 -1 0
+0 88 2 3
+0 93 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln5 coln4 celln0 celln1
+0
+4
+0 15 -1 0
+0 88 0 1
+0 93 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln5 coln4 celln1 celln2
+0
+4
+0 15 -1 0
+0 88 1 2
+0 93 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln5 coln4 celln2 celln3
+0
+4
+0 15 -1 0
+0 88 2 3
+0 93 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln6 coln5 celln0 celln1
+0
+4
+0 15 -1 0
+0 88 0 1
+0 93 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln6 coln5 celln1 celln2
+0
+4
+0 15 -1 0
+0 88 1 2
+0 93 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln6 coln5 celln2 celln3
+0
+4
+0 15 -1 0
+0 88 2 3
+0 93 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln7 coln6 celln0 celln1
+0
+4
+0 15 -1 0
+0 88 0 1
+0 93 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln7 coln6 celln1 celln2
+0
+4
+0 15 -1 0
+0 88 1 2
+0 93 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln7 coln6 celln2 celln3
+0
+4
+0 15 -1 0
+0 88 2 3
+0 93 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln8 coln7 celln0 celln1
+0
+4
+0 15 -1 0
+0 88 0 1
+0 93 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln8 coln7 celln1 celln2
+0
+4
+0 15 -1 0
+0 88 1 2
+0 93 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s11 coln8 coln7 celln2 celln3
+0
+4
+0 15 -1 0
+0 88 2 3
+0 93 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln1 coln0 celln0 celln1
+0
+4
+0 20 -1 0
+0 88 0 1
+0 19 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln1 coln0 celln1 celln2
+0
+4
+0 20 -1 0
+0 88 1 2
+0 19 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln1 coln0 celln2 celln3
+0
+4
+0 20 -1 0
+0 88 2 3
+0 19 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln2 coln1 celln0 celln1
+0
+4
+0 20 -1 0
+0 88 0 1
+0 19 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln2 coln1 celln1 celln2
+0
+4
+0 20 -1 0
+0 88 1 2
+0 19 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln2 coln1 celln2 celln3
+0
+4
+0 20 -1 0
+0 88 2 3
+0 19 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln3 coln2 celln0 celln1
+0
+4
+0 20 -1 0
+0 88 0 1
+0 19 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln3 coln2 celln1 celln2
+0
+4
+0 20 -1 0
+0 88 1 2
+0 19 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln3 coln2 celln2 celln3
+0
+4
+0 20 -1 0
+0 88 2 3
+0 19 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln4 coln3 celln0 celln1
+0
+4
+0 20 -1 0
+0 88 0 1
+0 19 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln4 coln3 celln1 celln2
+0
+4
+0 20 -1 0
+0 88 1 2
+0 19 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln4 coln3 celln2 celln3
+0
+4
+0 20 -1 0
+0 88 2 3
+0 19 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln5 coln4 celln0 celln1
+0
+4
+0 20 -1 0
+0 88 0 1
+0 19 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln5 coln4 celln1 celln2
+0
+4
+0 20 -1 0
+0 88 1 2
+0 19 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln5 coln4 celln2 celln3
+0
+4
+0 20 -1 0
+0 88 2 3
+0 19 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln6 coln5 celln0 celln1
+0
+4
+0 20 -1 0
+0 88 0 1
+0 19 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln6 coln5 celln1 celln2
+0
+4
+0 20 -1 0
+0 88 1 2
+0 19 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln6 coln5 celln2 celln3
+0
+4
+0 20 -1 0
+0 88 2 3
+0 19 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln7 coln6 celln0 celln1
+0
+4
+0 20 -1 0
+0 88 0 1
+0 19 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln7 coln6 celln1 celln2
+0
+4
+0 20 -1 0
+0 88 1 2
+0 19 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln7 coln6 celln2 celln3
+0
+4
+0 20 -1 0
+0 88 2 3
+0 19 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln8 coln7 celln0 celln1
+0
+4
+0 20 -1 0
+0 88 0 1
+0 19 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln8 coln7 celln1 celln2
+0
+4
+0 20 -1 0
+0 88 1 2
+0 19 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s2 coln8 coln7 celln2 celln3
+0
+4
+0 20 -1 0
+0 88 2 3
+0 19 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln1 coln0 celln0 celln1
+0
+4
+0 24 -1 0
+0 88 0 1
+0 25 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln1 coln0 celln1 celln2
+0
+4
+0 24 -1 0
+0 88 1 2
+0 25 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln1 coln0 celln2 celln3
+0
+4
+0 24 -1 0
+0 88 2 3
+0 25 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln2 coln1 celln0 celln1
+0
+4
+0 24 -1 0
+0 88 0 1
+0 25 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln2 coln1 celln1 celln2
+0
+4
+0 24 -1 0
+0 88 1 2
+0 25 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln2 coln1 celln2 celln3
+0
+4
+0 24 -1 0
+0 88 2 3
+0 25 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln3 coln2 celln0 celln1
+0
+4
+0 24 -1 0
+0 88 0 1
+0 25 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln3 coln2 celln1 celln2
+0
+4
+0 24 -1 0
+0 88 1 2
+0 25 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln3 coln2 celln2 celln3
+0
+4
+0 24 -1 0
+0 88 2 3
+0 25 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln4 coln3 celln0 celln1
+0
+4
+0 24 -1 0
+0 88 0 1
+0 25 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln4 coln3 celln1 celln2
+0
+4
+0 24 -1 0
+0 88 1 2
+0 25 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln4 coln3 celln2 celln3
+0
+4
+0 24 -1 0
+0 88 2 3
+0 25 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln5 coln4 celln0 celln1
+0
+4
+0 24 -1 0
+0 88 0 1
+0 25 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln5 coln4 celln1 celln2
+0
+4
+0 24 -1 0
+0 88 1 2
+0 25 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln5 coln4 celln2 celln3
+0
+4
+0 24 -1 0
+0 88 2 3
+0 25 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln6 coln5 celln0 celln1
+0
+4
+0 24 -1 0
+0 88 0 1
+0 25 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln6 coln5 celln1 celln2
+0
+4
+0 24 -1 0
+0 88 1 2
+0 25 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln6 coln5 celln2 celln3
+0
+4
+0 24 -1 0
+0 88 2 3
+0 25 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln7 coln6 celln0 celln1
+0
+4
+0 24 -1 0
+0 88 0 1
+0 25 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln7 coln6 celln1 celln2
+0
+4
+0 24 -1 0
+0 88 1 2
+0 25 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln7 coln6 celln2 celln3
+0
+4
+0 24 -1 0
+0 88 2 3
+0 25 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln8 coln7 celln0 celln1
+0
+4
+0 24 -1 0
+0 88 0 1
+0 25 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln8 coln7 celln1 celln2
+0
+4
+0 24 -1 0
+0 88 1 2
+0 25 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s3 coln8 coln7 celln2 celln3
+0
+4
+0 24 -1 0
+0 88 2 3
+0 25 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln1 coln0 celln0 celln1
+0
+4
+0 26 -1 0
+0 88 0 1
+0 29 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln1 coln0 celln1 celln2
+0
+4
+0 26 -1 0
+0 88 1 2
+0 29 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln1 coln0 celln2 celln3
+0
+4
+0 26 -1 0
+0 88 2 3
+0 29 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln2 coln1 celln0 celln1
+0
+4
+0 26 -1 0
+0 88 0 1
+0 29 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln2 coln1 celln1 celln2
+0
+4
+0 26 -1 0
+0 88 1 2
+0 29 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln2 coln1 celln2 celln3
+0
+4
+0 26 -1 0
+0 88 2 3
+0 29 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln3 coln2 celln0 celln1
+0
+4
+0 26 -1 0
+0 88 0 1
+0 29 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln3 coln2 celln1 celln2
+0
+4
+0 26 -1 0
+0 88 1 2
+0 29 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln3 coln2 celln2 celln3
+0
+4
+0 26 -1 0
+0 88 2 3
+0 29 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln4 coln3 celln0 celln1
+0
+4
+0 26 -1 0
+0 88 0 1
+0 29 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln4 coln3 celln1 celln2
+0
+4
+0 26 -1 0
+0 88 1 2
+0 29 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln4 coln3 celln2 celln3
+0
+4
+0 26 -1 0
+0 88 2 3
+0 29 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln5 coln4 celln0 celln1
+0
+4
+0 26 -1 0
+0 88 0 1
+0 29 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln5 coln4 celln1 celln2
+0
+4
+0 26 -1 0
+0 88 1 2
+0 29 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln5 coln4 celln2 celln3
+0
+4
+0 26 -1 0
+0 88 2 3
+0 29 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln6 coln5 celln0 celln1
+0
+4
+0 26 -1 0
+0 88 0 1
+0 29 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln6 coln5 celln1 celln2
+0
+4
+0 26 -1 0
+0 88 1 2
+0 29 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln6 coln5 celln2 celln3
+0
+4
+0 26 -1 0
+0 88 2 3
+0 29 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln7 coln6 celln0 celln1
+0
+4
+0 26 -1 0
+0 88 0 1
+0 29 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln7 coln6 celln1 celln2
+0
+4
+0 26 -1 0
+0 88 1 2
+0 29 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln7 coln6 celln2 celln3
+0
+4
+0 26 -1 0
+0 88 2 3
+0 29 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln8 coln7 celln0 celln1
+0
+4
+0 26 -1 0
+0 88 0 1
+0 29 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln8 coln7 celln1 celln2
+0
+4
+0 26 -1 0
+0 88 1 2
+0 29 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s4 coln8 coln7 celln2 celln3
+0
+4
+0 26 -1 0
+0 88 2 3
+0 29 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln1 coln0 celln0 celln1
+0
+4
+0 45 -1 0
+0 88 0 1
+0 44 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln1 coln0 celln1 celln2
+0
+4
+0 45 -1 0
+0 88 1 2
+0 44 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln1 coln0 celln2 celln3
+0
+4
+0 45 -1 0
+0 88 2 3
+0 44 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln2 coln1 celln0 celln1
+0
+4
+0 45 -1 0
+0 88 0 1
+0 44 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln2 coln1 celln1 celln2
+0
+4
+0 45 -1 0
+0 88 1 2
+0 44 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln2 coln1 celln2 celln3
+0
+4
+0 45 -1 0
+0 88 2 3
+0 44 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln3 coln2 celln0 celln1
+0
+4
+0 45 -1 0
+0 88 0 1
+0 44 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln3 coln2 celln1 celln2
+0
+4
+0 45 -1 0
+0 88 1 2
+0 44 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln3 coln2 celln2 celln3
+0
+4
+0 45 -1 0
+0 88 2 3
+0 44 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln4 coln3 celln0 celln1
+0
+4
+0 45 -1 0
+0 88 0 1
+0 44 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln4 coln3 celln1 celln2
+0
+4
+0 45 -1 0
+0 88 1 2
+0 44 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln4 coln3 celln2 celln3
+0
+4
+0 45 -1 0
+0 88 2 3
+0 44 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln5 coln4 celln0 celln1
+0
+4
+0 45 -1 0
+0 88 0 1
+0 44 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln5 coln4 celln1 celln2
+0
+4
+0 45 -1 0
+0 88 1 2
+0 44 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln5 coln4 celln2 celln3
+0
+4
+0 45 -1 0
+0 88 2 3
+0 44 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln6 coln5 celln0 celln1
+0
+4
+0 45 -1 0
+0 88 0 1
+0 44 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln6 coln5 celln1 celln2
+0
+4
+0 45 -1 0
+0 88 1 2
+0 44 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln6 coln5 celln2 celln3
+0
+4
+0 45 -1 0
+0 88 2 3
+0 44 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln7 coln6 celln0 celln1
+0
+4
+0 45 -1 0
+0 88 0 1
+0 44 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln7 coln6 celln1 celln2
+0
+4
+0 45 -1 0
+0 88 1 2
+0 44 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln7 coln6 celln2 celln3
+0
+4
+0 45 -1 0
+0 88 2 3
+0 44 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln8 coln7 celln0 celln1
+0
+4
+0 45 -1 0
+0 88 0 1
+0 44 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln8 coln7 celln1 celln2
+0
+4
+0 45 -1 0
+0 88 1 2
+0 44 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s5 coln8 coln7 celln2 celln3
+0
+4
+0 45 -1 0
+0 88 2 3
+0 44 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln1 coln0 celln0 celln1
+0
+4
+0 47 -1 0
+0 88 0 1
+0 46 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln1 coln0 celln1 celln2
+0
+4
+0 47 -1 0
+0 88 1 2
+0 46 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln1 coln0 celln2 celln3
+0
+4
+0 47 -1 0
+0 88 2 3
+0 46 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln2 coln1 celln0 celln1
+0
+4
+0 47 -1 0
+0 88 0 1
+0 46 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln2 coln1 celln1 celln2
+0
+4
+0 47 -1 0
+0 88 1 2
+0 46 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln2 coln1 celln2 celln3
+0
+4
+0 47 -1 0
+0 88 2 3
+0 46 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln3 coln2 celln0 celln1
+0
+4
+0 47 -1 0
+0 88 0 1
+0 46 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln3 coln2 celln1 celln2
+0
+4
+0 47 -1 0
+0 88 1 2
+0 46 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln3 coln2 celln2 celln3
+0
+4
+0 47 -1 0
+0 88 2 3
+0 46 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln4 coln3 celln0 celln1
+0
+4
+0 47 -1 0
+0 88 0 1
+0 46 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln4 coln3 celln1 celln2
+0
+4
+0 47 -1 0
+0 88 1 2
+0 46 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln4 coln3 celln2 celln3
+0
+4
+0 47 -1 0
+0 88 2 3
+0 46 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln5 coln4 celln0 celln1
+0
+4
+0 47 -1 0
+0 88 0 1
+0 46 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln5 coln4 celln1 celln2
+0
+4
+0 47 -1 0
+0 88 1 2
+0 46 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln5 coln4 celln2 celln3
+0
+4
+0 47 -1 0
+0 88 2 3
+0 46 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln6 coln5 celln0 celln1
+0
+4
+0 47 -1 0
+0 88 0 1
+0 46 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln6 coln5 celln1 celln2
+0
+4
+0 47 -1 0
+0 88 1 2
+0 46 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln6 coln5 celln2 celln3
+0
+4
+0 47 -1 0
+0 88 2 3
+0 46 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln7 coln6 celln0 celln1
+0
+4
+0 47 -1 0
+0 88 0 1
+0 46 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln7 coln6 celln1 celln2
+0
+4
+0 47 -1 0
+0 88 1 2
+0 46 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln7 coln6 celln2 celln3
+0
+4
+0 47 -1 0
+0 88 2 3
+0 46 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln8 coln7 celln0 celln1
+0
+4
+0 47 -1 0
+0 88 0 1
+0 46 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln8 coln7 celln1 celln2
+0
+4
+0 47 -1 0
+0 88 1 2
+0 46 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s6 coln8 coln7 celln2 celln3
+0
+4
+0 47 -1 0
+0 88 2 3
+0 46 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln1 coln0 celln0 celln1
+0
+4
+0 73 -1 0
+0 88 0 1
+0 74 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln1 coln0 celln1 celln2
+0
+4
+0 73 -1 0
+0 88 1 2
+0 74 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln1 coln0 celln2 celln3
+0
+4
+0 73 -1 0
+0 88 2 3
+0 74 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln2 coln1 celln0 celln1
+0
+4
+0 73 -1 0
+0 88 0 1
+0 74 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln2 coln1 celln1 celln2
+0
+4
+0 73 -1 0
+0 88 1 2
+0 74 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln2 coln1 celln2 celln3
+0
+4
+0 73 -1 0
+0 88 2 3
+0 74 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln3 coln2 celln0 celln1
+0
+4
+0 73 -1 0
+0 88 0 1
+0 74 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln3 coln2 celln1 celln2
+0
+4
+0 73 -1 0
+0 88 1 2
+0 74 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln3 coln2 celln2 celln3
+0
+4
+0 73 -1 0
+0 88 2 3
+0 74 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln4 coln3 celln0 celln1
+0
+4
+0 73 -1 0
+0 88 0 1
+0 74 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln4 coln3 celln1 celln2
+0
+4
+0 73 -1 0
+0 88 1 2
+0 74 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln4 coln3 celln2 celln3
+0
+4
+0 73 -1 0
+0 88 2 3
+0 74 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln5 coln4 celln0 celln1
+0
+4
+0 73 -1 0
+0 88 0 1
+0 74 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln5 coln4 celln1 celln2
+0
+4
+0 73 -1 0
+0 88 1 2
+0 74 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln5 coln4 celln2 celln3
+0
+4
+0 73 -1 0
+0 88 2 3
+0 74 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln6 coln5 celln0 celln1
+0
+4
+0 73 -1 0
+0 88 0 1
+0 74 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln6 coln5 celln1 celln2
+0
+4
+0 73 -1 0
+0 88 1 2
+0 74 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln6 coln5 celln2 celln3
+0
+4
+0 73 -1 0
+0 88 2 3
+0 74 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln7 coln6 celln0 celln1
+0
+4
+0 73 -1 0
+0 88 0 1
+0 74 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln7 coln6 celln1 celln2
+0
+4
+0 73 -1 0
+0 88 1 2
+0 74 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln7 coln6 celln2 celln3
+0
+4
+0 73 -1 0
+0 88 2 3
+0 74 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln8 coln7 celln0 celln1
+0
+4
+0 73 -1 0
+0 88 0 1
+0 74 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln8 coln7 celln1 celln2
+0
+4
+0 73 -1 0
+0 88 1 2
+0 74 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s7 coln8 coln7 celln2 celln3
+0
+4
+0 73 -1 0
+0 88 2 3
+0 74 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln1 coln0 celln0 celln1
+0
+4
+0 80 -1 0
+0 88 0 1
+0 79 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln1 coln0 celln1 celln2
+0
+4
+0 80 -1 0
+0 88 1 2
+0 79 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln1 coln0 celln2 celln3
+0
+4
+0 80 -1 0
+0 88 2 3
+0 79 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln2 coln1 celln0 celln1
+0
+4
+0 80 -1 0
+0 88 0 1
+0 79 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln2 coln1 celln1 celln2
+0
+4
+0 80 -1 0
+0 88 1 2
+0 79 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln2 coln1 celln2 celln3
+0
+4
+0 80 -1 0
+0 88 2 3
+0 79 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln3 coln2 celln0 celln1
+0
+4
+0 80 -1 0
+0 88 0 1
+0 79 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln3 coln2 celln1 celln2
+0
+4
+0 80 -1 0
+0 88 1 2
+0 79 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln3 coln2 celln2 celln3
+0
+4
+0 80 -1 0
+0 88 2 3
+0 79 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln4 coln3 celln0 celln1
+0
+4
+0 80 -1 0
+0 88 0 1
+0 79 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln4 coln3 celln1 celln2
+0
+4
+0 80 -1 0
+0 88 1 2
+0 79 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln4 coln3 celln2 celln3
+0
+4
+0 80 -1 0
+0 88 2 3
+0 79 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln5 coln4 celln0 celln1
+0
+4
+0 80 -1 0
+0 88 0 1
+0 79 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln5 coln4 celln1 celln2
+0
+4
+0 80 -1 0
+0 88 1 2
+0 79 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln5 coln4 celln2 celln3
+0
+4
+0 80 -1 0
+0 88 2 3
+0 79 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln6 coln5 celln0 celln1
+0
+4
+0 80 -1 0
+0 88 0 1
+0 79 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln6 coln5 celln1 celln2
+0
+4
+0 80 -1 0
+0 88 1 2
+0 79 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln6 coln5 celln2 celln3
+0
+4
+0 80 -1 0
+0 88 2 3
+0 79 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln7 coln6 celln0 celln1
+0
+4
+0 80 -1 0
+0 88 0 1
+0 79 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln7 coln6 celln1 celln2
+0
+4
+0 80 -1 0
+0 88 1 2
+0 79 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln7 coln6 celln2 celln3
+0
+4
+0 80 -1 0
+0 88 2 3
+0 79 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln8 coln7 celln0 celln1
+0
+4
+0 80 -1 0
+0 88 0 1
+0 79 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln8 coln7 celln1 celln2
+0
+4
+0 80 -1 0
+0 88 1 2
+0 79 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s8 coln8 coln7 celln2 celln3
+0
+4
+0 80 -1 0
+0 88 2 3
+0 79 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln1 coln0 celln0 celln1
+0
+4
+0 49 -1 0
+0 88 0 1
+0 78 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln1 coln0 celln1 celln2
+0
+4
+0 49 -1 0
+0 88 1 2
+0 78 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln1 coln0 celln2 celln3
+0
+4
+0 49 -1 0
+0 88 2 3
+0 78 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln2 coln1 celln0 celln1
+0
+4
+0 49 -1 0
+0 88 0 1
+0 78 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln2 coln1 celln1 celln2
+0
+4
+0 49 -1 0
+0 88 1 2
+0 78 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln2 coln1 celln2 celln3
+0
+4
+0 49 -1 0
+0 88 2 3
+0 78 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln3 coln2 celln0 celln1
+0
+4
+0 49 -1 0
+0 88 0 1
+0 78 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln3 coln2 celln1 celln2
+0
+4
+0 49 -1 0
+0 88 1 2
+0 78 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln3 coln2 celln2 celln3
+0
+4
+0 49 -1 0
+0 88 2 3
+0 78 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln4 coln3 celln0 celln1
+0
+4
+0 49 -1 0
+0 88 0 1
+0 78 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln4 coln3 celln1 celln2
+0
+4
+0 49 -1 0
+0 88 1 2
+0 78 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln4 coln3 celln2 celln3
+0
+4
+0 49 -1 0
+0 88 2 3
+0 78 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln5 coln4 celln0 celln1
+0
+4
+0 49 -1 0
+0 88 0 1
+0 78 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln5 coln4 celln1 celln2
+0
+4
+0 49 -1 0
+0 88 1 2
+0 78 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln5 coln4 celln2 celln3
+0
+4
+0 49 -1 0
+0 88 2 3
+0 78 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln6 coln5 celln0 celln1
+0
+4
+0 49 -1 0
+0 88 0 1
+0 78 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln6 coln5 celln1 celln2
+0
+4
+0 49 -1 0
+0 88 1 2
+0 78 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln6 coln5 celln2 celln3
+0
+4
+0 49 -1 0
+0 88 2 3
+0 78 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln7 coln6 celln0 celln1
+0
+4
+0 49 -1 0
+0 88 0 1
+0 78 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln7 coln6 celln1 celln2
+0
+4
+0 49 -1 0
+0 88 1 2
+0 78 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln7 coln6 celln2 celln3
+0
+4
+0 49 -1 0
+0 88 2 3
+0 78 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln8 coln7 celln0 celln1
+0
+4
+0 49 -1 0
+0 88 0 1
+0 78 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln8 coln7 celln1 celln2
+0
+4
+0 49 -1 0
+0 88 1 2
+0 78 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell s9 coln8 coln7 celln2 celln3
+0
+4
+0 49 -1 0
+0 88 2 3
+0 78 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln1 coln0 celln0 celln1
+0
+4
+0 7 -1 0
+0 88 0 1
+0 8 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln1 coln0 celln1 celln2
+0
+4
+0 7 -1 0
+0 88 1 2
+0 8 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln1 coln0 celln2 celln3
+0
+4
+0 7 -1 0
+0 88 2 3
+0 8 2 0
+0 89 1 0
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln2 coln1 celln0 celln1
+0
+4
+0 7 -1 0
+0 88 0 1
+0 8 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln2 coln1 celln1 celln2
+0
+4
+0 7 -1 0
+0 88 1 2
+0 8 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln2 coln1 celln2 celln3
+0
+4
+0 7 -1 0
+0 88 2 3
+0 8 2 0
+0 89 2 1
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln3 coln2 celln0 celln1
+0
+4
+0 7 -1 0
+0 88 0 1
+0 8 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln3 coln2 celln1 celln2
+0
+4
+0 7 -1 0
+0 88 1 2
+0 8 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln3 coln2 celln2 celln3
+0
+4
+0 7 -1 0
+0 88 2 3
+0 8 2 0
+0 89 3 2
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln4 coln3 celln0 celln1
+0
+4
+0 7 -1 0
+0 88 0 1
+0 8 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln4 coln3 celln1 celln2
+0
+4
+0 7 -1 0
+0 88 1 2
+0 8 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln4 coln3 celln2 celln3
+0
+4
+0 7 -1 0
+0 88 2 3
+0 8 2 0
+0 89 4 3
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln5 coln4 celln0 celln1
+0
+4
+0 7 -1 0
+0 88 0 1
+0 8 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln5 coln4 celln1 celln2
+0
+4
+0 7 -1 0
+0 88 1 2
+0 8 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln5 coln4 celln2 celln3
+0
+4
+0 7 -1 0
+0 88 2 3
+0 8 2 0
+0 89 5 4
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln6 coln5 celln0 celln1
+0
+4
+0 7 -1 0
+0 88 0 1
+0 8 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln6 coln5 celln1 celln2
+0
+4
+0 7 -1 0
+0 88 1 2
+0 8 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln6 coln5 celln2 celln3
+0
+4
+0 7 -1 0
+0 88 2 3
+0 8 2 0
+0 89 6 5
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln7 coln6 celln0 celln1
+0
+4
+0 7 -1 0
+0 88 0 1
+0 8 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln7 coln6 celln1 celln2
+0
+4
+0 7 -1 0
+0 88 1 2
+0 8 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln7 coln6 celln2 celln3
+0
+4
+0 7 -1 0
+0 88 2 3
+0 8 2 0
+0 89 7 6
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln8 coln7 celln0 celln1
+0
+4
+0 7 -1 0
+0 88 0 1
+0 8 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln8 coln7 celln1 celln2
+0
+4
+0 7 -1 0
+0 88 1 2
+0 8 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+newcolfromfreecell sa coln8 coln7 celln2 celln3
+0
+4
+0 7 -1 0
+0 88 2 3
+0 8 2 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtofree c10 d11 celln1 celln0
+0
+3
+0 88 1 0
+0 84 0 2
+0 90 3 0
+1
+end_operator
+begin_operator
+sendtofree c10 d11 celln2 celln1
+0
+3
+0 88 2 1
+0 84 0 2
+0 90 3 0
+1
+end_operator
+begin_operator
+sendtofree c10 d11 celln3 celln2
+0
+3
+0 88 3 2
+0 84 0 2
+0 90 3 0
+1
+end_operator
+begin_operator
+sendtofree c10 h11 celln1 celln0
+0
+3
+0 88 1 0
+0 84 0 2
+0 91 3 0
+1
+end_operator
+begin_operator
+sendtofree c10 h11 celln2 celln1
+0
+3
+0 88 2 1
+0 84 0 2
+0 91 3 0
+1
+end_operator
+begin_operator
+sendtofree c10 h11 celln3 celln2
+0
+3
+0 88 3 2
+0 84 0 2
+0 91 3 0
+1
+end_operator
+begin_operator
+sendtofree c10 s9 celln1 celln0
+0
+3
+0 88 1 0
+0 84 0 2
+0 78 3 0
+1
+end_operator
+begin_operator
+sendtofree c10 s9 celln2 celln1
+0
+3
+0 88 2 1
+0 84 0 2
+0 78 3 0
+1
+end_operator
+begin_operator
+sendtofree c10 s9 celln3 celln2
+0
+3
+0 88 3 2
+0 84 0 2
+0 78 3 0
+1
+end_operator
+begin_operator
+sendtofree c11 ha celln1 celln0
+0
+3
+0 88 1 0
+0 92 0 2
+0 10 3 0
+1
+end_operator
+begin_operator
+sendtofree c11 ha celln2 celln1
+0
+3
+0 88 2 1
+0 92 0 2
+0 10 3 0
+1
+end_operator
+begin_operator
+sendtofree c11 ha celln3 celln2
+0
+3
+0 88 3 2
+0 92 0 2
+0 10 3 0
+1
+end_operator
+begin_operator
+sendtofree c2 c4 celln1 celln0
+0
+4
+0 23 -1 2
+0 88 1 0
+0 16 0 1
+0 32 3 0
+1
+end_operator
+begin_operator
+sendtofree c2 c4 celln2 celln1
+0
+4
+0 23 -1 2
+0 88 2 1
+0 16 0 1
+0 32 3 0
+1
+end_operator
+begin_operator
+sendtofree c2 c4 celln3 celln2
+0
+4
+0 23 -1 2
+0 88 3 2
+0 16 0 1
+0 32 3 0
+1
+end_operator
+begin_operator
+sendtofree c2 d3 celln1 celln0
+0
+4
+0 23 -1 2
+0 88 1 0
+0 16 0 1
+0 31 3 0
+1
+end_operator
+begin_operator
+sendtofree c2 d3 celln2 celln1
+0
+4
+0 23 -1 2
+0 88 2 1
+0 16 0 1
+0 31 3 0
+1
+end_operator
+begin_operator
+sendtofree c2 d3 celln3 celln2
+0
+4
+0 23 -1 2
+0 88 3 2
+0 16 0 1
+0 31 3 0
+1
+end_operator
+begin_operator
+sendtofree c2 h3 celln1 celln0
+0
+4
+0 23 -1 2
+0 88 1 0
+0 16 0 1
+0 27 3 0
+1
+end_operator
+begin_operator
+sendtofree c2 h3 celln2 celln1
+0
+4
+0 23 -1 2
+0 88 2 1
+0 16 0 1
+0 27 3 0
+1
+end_operator
+begin_operator
+sendtofree c2 h3 celln3 celln2
+0
+4
+0 23 -1 2
+0 88 3 2
+0 16 0 1
+0 27 3 0
+1
+end_operator
+begin_operator
+sendtofree c3 d4 celln1 celln0
+0
+3
+0 88 1 0
+0 34 0 2
+0 42 3 0
+1
+end_operator
+begin_operator
+sendtofree c3 d4 celln2 celln1
+0
+3
+0 88 2 1
+0 34 0 2
+0 42 3 0
+1
+end_operator
+begin_operator
+sendtofree c3 d4 celln3 celln2
+0
+3
+0 88 3 2
+0 34 0 2
+0 42 3 0
+1
+end_operator
+begin_operator
+sendtofree c3 d5 celln1 celln0
+0
+3
+0 88 1 0
+0 34 0 2
+0 40 3 0
+1
+end_operator
+begin_operator
+sendtofree c3 d5 celln2 celln1
+0
+3
+0 88 2 1
+0 34 0 2
+0 40 3 0
+1
+end_operator
+begin_operator
+sendtofree c3 d5 celln3 celln2
+0
+3
+0 88 3 2
+0 34 0 2
+0 40 3 0
+1
+end_operator
+begin_operator
+sendtofree c3 h4 celln1 celln0
+0
+3
+0 88 1 0
+0 34 0 2
+0 36 3 0
+1
+end_operator
+begin_operator
+sendtofree c3 h4 celln2 celln1
+0
+3
+0 88 2 1
+0 34 0 2
+0 36 3 0
+1
+end_operator
+begin_operator
+sendtofree c3 h4 celln3 celln2
+0
+3
+0 88 3 2
+0 34 0 2
+0 36 3 0
+1
+end_operator
+begin_operator
+sendtofree c4 d5 celln1 celln0
+0
+3
+0 88 1 0
+0 32 0 2
+0 40 4 0
+1
+end_operator
+begin_operator
+sendtofree c4 d5 celln2 celln1
+0
+3
+0 88 2 1
+0 32 0 2
+0 40 4 0
+1
+end_operator
+begin_operator
+sendtofree c4 d5 celln3 celln2
+0
+3
+0 88 3 2
+0 32 0 2
+0 40 4 0
+1
+end_operator
+begin_operator
+sendtofree c4 h10 celln1 celln0
+0
+3
+0 88 1 0
+0 32 0 2
+0 82 3 0
+1
+end_operator
+begin_operator
+sendtofree c4 h10 celln2 celln1
+0
+3
+0 88 2 1
+0 32 0 2
+0 82 3 0
+1
+end_operator
+begin_operator
+sendtofree c4 h10 celln3 celln2
+0
+3
+0 88 3 2
+0 32 0 2
+0 82 3 0
+1
+end_operator
+begin_operator
+sendtofree c4 h5 celln1 celln0
+0
+3
+0 88 1 0
+0 32 0 2
+0 38 3 0
+1
+end_operator
+begin_operator
+sendtofree c4 h5 celln2 celln1
+0
+3
+0 88 2 1
+0 32 0 2
+0 38 3 0
+1
+end_operator
+begin_operator
+sendtofree c4 h5 celln3 celln2
+0
+3
+0 88 3 2
+0 32 0 2
+0 38 3 0
+1
+end_operator
+begin_operator
+sendtofree c5 c11 celln1 celln0
+0
+3
+0 88 1 0
+0 92 3 0
+0 56 0 2
+1
+end_operator
+begin_operator
+sendtofree c5 c11 celln2 celln1
+0
+3
+0 88 2 1
+0 92 3 0
+0 56 0 2
+1
+end_operator
+begin_operator
+sendtofree c5 c11 celln3 celln2
+0
+3
+0 88 3 2
+0 92 3 0
+0 56 0 2
+1
+end_operator
+begin_operator
+sendtofree c5 d6 celln1 celln0
+0
+3
+0 88 1 0
+0 56 0 2
+0 57 3 0
+1
+end_operator
+begin_operator
+sendtofree c5 d6 celln2 celln1
+0
+3
+0 88 2 1
+0 56 0 2
+0 57 3 0
+1
+end_operator
+begin_operator
+sendtofree c5 d6 celln3 celln2
+0
+3
+0 88 3 2
+0 56 0 2
+0 57 3 0
+1
+end_operator
+begin_operator
+sendtofree c5 h6 celln1 celln0
+0
+3
+0 88 1 0
+0 56 0 2
+0 58 3 0
+1
+end_operator
+begin_operator
+sendtofree c5 h6 celln2 celln1
+0
+3
+0 88 2 1
+0 56 0 2
+0 58 3 0
+1
+end_operator
+begin_operator
+sendtofree c5 h6 celln3 celln2
+0
+3
+0 88 3 2
+0 56 0 2
+0 58 3 0
+1
+end_operator
+begin_operator
+sendtofree c6 d7 celln1 celln0
+0
+3
+0 88 1 0
+0 62 0 2
+0 63 3 0
+1
+end_operator
+begin_operator
+sendtofree c6 d7 celln2 celln1
+0
+3
+0 88 2 1
+0 62 0 2
+0 63 3 0
+1
+end_operator
+begin_operator
+sendtofree c6 d7 celln3 celln2
+0
+3
+0 88 3 2
+0 62 0 2
+0 63 3 0
+1
+end_operator
+begin_operator
+sendtofree c6 h7 celln1 celln0
+0
+3
+0 88 1 0
+0 62 0 2
+0 60 3 0
+1
+end_operator
+begin_operator
+sendtofree c6 h7 celln2 celln1
+0
+3
+0 88 2 1
+0 62 0 2
+0 60 3 0
+1
+end_operator
+begin_operator
+sendtofree c6 h7 celln3 celln2
+0
+3
+0 88 3 2
+0 62 0 2
+0 60 3 0
+1
+end_operator
+begin_operator
+sendtofree c6 s10 celln1 celln0
+0
+3
+0 88 1 0
+0 62 0 2
+0 86 3 0
+1
+end_operator
+begin_operator
+sendtofree c6 s10 celln2 celln1
+0
+3
+0 88 2 1
+0 62 0 2
+0 86 3 0
+1
+end_operator
+begin_operator
+sendtofree c6 s10 celln3 celln2
+0
+3
+0 88 3 2
+0 62 0 2
+0 86 3 0
+1
+end_operator
+begin_operator
+sendtofree c7 d8 celln1 celln0
+0
+3
+0 88 1 0
+0 65 0 2
+0 75 3 0
+1
+end_operator
+begin_operator
+sendtofree c7 d8 celln2 celln1
+0
+3
+0 88 2 1
+0 65 0 2
+0 75 3 0
+1
+end_operator
+begin_operator
+sendtofree c7 d8 celln3 celln2
+0
+3
+0 88 3 2
+0 65 0 2
+0 75 3 0
+1
+end_operator
+begin_operator
+sendtofree c7 h8 celln1 celln0
+0
+3
+0 88 1 0
+0 65 0 2
+0 72 3 0
+1
+end_operator
+begin_operator
+sendtofree c7 h8 celln2 celln1
+0
+3
+0 88 2 1
+0 65 0 2
+0 72 3 0
+1
+end_operator
+begin_operator
+sendtofree c7 h8 celln3 celln2
+0
+3
+0 88 3 2
+0 65 0 2
+0 72 3 0
+1
+end_operator
+begin_operator
+sendtofree c7 s11 celln1 celln0
+0
+3
+0 88 1 0
+0 65 0 2
+0 93 3 0
+1
+end_operator
+begin_operator
+sendtofree c7 s11 celln2 celln1
+0
+3
+0 88 2 1
+0 65 0 2
+0 93 3 0
+1
+end_operator
+begin_operator
+sendtofree c7 s11 celln3 celln2
+0
+3
+0 88 3 2
+0 65 0 2
+0 93 3 0
+1
+end_operator
+begin_operator
+sendtofree c8 d9 celln1 celln0
+0
+3
+0 88 1 0
+0 67 0 2
+0 69 3 0
+1
+end_operator
+begin_operator
+sendtofree c8 d9 celln2 celln1
+0
+3
+0 88 2 1
+0 67 0 2
+0 69 3 0
+1
+end_operator
+begin_operator
+sendtofree c8 d9 celln3 celln2
+0
+3
+0 88 3 2
+0 67 0 2
+0 69 3 0
+1
+end_operator
+begin_operator
+sendtofree c8 h11 celln1 celln0
+0
+3
+0 88 1 0
+0 67 0 2
+0 91 4 0
+1
+end_operator
+begin_operator
+sendtofree c8 h11 celln2 celln1
+0
+3
+0 88 2 1
+0 67 0 2
+0 91 4 0
+1
+end_operator
+begin_operator
+sendtofree c8 h11 celln3 celln2
+0
+3
+0 88 3 2
+0 67 0 2
+0 91 4 0
+1
+end_operator
+begin_operator
+sendtofree c8 h9 celln1 celln0
+0
+3
+0 88 1 0
+0 67 0 2
+0 81 3 0
+1
+end_operator
+begin_operator
+sendtofree c8 h9 celln2 celln1
+0
+3
+0 88 2 1
+0 67 0 2
+0 81 3 0
+1
+end_operator
+begin_operator
+sendtofree c8 h9 celln3 celln2
+0
+3
+0 88 3 2
+0 67 0 2
+0 81 3 0
+1
+end_operator
+begin_operator
+sendtofree c9 d10 celln1 celln0
+0
+3
+0 88 1 0
+0 77 0 2
+0 70 3 0
+1
+end_operator
+begin_operator
+sendtofree c9 d10 celln2 celln1
+0
+3
+0 88 2 1
+0 77 0 2
+0 70 3 0
+1
+end_operator
+begin_operator
+sendtofree c9 d10 celln3 celln2
+0
+3
+0 88 3 2
+0 77 0 2
+0 70 3 0
+1
+end_operator
+begin_operator
+sendtofree c9 h10 celln1 celln0
+0
+3
+0 88 1 0
+0 77 0 2
+0 82 4 0
+1
+end_operator
+begin_operator
+sendtofree c9 h10 celln2 celln1
+0
+3
+0 88 2 1
+0 77 0 2
+0 82 4 0
+1
+end_operator
+begin_operator
+sendtofree c9 h10 celln3 celln2
+0
+3
+0 88 3 2
+0 77 0 2
+0 82 4 0
+1
+end_operator
+begin_operator
+sendtofree c9 s2 celln1 celln0
+0
+3
+0 88 1 0
+0 77 0 2
+0 19 3 0
+1
+end_operator
+begin_operator
+sendtofree c9 s2 celln2 celln1
+0
+3
+0 88 2 1
+0 77 0 2
+0 19 3 0
+1
+end_operator
+begin_operator
+sendtofree c9 s2 celln3 celln2
+0
+3
+0 88 3 2
+0 77 0 2
+0 19 3 0
+1
+end_operator
+begin_operator
+sendtofree ca s4 celln1 celln0
+0
+3
+0 88 1 0
+0 6 0 2
+0 29 3 0
+1
+end_operator
+begin_operator
+sendtofree ca s4 celln2 celln1
+0
+3
+0 88 2 1
+0 6 0 2
+0 29 3 0
+1
+end_operator
+begin_operator
+sendtofree ca s4 celln3 celln2
+0
+3
+0 88 3 2
+0 6 0 2
+0 29 3 0
+1
+end_operator
+begin_operator
+sendtofree d10 c11 celln1 celln0
+0
+3
+0 88 1 0
+0 92 4 0
+0 70 0 2
+1
+end_operator
+begin_operator
+sendtofree d10 c11 celln2 celln1
+0
+3
+0 88 2 1
+0 92 4 0
+0 70 0 2
+1
+end_operator
+begin_operator
+sendtofree d10 c11 celln3 celln2
+0
+3
+0 88 3 2
+0 92 4 0
+0 70 0 2
+1
+end_operator
+begin_operator
+sendtofree d10 h2 celln1 celln0
+0
+3
+0 88 1 0
+0 70 0 2
+0 21 3 0
+1
+end_operator
+begin_operator
+sendtofree d10 h2 celln2 celln1
+0
+3
+0 88 2 1
+0 70 0 2
+0 21 3 0
+1
+end_operator
+begin_operator
+sendtofree d10 h2 celln3 celln2
+0
+3
+0 88 3 2
+0 70 0 2
+0 21 3 0
+1
+end_operator
+begin_operator
+sendtofree d10 s11 celln1 celln0
+0
+3
+0 88 1 0
+0 70 0 2
+0 93 4 0
+1
+end_operator
+begin_operator
+sendtofree d10 s11 celln2 celln1
+0
+3
+0 88 2 1
+0 70 0 2
+0 93 4 0
+1
+end_operator
+begin_operator
+sendtofree d10 s11 celln3 celln2
+0
+3
+0 88 3 2
+0 70 0 2
+0 93 4 0
+1
+end_operator
+begin_operator
+sendtofree d2 c3 celln1 celln0
+0
+3
+0 88 1 0
+0 34 3 0
+0 17 0 2
+1
+end_operator
+begin_operator
+sendtofree d2 c3 celln2 celln1
+0
+3
+0 88 2 1
+0 34 3 0
+0 17 0 2
+1
+end_operator
+begin_operator
+sendtofree d2 c3 celln3 celln2
+0
+3
+0 88 3 2
+0 34 3 0
+0 17 0 2
+1
+end_operator
+begin_operator
+sendtofree d2 s3 celln1 celln0
+0
+3
+0 88 1 0
+0 17 0 2
+0 25 3 0
+1
+end_operator
+begin_operator
+sendtofree d2 s3 celln2 celln1
+0
+3
+0 88 2 1
+0 17 0 2
+0 25 3 0
+1
+end_operator
+begin_operator
+sendtofree d2 s3 celln3 celln2
+0
+3
+0 88 3 2
+0 17 0 2
+0 25 3 0
+1
+end_operator
+begin_operator
+sendtofree d3 c4 celln1 celln0
+0
+3
+0 88 1 0
+0 32 4 0
+0 31 0 2
+1
+end_operator
+begin_operator
+sendtofree d3 c4 celln2 celln1
+0
+3
+0 88 2 1
+0 32 4 0
+0 31 0 2
+1
+end_operator
+begin_operator
+sendtofree d3 c4 celln3 celln2
+0
+3
+0 88 3 2
+0 32 4 0
+0 31 0 2
+1
+end_operator
+begin_operator
+sendtofree d3 ca celln1 celln0
+0
+3
+0 88 1 0
+0 6 3 0
+0 31 0 2
+1
+end_operator
+begin_operator
+sendtofree d3 ca celln2 celln1
+0
+3
+0 88 2 1
+0 6 3 0
+0 31 0 2
+1
+end_operator
+begin_operator
+sendtofree d3 ca celln3 celln2
+0
+3
+0 88 3 2
+0 6 3 0
+0 31 0 2
+1
+end_operator
+begin_operator
+sendtofree d3 s4 celln1 celln0
+0
+3
+0 88 1 0
+0 31 0 2
+0 29 4 0
+1
+end_operator
+begin_operator
+sendtofree d3 s4 celln2 celln1
+0
+3
+0 88 2 1
+0 31 0 2
+0 29 4 0
+1
+end_operator
+begin_operator
+sendtofree d3 s4 celln3 celln2
+0
+3
+0 88 3 2
+0 31 0 2
+0 29 4 0
+1
+end_operator
+begin_operator
+sendtofree d4 c5 celln1 celln0
+0
+3
+0 88 1 0
+0 56 3 0
+0 42 0 2
+1
+end_operator
+begin_operator
+sendtofree d4 c5 celln2 celln1
+0
+3
+0 88 2 1
+0 56 3 0
+0 42 0 2
+1
+end_operator
+begin_operator
+sendtofree d4 c5 celln3 celln2
+0
+3
+0 88 3 2
+0 56 3 0
+0 42 0 2
+1
+end_operator
+begin_operator
+sendtofree d4 s5 celln1 celln0
+0
+3
+0 88 1 0
+0 42 0 2
+0 44 3 0
+1
+end_operator
+begin_operator
+sendtofree d4 s5 celln2 celln1
+0
+3
+0 88 2 1
+0 42 0 2
+0 44 3 0
+1
+end_operator
+begin_operator
+sendtofree d4 s5 celln3 celln2
+0
+3
+0 88 3 2
+0 42 0 2
+0 44 3 0
+1
+end_operator
+begin_operator
+sendtofree d4 s6 celln1 celln0
+0
+3
+0 88 1 0
+0 42 0 2
+0 46 3 0
+1
+end_operator
+begin_operator
+sendtofree d4 s6 celln2 celln1
+0
+3
+0 88 2 1
+0 42 0 2
+0 46 3 0
+1
+end_operator
+begin_operator
+sendtofree d4 s6 celln3 celln2
+0
+3
+0 88 3 2
+0 42 0 2
+0 46 3 0
+1
+end_operator
+begin_operator
+sendtofree d5 c6 celln1 celln0
+0
+3
+0 88 1 0
+0 62 3 0
+0 40 0 2
+1
+end_operator
+begin_operator
+sendtofree d5 c6 celln2 celln1
+0
+3
+0 88 2 1
+0 62 3 0
+0 40 0 2
+1
+end_operator
+begin_operator
+sendtofree d5 c6 celln3 celln2
+0
+3
+0 88 3 2
+0 62 3 0
+0 40 0 2
+1
+end_operator
+begin_operator
+sendtofree d5 c7 celln1 celln0
+0
+3
+0 88 1 0
+0 65 3 0
+0 40 0 2
+1
+end_operator
+begin_operator
+sendtofree d5 c7 celln2 celln1
+0
+3
+0 88 2 1
+0 65 3 0
+0 40 0 2
+1
+end_operator
+begin_operator
+sendtofree d5 c7 celln3 celln2
+0
+3
+0 88 3 2
+0 65 3 0
+0 40 0 2
+1
+end_operator
+begin_operator
+sendtofree d5 s6 celln1 celln0
+0
+3
+0 88 1 0
+0 40 0 2
+0 46 4 0
+1
+end_operator
+begin_operator
+sendtofree d5 s6 celln2 celln1
+0
+3
+0 88 2 1
+0 40 0 2
+0 46 4 0
+1
+end_operator
+begin_operator
+sendtofree d5 s6 celln3 celln2
+0
+3
+0 88 3 2
+0 40 0 2
+0 46 4 0
+1
+end_operator
+begin_operator
+sendtofree d6 c7 celln1 celln0
+0
+3
+0 88 1 0
+0 65 4 0
+0 57 0 2
+1
+end_operator
+begin_operator
+sendtofree d6 c7 celln2 celln1
+0
+3
+0 88 2 1
+0 65 4 0
+0 57 0 2
+1
+end_operator
+begin_operator
+sendtofree d6 c7 celln3 celln2
+0
+3
+0 88 3 2
+0 65 4 0
+0 57 0 2
+1
+end_operator
+begin_operator
+sendtofree d6 d4 celln1 celln0
+0
+3
+0 88 1 0
+0 42 4 0
+0 57 0 2
+1
+end_operator
+begin_operator
+sendtofree d6 d4 celln2 celln1
+0
+3
+0 88 2 1
+0 42 4 0
+0 57 0 2
+1
+end_operator
+begin_operator
+sendtofree d6 d4 celln3 celln2
+0
+3
+0 88 3 2
+0 42 4 0
+0 57 0 2
+1
+end_operator
+begin_operator
+sendtofree d6 s7 celln1 celln0
+0
+3
+0 88 1 0
+0 57 0 2
+0 74 3 0
+1
+end_operator
+begin_operator
+sendtofree d6 s7 celln2 celln1
+0
+3
+0 88 2 1
+0 57 0 2
+0 74 3 0
+1
+end_operator
+begin_operator
+sendtofree d6 s7 celln3 celln2
+0
+3
+0 88 3 2
+0 57 0 2
+0 74 3 0
+1
+end_operator
+begin_operator
+sendtofree d7 c8 celln1 celln0
+0
+3
+0 88 1 0
+0 67 3 0
+0 63 0 2
+1
+end_operator
+begin_operator
+sendtofree d7 c8 celln2 celln1
+0
+3
+0 88 2 1
+0 67 3 0
+0 63 0 2
+1
+end_operator
+begin_operator
+sendtofree d7 c8 celln3 celln2
+0
+3
+0 88 3 2
+0 67 3 0
+0 63 0 2
+1
+end_operator
+begin_operator
+sendtofree d7 h8 celln1 celln0
+0
+3
+0 88 1 0
+0 63 0 2
+0 72 4 0
+1
+end_operator
+begin_operator
+sendtofree d7 h8 celln2 celln1
+0
+3
+0 88 2 1
+0 63 0 2
+0 72 4 0
+1
+end_operator
+begin_operator
+sendtofree d7 h8 celln3 celln2
+0
+3
+0 88 3 2
+0 63 0 2
+0 72 4 0
+1
+end_operator
+begin_operator
+sendtofree d7 s8 celln1 celln0
+0
+3
+0 88 1 0
+0 63 0 2
+0 79 3 0
+1
+end_operator
+begin_operator
+sendtofree d7 s8 celln2 celln1
+0
+3
+0 88 2 1
+0 63 0 2
+0 79 3 0
+1
+end_operator
+begin_operator
+sendtofree d7 s8 celln3 celln2
+0
+3
+0 88 3 2
+0 63 0 2
+0 79 3 0
+1
+end_operator
+begin_operator
+sendtofree d8 c6 celln1 celln0
+0
+3
+0 88 1 0
+0 62 4 0
+0 75 0 2
+1
+end_operator
+begin_operator
+sendtofree d8 c6 celln2 celln1
+0
+3
+0 88 2 1
+0 62 4 0
+0 75 0 2
+1
+end_operator
+begin_operator
+sendtofree d8 c6 celln3 celln2
+0
+3
+0 88 3 2
+0 62 4 0
+0 75 0 2
+1
+end_operator
+begin_operator
+sendtofree d8 c9 celln1 celln0
+0
+3
+0 88 1 0
+0 77 3 0
+0 75 0 2
+1
+end_operator
+begin_operator
+sendtofree d8 c9 celln2 celln1
+0
+3
+0 88 2 1
+0 77 3 0
+0 75 0 2
+1
+end_operator
+begin_operator
+sendtofree d8 c9 celln3 celln2
+0
+3
+0 88 3 2
+0 77 3 0
+0 75 0 2
+1
+end_operator
+begin_operator
+sendtofree d8 s9 celln1 celln0
+0
+3
+0 88 1 0
+0 75 0 2
+0 78 4 0
+1
+end_operator
+begin_operator
+sendtofree d8 s9 celln2 celln1
+0
+3
+0 88 2 1
+0 75 0 2
+0 78 4 0
+1
+end_operator
+begin_operator
+sendtofree d8 s9 celln3 celln2
+0
+3
+0 88 3 2
+0 75 0 2
+0 78 4 0
+1
+end_operator
+begin_operator
+sendtofree d9 c10 celln1 celln0
+0
+3
+0 88 1 0
+0 84 3 0
+0 69 0 2
+1
+end_operator
+begin_operator
+sendtofree d9 c10 celln2 celln1
+0
+3
+0 88 2 1
+0 84 3 0
+0 69 0 2
+1
+end_operator
+begin_operator
+sendtofree d9 c10 celln3 celln2
+0
+3
+0 88 3 2
+0 84 3 0
+0 69 0 2
+1
+end_operator
+begin_operator
+sendtofree d9 s10 celln1 celln0
+0
+3
+0 88 1 0
+0 69 0 2
+0 86 4 0
+1
+end_operator
+begin_operator
+sendtofree d9 s10 celln2 celln1
+0
+3
+0 88 2 1
+0 69 0 2
+0 86 4 0
+1
+end_operator
+begin_operator
+sendtofree d9 s10 celln3 celln2
+0
+3
+0 88 3 2
+0 69 0 2
+0 86 4 0
+1
+end_operator
+begin_operator
+sendtofree d9 s3 celln1 celln0
+0
+3
+0 88 1 0
+0 69 0 2
+0 25 4 0
+1
+end_operator
+begin_operator
+sendtofree d9 s3 celln2 celln1
+0
+3
+0 88 2 1
+0 69 0 2
+0 25 4 0
+1
+end_operator
+begin_operator
+sendtofree d9 s3 celln3 celln2
+0
+3
+0 88 3 2
+0 69 0 2
+0 25 4 0
+1
+end_operator
+begin_operator
+sendtofree da h3 celln1 celln0
+0
+3
+0 88 1 0
+0 12 0 2
+0 27 4 0
+1
+end_operator
+begin_operator
+sendtofree da h3 celln2 celln1
+0
+3
+0 88 2 1
+0 12 0 2
+0 27 4 0
+1
+end_operator
+begin_operator
+sendtofree da h3 celln3 celln2
+0
+3
+0 88 3 2
+0 12 0 2
+0 27 4 0
+1
+end_operator
+begin_operator
+sendtofree h10 c11 celln1 celln0
+0
+3
+0 88 1 0
+0 92 5 0
+0 82 0 2
+1
+end_operator
+begin_operator
+sendtofree h10 c11 celln2 celln1
+0
+3
+0 88 2 1
+0 92 5 0
+0 82 0 2
+1
+end_operator
+begin_operator
+sendtofree h10 c11 celln3 celln2
+0
+3
+0 88 3 2
+0 92 5 0
+0 82 0 2
+1
+end_operator
+begin_operator
+sendtofree h10 c9 celln1 celln0
+0
+3
+0 88 1 0
+0 77 4 0
+0 82 0 2
+1
+end_operator
+begin_operator
+sendtofree h10 c9 celln2 celln1
+0
+3
+0 88 2 1
+0 77 4 0
+0 82 0 2
+1
+end_operator
+begin_operator
+sendtofree h10 c9 celln3 celln2
+0
+3
+0 88 3 2
+0 77 4 0
+0 82 0 2
+1
+end_operator
+begin_operator
+sendtofree h10 s11 celln1 celln0
+0
+3
+0 88 1 0
+0 82 0 2
+0 93 5 0
+1
+end_operator
+begin_operator
+sendtofree h10 s11 celln2 celln1
+0
+3
+0 88 2 1
+0 82 0 2
+0 93 5 0
+1
+end_operator
+begin_operator
+sendtofree h10 s11 celln3 celln2
+0
+3
+0 88 3 2
+0 82 0 2
+0 93 5 0
+1
+end_operator
+begin_operator
+sendtofree h11 s8 celln1 celln0
+0
+3
+0 88 1 0
+0 91 0 2
+0 79 4 0
+1
+end_operator
+begin_operator
+sendtofree h11 s8 celln2 celln1
+0
+3
+0 88 2 1
+0 91 0 2
+0 79 4 0
+1
+end_operator
+begin_operator
+sendtofree h11 s8 celln3 celln2
+0
+3
+0 88 3 2
+0 91 0 2
+0 79 4 0
+1
+end_operator
+begin_operator
+sendtofree h2 c3 celln1 celln0
+0
+3
+0 88 1 0
+0 34 4 0
+0 21 0 2
+1
+end_operator
+begin_operator
+sendtofree h2 c3 celln2 celln1
+0
+3
+0 88 2 1
+0 34 4 0
+0 21 0 2
+1
+end_operator
+begin_operator
+sendtofree h2 c3 celln3 celln2
+0
+3
+0 88 3 2
+0 34 4 0
+0 21 0 2
+1
+end_operator
+begin_operator
+sendtofree h2 h5 celln1 celln0
+0
+3
+0 88 1 0
+0 21 0 2
+0 38 4 0
+1
+end_operator
+begin_operator
+sendtofree h2 h5 celln2 celln1
+0
+3
+0 88 2 1
+0 21 0 2
+0 38 4 0
+1
+end_operator
+begin_operator
+sendtofree h2 h5 celln3 celln2
+0
+3
+0 88 3 2
+0 21 0 2
+0 38 4 0
+1
+end_operator
+begin_operator
+sendtofree h2 s3 celln1 celln0
+0
+3
+0 88 1 0
+0 21 0 2
+0 25 5 0
+1
+end_operator
+begin_operator
+sendtofree h2 s3 celln2 celln1
+0
+3
+0 88 2 1
+0 21 0 2
+0 25 5 0
+1
+end_operator
+begin_operator
+sendtofree h2 s3 celln3 celln2
+0
+3
+0 88 3 2
+0 21 0 2
+0 25 5 0
+1
+end_operator
+begin_operator
+sendtofree h3 c4 celln1 celln0
+0
+3
+0 88 1 0
+0 32 5 0
+0 27 0 2
+1
+end_operator
+begin_operator
+sendtofree h3 c4 celln2 celln1
+0
+3
+0 88 2 1
+0 32 5 0
+0 27 0 2
+1
+end_operator
+begin_operator
+sendtofree h3 c4 celln3 celln2
+0
+3
+0 88 3 2
+0 32 5 0
+0 27 0 2
+1
+end_operator
+begin_operator
+sendtofree h3 s4 celln1 celln0
+0
+3
+0 88 1 0
+0 27 0 2
+0 29 5 0
+1
+end_operator
+begin_operator
+sendtofree h3 s4 celln2 celln1
+0
+3
+0 88 2 1
+0 27 0 2
+0 29 5 0
+1
+end_operator
+begin_operator
+sendtofree h3 s4 celln3 celln2
+0
+3
+0 88 3 2
+0 27 0 2
+0 29 5 0
+1
+end_operator
+begin_operator
+sendtofree h3 sa celln1 celln0
+0
+3
+0 88 1 0
+0 27 0 2
+0 8 3 0
+1
+end_operator
+begin_operator
+sendtofree h3 sa celln2 celln1
+0
+3
+0 88 2 1
+0 27 0 2
+0 8 3 0
+1
+end_operator
+begin_operator
+sendtofree h3 sa celln3 celln2
+0
+3
+0 88 3 2
+0 27 0 2
+0 8 3 0
+1
+end_operator
+begin_operator
+sendtofree h4 c5 celln1 celln0
+0
+3
+0 88 1 0
+0 56 4 0
+0 36 0 2
+1
+end_operator
+begin_operator
+sendtofree h4 c5 celln2 celln1
+0
+3
+0 88 2 1
+0 56 4 0
+0 36 0 2
+1
+end_operator
+begin_operator
+sendtofree h4 c5 celln3 celln2
+0
+3
+0 88 3 2
+0 56 4 0
+0 36 0 2
+1
+end_operator
+begin_operator
+sendtofree h4 d10 celln1 celln0
+0
+3
+0 88 1 0
+0 70 4 0
+0 36 0 2
+1
+end_operator
+begin_operator
+sendtofree h4 d10 celln2 celln1
+0
+3
+0 88 2 1
+0 70 4 0
+0 36 0 2
+1
+end_operator
+begin_operator
+sendtofree h4 d10 celln3 celln2
+0
+3
+0 88 3 2
+0 70 4 0
+0 36 0 2
+1
+end_operator
+begin_operator
+sendtofree h4 s5 celln1 celln0
+0
+3
+0 88 1 0
+0 36 0 2
+0 44 4 0
+1
+end_operator
+begin_operator
+sendtofree h4 s5 celln2 celln1
+0
+3
+0 88 2 1
+0 36 0 2
+0 44 4 0
+1
+end_operator
+begin_operator
+sendtofree h4 s5 celln3 celln2
+0
+3
+0 88 3 2
+0 36 0 2
+0 44 4 0
+1
+end_operator
+begin_operator
+sendtofree h5 c6 celln1 celln0
+0
+3
+0 88 1 0
+0 62 5 0
+0 38 0 2
+1
+end_operator
+begin_operator
+sendtofree h5 c6 celln2 celln1
+0
+3
+0 88 2 1
+0 62 5 0
+0 38 0 2
+1
+end_operator
+begin_operator
+sendtofree h5 c6 celln3 celln2
+0
+3
+0 88 3 2
+0 62 5 0
+0 38 0 2
+1
+end_operator
+begin_operator
+sendtofree h5 c8 celln1 celln0
+0
+3
+0 88 1 0
+0 67 4 0
+0 38 0 2
+1
+end_operator
+begin_operator
+sendtofree h5 c8 celln2 celln1
+0
+3
+0 88 2 1
+0 67 4 0
+0 38 0 2
+1
+end_operator
+begin_operator
+sendtofree h5 c8 celln3 celln2
+0
+3
+0 88 3 2
+0 67 4 0
+0 38 0 2
+1
+end_operator
+begin_operator
+sendtofree h5 s6 celln1 celln0
+0
+3
+0 88 1 0
+0 38 0 2
+0 46 5 0
+1
+end_operator
+begin_operator
+sendtofree h5 s6 celln2 celln1
+0
+3
+0 88 2 1
+0 38 0 2
+0 46 5 0
+1
+end_operator
+begin_operator
+sendtofree h5 s6 celln3 celln2
+0
+3
+0 88 3 2
+0 38 0 2
+0 46 5 0
+1
+end_operator
+begin_operator
+sendtofree h6 c7 celln1 celln0
+0
+3
+0 88 1 0
+0 65 5 0
+0 58 0 2
+1
+end_operator
+begin_operator
+sendtofree h6 c7 celln2 celln1
+0
+3
+0 88 2 1
+0 65 5 0
+0 58 0 2
+1
+end_operator
+begin_operator
+sendtofree h6 c7 celln3 celln2
+0
+3
+0 88 3 2
+0 65 5 0
+0 58 0 2
+1
+end_operator
+begin_operator
+sendtofree h6 d6 celln1 celln0
+0
+3
+0 88 1 0
+0 57 4 0
+0 58 0 2
+1
+end_operator
+begin_operator
+sendtofree h6 d6 celln2 celln1
+0
+3
+0 88 2 1
+0 57 4 0
+0 58 0 2
+1
+end_operator
+begin_operator
+sendtofree h6 d6 celln3 celln2
+0
+3
+0 88 3 2
+0 57 4 0
+0 58 0 2
+1
+end_operator
+begin_operator
+sendtofree h6 s7 celln1 celln0
+0
+3
+0 88 1 0
+0 58 0 2
+0 74 4 0
+1
+end_operator
+begin_operator
+sendtofree h6 s7 celln2 celln1
+0
+3
+0 88 2 1
+0 58 0 2
+0 74 4 0
+1
+end_operator
+begin_operator
+sendtofree h6 s7 celln3 celln2
+0
+3
+0 88 3 2
+0 58 0 2
+0 74 4 0
+1
+end_operator
+begin_operator
+sendtofree h7 c8 celln1 celln0
+0
+3
+0 88 1 0
+0 67 5 0
+0 60 0 2
+1
+end_operator
+begin_operator
+sendtofree h7 c8 celln2 celln1
+0
+3
+0 88 2 1
+0 67 5 0
+0 60 0 2
+1
+end_operator
+begin_operator
+sendtofree h7 c8 celln3 celln2
+0
+3
+0 88 3 2
+0 67 5 0
+0 60 0 2
+1
+end_operator
+begin_operator
+sendtofree h7 d3 celln1 celln0
+0
+3
+0 88 1 0
+0 31 4 0
+0 60 0 2
+1
+end_operator
+begin_operator
+sendtofree h7 d3 celln2 celln1
+0
+3
+0 88 2 1
+0 31 4 0
+0 60 0 2
+1
+end_operator
+begin_operator
+sendtofree h7 d3 celln3 celln2
+0
+3
+0 88 3 2
+0 31 4 0
+0 60 0 2
+1
+end_operator
+begin_operator
+sendtofree h7 s8 celln1 celln0
+0
+3
+0 88 1 0
+0 60 0 2
+0 79 5 0
+1
+end_operator
+begin_operator
+sendtofree h7 s8 celln2 celln1
+0
+3
+0 88 2 1
+0 60 0 2
+0 79 5 0
+1
+end_operator
+begin_operator
+sendtofree h7 s8 celln3 celln2
+0
+3
+0 88 3 2
+0 60 0 2
+0 79 5 0
+1
+end_operator
+begin_operator
+sendtofree h8 c5 celln1 celln0
+0
+3
+0 88 1 0
+0 56 5 0
+0 72 0 2
+1
+end_operator
+begin_operator
+sendtofree h8 c5 celln2 celln1
+0
+3
+0 88 2 1
+0 56 5 0
+0 72 0 2
+1
+end_operator
+begin_operator
+sendtofree h8 c5 celln3 celln2
+0
+3
+0 88 3 2
+0 56 5 0
+0 72 0 2
+1
+end_operator
+begin_operator
+sendtofree h8 c9 celln1 celln0
+0
+3
+0 88 1 0
+0 77 5 0
+0 72 0 2
+1
+end_operator
+begin_operator
+sendtofree h8 c9 celln2 celln1
+0
+3
+0 88 2 1
+0 77 5 0
+0 72 0 2
+1
+end_operator
+begin_operator
+sendtofree h8 c9 celln3 celln2
+0
+3
+0 88 3 2
+0 77 5 0
+0 72 0 2
+1
+end_operator
+begin_operator
+sendtofree h8 s9 celln1 celln0
+0
+3
+0 88 1 0
+0 72 0 2
+0 78 5 0
+1
+end_operator
+begin_operator
+sendtofree h8 s9 celln2 celln1
+0
+3
+0 88 2 1
+0 72 0 2
+0 78 5 0
+1
+end_operator
+begin_operator
+sendtofree h8 s9 celln3 celln2
+0
+3
+0 88 3 2
+0 72 0 2
+0 78 5 0
+1
+end_operator
+begin_operator
+sendtofree h9 c10 celln1 celln0
+0
+3
+0 88 1 0
+0 84 4 0
+0 81 0 2
+1
+end_operator
+begin_operator
+sendtofree h9 c10 celln2 celln1
+0
+3
+0 88 2 1
+0 84 4 0
+0 81 0 2
+1
+end_operator
+begin_operator
+sendtofree h9 c10 celln3 celln2
+0
+3
+0 88 3 2
+0 84 4 0
+0 81 0 2
+1
+end_operator
+begin_operator
+sendtofree h9 d2 celln1 celln0
+0
+3
+0 88 1 0
+0 17 3 0
+0 81 0 2
+1
+end_operator
+begin_operator
+sendtofree h9 d2 celln2 celln1
+0
+3
+0 88 2 1
+0 17 3 0
+0 81 0 2
+1
+end_operator
+begin_operator
+sendtofree h9 d2 celln3 celln2
+0
+3
+0 88 3 2
+0 17 3 0
+0 81 0 2
+1
+end_operator
+begin_operator
+sendtofree h9 s10 celln1 celln0
+0
+3
+0 88 1 0
+0 81 0 2
+0 86 5 0
+1
+end_operator
+begin_operator
+sendtofree h9 s10 celln2 celln1
+0
+3
+0 88 2 1
+0 81 0 2
+0 86 5 0
+1
+end_operator
+begin_operator
+sendtofree h9 s10 celln3 celln2
+0
+3
+0 88 3 2
+0 81 0 2
+0 86 5 0
+1
+end_operator
+begin_operator
+sendtofree ha h6 celln1 celln0
+0
+3
+0 88 1 0
+0 58 4 0
+0 10 0 2
+1
+end_operator
+begin_operator
+sendtofree ha h6 celln2 celln1
+0
+3
+0 88 2 1
+0 58 4 0
+0 10 0 2
+1
+end_operator
+begin_operator
+sendtofree ha h6 celln3 celln2
+0
+3
+0 88 3 2
+0 58 4 0
+0 10 0 2
+1
+end_operator
+begin_operator
+sendtofree s10 d11 celln1 celln0
+0
+3
+0 88 1 0
+0 90 4 0
+0 86 0 2
+1
+end_operator
+begin_operator
+sendtofree s10 d11 celln2 celln1
+0
+3
+0 88 2 1
+0 90 4 0
+0 86 0 2
+1
+end_operator
+begin_operator
+sendtofree s10 d11 celln3 celln2
+0
+3
+0 88 3 2
+0 90 4 0
+0 86 0 2
+1
+end_operator
+begin_operator
+sendtofree s10 h11 celln1 celln0
+0
+3
+0 88 1 0
+0 91 5 0
+0 86 0 2
+1
+end_operator
+begin_operator
+sendtofree s10 h11 celln2 celln1
+0
+3
+0 88 2 1
+0 91 5 0
+0 86 0 2
+1
+end_operator
+begin_operator
+sendtofree s10 h11 celln3 celln2
+0
+3
+0 88 3 2
+0 91 5 0
+0 86 0 2
+1
+end_operator
+begin_operator
+sendtofree s10 s7 celln1 celln0
+0
+3
+0 88 1 0
+0 86 0 2
+0 74 5 0
+1
+end_operator
+begin_operator
+sendtofree s10 s7 celln2 celln1
+0
+3
+0 88 2 1
+0 86 0 2
+0 74 5 0
+1
+end_operator
+begin_operator
+sendtofree s10 s7 celln3 celln2
+0
+3
+0 88 3 2
+0 86 0 2
+0 74 5 0
+1
+end_operator
+begin_operator
+sendtofree s11 h7 celln1 celln0
+0
+3
+0 88 1 0
+0 60 4 0
+0 93 0 2
+1
+end_operator
+begin_operator
+sendtofree s11 h7 celln2 celln1
+0
+3
+0 88 2 1
+0 60 4 0
+0 93 0 2
+1
+end_operator
+begin_operator
+sendtofree s11 h7 celln3 celln2
+0
+3
+0 88 3 2
+0 60 4 0
+0 93 0 2
+1
+end_operator
+begin_operator
+sendtofree s2 d3 celln1 celln0
+0
+3
+0 88 1 0
+0 31 5 0
+0 19 0 2
+1
+end_operator
+begin_operator
+sendtofree s2 d3 celln2 celln1
+0
+3
+0 88 2 1
+0 31 5 0
+0 19 0 2
+1
+end_operator
+begin_operator
+sendtofree s2 d3 celln3 celln2
+0
+3
+0 88 3 2
+0 31 5 0
+0 19 0 2
+1
+end_operator
+begin_operator
+sendtofree s2 h3 celln1 celln0
+0
+3
+0 88 1 0
+0 27 5 0
+0 19 0 2
+1
+end_operator
+begin_operator
+sendtofree s2 h3 celln2 celln1
+0
+3
+0 88 2 1
+0 27 5 0
+0 19 0 2
+1
+end_operator
+begin_operator
+sendtofree s2 h3 celln3 celln2
+0
+3
+0 88 3 2
+0 27 5 0
+0 19 0 2
+1
+end_operator
+begin_operator
+sendtofree s2 s5 celln1 celln0
+0
+3
+0 88 1 0
+0 19 0 2
+0 44 5 0
+1
+end_operator
+begin_operator
+sendtofree s2 s5 celln2 celln1
+0
+3
+0 88 2 1
+0 19 0 2
+0 44 5 0
+1
+end_operator
+begin_operator
+sendtofree s2 s5 celln3 celln2
+0
+3
+0 88 3 2
+0 19 0 2
+0 44 5 0
+1
+end_operator
+begin_operator
+sendtofree s3 d4 celln1 celln0
+0
+3
+0 88 1 0
+0 42 5 0
+0 25 0 2
+1
+end_operator
+begin_operator
+sendtofree s3 d4 celln2 celln1
+0
+3
+0 88 2 1
+0 42 5 0
+0 25 0 2
+1
+end_operator
+begin_operator
+sendtofree s3 d4 celln3 celln2
+0
+3
+0 88 3 2
+0 42 5 0
+0 25 0 2
+1
+end_operator
+begin_operator
+sendtofree s3 h4 celln1 celln0
+0
+3
+0 88 1 0
+0 36 4 0
+0 25 0 2
+1
+end_operator
+begin_operator
+sendtofree s3 h4 celln2 celln1
+0
+3
+0 88 2 1
+0 36 4 0
+0 25 0 2
+1
+end_operator
+begin_operator
+sendtofree s3 h4 celln3 celln2
+0
+3
+0 88 3 2
+0 36 4 0
+0 25 0 2
+1
+end_operator
+begin_operator
+sendtofree s4 d5 celln1 celln0
+0
+3
+0 88 1 0
+0 40 5 0
+0 29 0 2
+1
+end_operator
+begin_operator
+sendtofree s4 d5 celln2 celln1
+0
+3
+0 88 2 1
+0 40 5 0
+0 29 0 2
+1
+end_operator
+begin_operator
+sendtofree s4 d5 celln3 celln2
+0
+3
+0 88 3 2
+0 40 5 0
+0 29 0 2
+1
+end_operator
+begin_operator
+sendtofree s4 h5 celln1 celln0
+0
+3
+0 88 1 0
+0 38 5 0
+0 29 0 2
+1
+end_operator
+begin_operator
+sendtofree s4 h5 celln2 celln1
+0
+3
+0 88 2 1
+0 38 5 0
+0 29 0 2
+1
+end_operator
+begin_operator
+sendtofree s4 h5 celln3 celln2
+0
+3
+0 88 3 2
+0 38 5 0
+0 29 0 2
+1
+end_operator
+begin_operator
+sendtofree s5 c10 celln1 celln0
+0
+3
+0 88 1 0
+0 84 5 0
+0 44 0 2
+1
+end_operator
+begin_operator
+sendtofree s5 c10 celln2 celln1
+0
+3
+0 88 2 1
+0 84 5 0
+0 44 0 2
+1
+end_operator
+begin_operator
+sendtofree s5 c10 celln3 celln2
+0
+3
+0 88 3 2
+0 84 5 0
+0 44 0 2
+1
+end_operator
+begin_operator
+sendtofree s5 d6 celln1 celln0
+0
+3
+0 88 1 0
+0 57 5 0
+0 44 0 2
+1
+end_operator
+begin_operator
+sendtofree s5 d6 celln2 celln1
+0
+3
+0 88 2 1
+0 57 5 0
+0 44 0 2
+1
+end_operator
+begin_operator
+sendtofree s5 d6 celln3 celln2
+0
+3
+0 88 3 2
+0 57 5 0
+0 44 0 2
+1
+end_operator
+begin_operator
+sendtofree s5 h6 celln1 celln0
+0
+3
+0 88 1 0
+0 58 5 0
+0 44 0 2
+1
+end_operator
+begin_operator
+sendtofree s5 h6 celln2 celln1
+0
+3
+0 88 2 1
+0 58 5 0
+0 44 0 2
+1
+end_operator
+begin_operator
+sendtofree s5 h6 celln3 celln2
+0
+3
+0 88 3 2
+0 58 5 0
+0 44 0 2
+1
+end_operator
+begin_operator
+sendtofree s6 c3 celln1 celln0
+0
+3
+0 88 1 0
+0 34 5 0
+0 46 0 2
+1
+end_operator
+begin_operator
+sendtofree s6 c3 celln2 celln1
+0
+3
+0 88 2 1
+0 34 5 0
+0 46 0 2
+1
+end_operator
+begin_operator
+sendtofree s6 c3 celln3 celln2
+0
+3
+0 88 3 2
+0 34 5 0
+0 46 0 2
+1
+end_operator
+begin_operator
+sendtofree s6 d7 celln1 celln0
+0
+3
+0 88 1 0
+0 63 4 0
+0 46 0 2
+1
+end_operator
+begin_operator
+sendtofree s6 d7 celln2 celln1
+0
+3
+0 88 2 1
+0 63 4 0
+0 46 0 2
+1
+end_operator
+begin_operator
+sendtofree s6 d7 celln3 celln2
+0
+3
+0 88 3 2
+0 63 4 0
+0 46 0 2
+1
+end_operator
+begin_operator
+sendtofree s6 h7 celln1 celln0
+0
+3
+0 88 1 0
+0 60 5 0
+0 46 0 2
+1
+end_operator
+begin_operator
+sendtofree s6 h7 celln2 celln1
+0
+3
+0 88 2 1
+0 60 5 0
+0 46 0 2
+1
+end_operator
+begin_operator
+sendtofree s6 h7 celln3 celln2
+0
+3
+0 88 3 2
+0 60 5 0
+0 46 0 2
+1
+end_operator
+begin_operator
+sendtofree s7 d11 celln1 celln0
+0
+3
+0 88 1 0
+0 90 5 0
+0 74 0 2
+1
+end_operator
+begin_operator
+sendtofree s7 d11 celln2 celln1
+0
+3
+0 88 2 1
+0 90 5 0
+0 74 0 2
+1
+end_operator
+begin_operator
+sendtofree s7 d11 celln3 celln2
+0
+3
+0 88 3 2
+0 90 5 0
+0 74 0 2
+1
+end_operator
+begin_operator
+sendtofree s7 d8 celln1 celln0
+0
+3
+0 88 1 0
+0 75 4 0
+0 74 0 2
+1
+end_operator
+begin_operator
+sendtofree s7 d8 celln2 celln1
+0
+3
+0 88 2 1
+0 75 4 0
+0 74 0 2
+1
+end_operator
+begin_operator
+sendtofree s7 d8 celln3 celln2
+0
+3
+0 88 3 2
+0 75 4 0
+0 74 0 2
+1
+end_operator
+begin_operator
+sendtofree s7 h8 celln1 celln0
+0
+3
+0 88 1 0
+0 72 5 0
+0 74 0 2
+1
+end_operator
+begin_operator
+sendtofree s7 h8 celln2 celln1
+0
+3
+0 88 2 1
+0 72 5 0
+0 74 0 2
+1
+end_operator
+begin_operator
+sendtofree s7 h8 celln3 celln2
+0
+3
+0 88 3 2
+0 72 5 0
+0 74 0 2
+1
+end_operator
+begin_operator
+sendtofree s8 d8 celln1 celln0
+0
+3
+0 88 1 0
+0 75 5 0
+0 79 0 2
+1
+end_operator
+begin_operator
+sendtofree s8 d8 celln2 celln1
+0
+3
+0 88 2 1
+0 75 5 0
+0 79 0 2
+1
+end_operator
+begin_operator
+sendtofree s8 d8 celln3 celln2
+0
+3
+0 88 3 2
+0 75 5 0
+0 79 0 2
+1
+end_operator
+begin_operator
+sendtofree s8 d9 celln1 celln0
+0
+3
+0 88 1 0
+0 69 4 0
+0 79 0 2
+1
+end_operator
+begin_operator
+sendtofree s8 d9 celln2 celln1
+0
+3
+0 88 2 1
+0 69 4 0
+0 79 0 2
+1
+end_operator
+begin_operator
+sendtofree s8 d9 celln3 celln2
+0
+3
+0 88 3 2
+0 69 4 0
+0 79 0 2
+1
+end_operator
+begin_operator
+sendtofree s8 h9 celln1 celln0
+0
+3
+0 88 1 0
+0 81 4 0
+0 79 0 2
+1
+end_operator
+begin_operator
+sendtofree s8 h9 celln2 celln1
+0
+3
+0 88 2 1
+0 81 4 0
+0 79 0 2
+1
+end_operator
+begin_operator
+sendtofree s8 h9 celln3 celln2
+0
+3
+0 88 3 2
+0 81 4 0
+0 79 0 2
+1
+end_operator
+begin_operator
+sendtofree s9 d10 celln1 celln0
+0
+3
+0 88 1 0
+0 70 5 0
+0 78 0 2
+1
+end_operator
+begin_operator
+sendtofree s9 d10 celln2 celln1
+0
+3
+0 88 2 1
+0 70 5 0
+0 78 0 2
+1
+end_operator
+begin_operator
+sendtofree s9 d10 celln3 celln2
+0
+3
+0 88 3 2
+0 70 5 0
+0 78 0 2
+1
+end_operator
+begin_operator
+sendtofree s9 da celln1 celln0
+0
+3
+0 88 1 0
+0 12 3 0
+0 78 0 2
+1
+end_operator
+begin_operator
+sendtofree s9 da celln2 celln1
+0
+3
+0 88 2 1
+0 12 3 0
+0 78 0 2
+1
+end_operator
+begin_operator
+sendtofree s9 da celln3 celln2
+0
+3
+0 88 3 2
+0 12 3 0
+0 78 0 2
+1
+end_operator
+begin_operator
+sendtofree s9 h10 celln1 celln0
+0
+3
+0 88 1 0
+0 82 5 0
+0 78 0 2
+1
+end_operator
+begin_operator
+sendtofree s9 h10 celln2 celln1
+0
+3
+0 88 2 1
+0 82 5 0
+0 78 0 2
+1
+end_operator
+begin_operator
+sendtofree s9 h10 celln3 celln2
+0
+3
+0 88 3 2
+0 82 5 0
+0 78 0 2
+1
+end_operator
+begin_operator
+sendtofree sa h9 celln1 celln0
+0
+3
+0 88 1 0
+0 81 5 0
+0 8 0 2
+1
+end_operator
+begin_operator
+sendtofree sa h9 celln2 celln1
+0
+3
+0 88 2 1
+0 81 5 0
+0 8 0 2
+1
+end_operator
+begin_operator
+sendtofree sa h9 celln3 celln2
+0
+3
+0 88 3 2
+0 81 5 0
+0 8 0 2
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln1 celln0 coln0 coln1
+0
+4
+0 85 0 1
+0 88 1 0
+0 84 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln1 celln0 coln1 coln2
+0
+4
+0 85 0 1
+0 88 1 0
+0 84 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln1 celln0 coln2 coln3
+0
+4
+0 85 0 1
+0 88 1 0
+0 84 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln1 celln0 coln3 coln4
+0
+4
+0 85 0 1
+0 88 1 0
+0 84 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln1 celln0 coln4 coln5
+0
+4
+0 85 0 1
+0 88 1 0
+0 84 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln1 celln0 coln5 coln6
+0
+4
+0 85 0 1
+0 88 1 0
+0 84 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln1 celln0 coln6 coln7
+0
+4
+0 85 0 1
+0 88 1 0
+0 84 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln1 celln0 coln7 coln8
+0
+4
+0 85 0 1
+0 88 1 0
+0 84 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln2 celln1 coln0 coln1
+0
+4
+0 85 0 1
+0 88 2 1
+0 84 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln2 celln1 coln1 coln2
+0
+4
+0 85 0 1
+0 88 2 1
+0 84 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln2 celln1 coln2 coln3
+0
+4
+0 85 0 1
+0 88 2 1
+0 84 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln2 celln1 coln3 coln4
+0
+4
+0 85 0 1
+0 88 2 1
+0 84 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln2 celln1 coln4 coln5
+0
+4
+0 85 0 1
+0 88 2 1
+0 84 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln2 celln1 coln5 coln6
+0
+4
+0 85 0 1
+0 88 2 1
+0 84 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln2 celln1 coln6 coln7
+0
+4
+0 85 0 1
+0 88 2 1
+0 84 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln2 celln1 coln7 coln8
+0
+4
+0 85 0 1
+0 88 2 1
+0 84 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln3 celln2 coln0 coln1
+0
+4
+0 85 0 1
+0 88 3 2
+0 84 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln3 celln2 coln1 coln2
+0
+4
+0 85 0 1
+0 88 3 2
+0 84 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln3 celln2 coln2 coln3
+0
+4
+0 85 0 1
+0 88 3 2
+0 84 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln3 celln2 coln3 coln4
+0
+4
+0 85 0 1
+0 88 3 2
+0 84 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln3 celln2 coln4 coln5
+0
+4
+0 85 0 1
+0 88 3 2
+0 84 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln3 celln2 coln5 coln6
+0
+4
+0 85 0 1
+0 88 3 2
+0 84 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln3 celln2 coln6 coln7
+0
+4
+0 85 0 1
+0 88 3 2
+0 84 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c10 celln3 celln2 coln7 coln8
+0
+4
+0 85 0 1
+0 88 3 2
+0 84 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln1 celln0 coln0 coln1
+0
+4
+0 13 0 1
+0 88 1 0
+0 92 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln1 celln0 coln1 coln2
+0
+4
+0 13 0 1
+0 88 1 0
+0 92 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln1 celln0 coln2 coln3
+0
+4
+0 13 0 1
+0 88 1 0
+0 92 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln1 celln0 coln3 coln4
+0
+4
+0 13 0 1
+0 88 1 0
+0 92 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln1 celln0 coln4 coln5
+0
+4
+0 13 0 1
+0 88 1 0
+0 92 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln1 celln0 coln5 coln6
+0
+4
+0 13 0 1
+0 88 1 0
+0 92 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln1 celln0 coln6 coln7
+0
+4
+0 13 0 1
+0 88 1 0
+0 92 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln1 celln0 coln7 coln8
+0
+4
+0 13 0 1
+0 88 1 0
+0 92 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln2 celln1 coln0 coln1
+0
+4
+0 13 0 1
+0 88 2 1
+0 92 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln2 celln1 coln1 coln2
+0
+4
+0 13 0 1
+0 88 2 1
+0 92 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln2 celln1 coln2 coln3
+0
+4
+0 13 0 1
+0 88 2 1
+0 92 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln2 celln1 coln3 coln4
+0
+4
+0 13 0 1
+0 88 2 1
+0 92 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln2 celln1 coln4 coln5
+0
+4
+0 13 0 1
+0 88 2 1
+0 92 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln2 celln1 coln5 coln6
+0
+4
+0 13 0 1
+0 88 2 1
+0 92 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln2 celln1 coln6 coln7
+0
+4
+0 13 0 1
+0 88 2 1
+0 92 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln2 celln1 coln7 coln8
+0
+4
+0 13 0 1
+0 88 2 1
+0 92 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln3 celln2 coln0 coln1
+0
+4
+0 13 0 1
+0 88 3 2
+0 92 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln3 celln2 coln1 coln2
+0
+4
+0 13 0 1
+0 88 3 2
+0 92 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln3 celln2 coln2 coln3
+0
+4
+0 13 0 1
+0 88 3 2
+0 92 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln3 celln2 coln3 coln4
+0
+4
+0 13 0 1
+0 88 3 2
+0 92 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln3 celln2 coln4 coln5
+0
+4
+0 13 0 1
+0 88 3 2
+0 92 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln3 celln2 coln5 coln6
+0
+4
+0 13 0 1
+0 88 3 2
+0 92 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln3 celln2 coln6 coln7
+0
+4
+0 13 0 1
+0 88 3 2
+0 92 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c11 celln3 celln2 coln7 coln8
+0
+4
+0 13 0 1
+0 88 3 2
+0 92 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln1 celln0 coln0 coln1
+0
+4
+0 23 0 2
+0 88 1 0
+0 16 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln1 celln0 coln1 coln2
+0
+4
+0 23 0 2
+0 88 1 0
+0 16 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln1 celln0 coln2 coln3
+0
+4
+0 23 0 2
+0 88 1 0
+0 16 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln1 celln0 coln3 coln4
+0
+4
+0 23 0 2
+0 88 1 0
+0 16 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln1 celln0 coln4 coln5
+0
+4
+0 23 0 2
+0 88 1 0
+0 16 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln1 celln0 coln5 coln6
+0
+4
+0 23 0 2
+0 88 1 0
+0 16 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln1 celln0 coln6 coln7
+0
+4
+0 23 0 2
+0 88 1 0
+0 16 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln1 celln0 coln7 coln8
+0
+4
+0 23 0 2
+0 88 1 0
+0 16 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln2 celln1 coln0 coln1
+0
+4
+0 23 0 2
+0 88 2 1
+0 16 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln2 celln1 coln1 coln2
+0
+4
+0 23 0 2
+0 88 2 1
+0 16 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln2 celln1 coln2 coln3
+0
+4
+0 23 0 2
+0 88 2 1
+0 16 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln2 celln1 coln3 coln4
+0
+4
+0 23 0 2
+0 88 2 1
+0 16 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln2 celln1 coln4 coln5
+0
+4
+0 23 0 2
+0 88 2 1
+0 16 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln2 celln1 coln5 coln6
+0
+4
+0 23 0 2
+0 88 2 1
+0 16 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln2 celln1 coln6 coln7
+0
+4
+0 23 0 2
+0 88 2 1
+0 16 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln2 celln1 coln7 coln8
+0
+4
+0 23 0 2
+0 88 2 1
+0 16 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln3 celln2 coln0 coln1
+0
+4
+0 23 0 2
+0 88 3 2
+0 16 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln3 celln2 coln1 coln2
+0
+4
+0 23 0 2
+0 88 3 2
+0 16 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln3 celln2 coln2 coln3
+0
+4
+0 23 0 2
+0 88 3 2
+0 16 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln3 celln2 coln3 coln4
+0
+4
+0 23 0 2
+0 88 3 2
+0 16 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln3 celln2 coln4 coln5
+0
+4
+0 23 0 2
+0 88 3 2
+0 16 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln3 celln2 coln5 coln6
+0
+4
+0 23 0 2
+0 88 3 2
+0 16 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln3 celln2 coln6 coln7
+0
+4
+0 23 0 2
+0 88 3 2
+0 16 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c2 celln3 celln2 coln7 coln8
+0
+4
+0 23 0 2
+0 88 3 2
+0 16 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln1 celln0 coln0 coln1
+0
+4
+0 35 0 1
+0 88 1 0
+0 34 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln1 celln0 coln1 coln2
+0
+4
+0 35 0 1
+0 88 1 0
+0 34 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln1 celln0 coln2 coln3
+0
+4
+0 35 0 1
+0 88 1 0
+0 34 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln1 celln0 coln3 coln4
+0
+4
+0 35 0 1
+0 88 1 0
+0 34 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln1 celln0 coln4 coln5
+0
+4
+0 35 0 1
+0 88 1 0
+0 34 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln1 celln0 coln5 coln6
+0
+4
+0 35 0 1
+0 88 1 0
+0 34 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln1 celln0 coln6 coln7
+0
+4
+0 35 0 1
+0 88 1 0
+0 34 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln1 celln0 coln7 coln8
+0
+4
+0 35 0 1
+0 88 1 0
+0 34 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln2 celln1 coln0 coln1
+0
+4
+0 35 0 1
+0 88 2 1
+0 34 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln2 celln1 coln1 coln2
+0
+4
+0 35 0 1
+0 88 2 1
+0 34 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln2 celln1 coln2 coln3
+0
+4
+0 35 0 1
+0 88 2 1
+0 34 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln2 celln1 coln3 coln4
+0
+4
+0 35 0 1
+0 88 2 1
+0 34 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln2 celln1 coln4 coln5
+0
+4
+0 35 0 1
+0 88 2 1
+0 34 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln2 celln1 coln5 coln6
+0
+4
+0 35 0 1
+0 88 2 1
+0 34 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln2 celln1 coln6 coln7
+0
+4
+0 35 0 1
+0 88 2 1
+0 34 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln2 celln1 coln7 coln8
+0
+4
+0 35 0 1
+0 88 2 1
+0 34 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln3 celln2 coln0 coln1
+0
+4
+0 35 0 1
+0 88 3 2
+0 34 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln3 celln2 coln1 coln2
+0
+4
+0 35 0 1
+0 88 3 2
+0 34 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln3 celln2 coln2 coln3
+0
+4
+0 35 0 1
+0 88 3 2
+0 34 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln3 celln2 coln3 coln4
+0
+4
+0 35 0 1
+0 88 3 2
+0 34 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln3 celln2 coln4 coln5
+0
+4
+0 35 0 1
+0 88 3 2
+0 34 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln3 celln2 coln5 coln6
+0
+4
+0 35 0 1
+0 88 3 2
+0 34 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln3 celln2 coln6 coln7
+0
+4
+0 35 0 1
+0 88 3 2
+0 34 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c3 celln3 celln2 coln7 coln8
+0
+4
+0 35 0 1
+0 88 3 2
+0 34 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln1 celln0 coln0 coln1
+0
+4
+0 33 0 1
+0 88 1 0
+0 32 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln1 celln0 coln1 coln2
+0
+4
+0 33 0 1
+0 88 1 0
+0 32 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln1 celln0 coln2 coln3
+0
+4
+0 33 0 1
+0 88 1 0
+0 32 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln1 celln0 coln3 coln4
+0
+4
+0 33 0 1
+0 88 1 0
+0 32 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln1 celln0 coln4 coln5
+0
+4
+0 33 0 1
+0 88 1 0
+0 32 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln1 celln0 coln5 coln6
+0
+4
+0 33 0 1
+0 88 1 0
+0 32 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln1 celln0 coln6 coln7
+0
+4
+0 33 0 1
+0 88 1 0
+0 32 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln1 celln0 coln7 coln8
+0
+4
+0 33 0 1
+0 88 1 0
+0 32 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln2 celln1 coln0 coln1
+0
+4
+0 33 0 1
+0 88 2 1
+0 32 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln2 celln1 coln1 coln2
+0
+4
+0 33 0 1
+0 88 2 1
+0 32 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln2 celln1 coln2 coln3
+0
+4
+0 33 0 1
+0 88 2 1
+0 32 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln2 celln1 coln3 coln4
+0
+4
+0 33 0 1
+0 88 2 1
+0 32 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln2 celln1 coln4 coln5
+0
+4
+0 33 0 1
+0 88 2 1
+0 32 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln2 celln1 coln5 coln6
+0
+4
+0 33 0 1
+0 88 2 1
+0 32 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln2 celln1 coln6 coln7
+0
+4
+0 33 0 1
+0 88 2 1
+0 32 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln2 celln1 coln7 coln8
+0
+4
+0 33 0 1
+0 88 2 1
+0 32 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln3 celln2 coln0 coln1
+0
+4
+0 33 0 1
+0 88 3 2
+0 32 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln3 celln2 coln1 coln2
+0
+4
+0 33 0 1
+0 88 3 2
+0 32 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln3 celln2 coln2 coln3
+0
+4
+0 33 0 1
+0 88 3 2
+0 32 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln3 celln2 coln3 coln4
+0
+4
+0 33 0 1
+0 88 3 2
+0 32 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln3 celln2 coln4 coln5
+0
+4
+0 33 0 1
+0 88 3 2
+0 32 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln3 celln2 coln5 coln6
+0
+4
+0 33 0 1
+0 88 3 2
+0 32 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln3 celln2 coln6 coln7
+0
+4
+0 33 0 1
+0 88 3 2
+0 32 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c4 celln3 celln2 coln7 coln8
+0
+4
+0 33 0 1
+0 88 3 2
+0 32 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln1 celln0 coln0 coln1
+0
+4
+0 55 0 1
+0 88 1 0
+0 56 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln1 celln0 coln1 coln2
+0
+4
+0 55 0 1
+0 88 1 0
+0 56 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln1 celln0 coln2 coln3
+0
+4
+0 55 0 1
+0 88 1 0
+0 56 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln1 celln0 coln3 coln4
+0
+4
+0 55 0 1
+0 88 1 0
+0 56 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln1 celln0 coln4 coln5
+0
+4
+0 55 0 1
+0 88 1 0
+0 56 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln1 celln0 coln5 coln6
+0
+4
+0 55 0 1
+0 88 1 0
+0 56 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln1 celln0 coln6 coln7
+0
+4
+0 55 0 1
+0 88 1 0
+0 56 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln1 celln0 coln7 coln8
+0
+4
+0 55 0 1
+0 88 1 0
+0 56 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln2 celln1 coln0 coln1
+0
+4
+0 55 0 1
+0 88 2 1
+0 56 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln2 celln1 coln1 coln2
+0
+4
+0 55 0 1
+0 88 2 1
+0 56 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln2 celln1 coln2 coln3
+0
+4
+0 55 0 1
+0 88 2 1
+0 56 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln2 celln1 coln3 coln4
+0
+4
+0 55 0 1
+0 88 2 1
+0 56 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln2 celln1 coln4 coln5
+0
+4
+0 55 0 1
+0 88 2 1
+0 56 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln2 celln1 coln5 coln6
+0
+4
+0 55 0 1
+0 88 2 1
+0 56 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln2 celln1 coln6 coln7
+0
+4
+0 55 0 1
+0 88 2 1
+0 56 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln2 celln1 coln7 coln8
+0
+4
+0 55 0 1
+0 88 2 1
+0 56 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln3 celln2 coln0 coln1
+0
+4
+0 55 0 1
+0 88 3 2
+0 56 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln3 celln2 coln1 coln2
+0
+4
+0 55 0 1
+0 88 3 2
+0 56 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln3 celln2 coln2 coln3
+0
+4
+0 55 0 1
+0 88 3 2
+0 56 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln3 celln2 coln3 coln4
+0
+4
+0 55 0 1
+0 88 3 2
+0 56 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln3 celln2 coln4 coln5
+0
+4
+0 55 0 1
+0 88 3 2
+0 56 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln3 celln2 coln5 coln6
+0
+4
+0 55 0 1
+0 88 3 2
+0 56 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln3 celln2 coln6 coln7
+0
+4
+0 55 0 1
+0 88 3 2
+0 56 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c5 celln3 celln2 coln7 coln8
+0
+4
+0 55 0 1
+0 88 3 2
+0 56 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln1 celln0 coln0 coln1
+0
+4
+0 61 0 1
+0 88 1 0
+0 62 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln1 celln0 coln1 coln2
+0
+4
+0 61 0 1
+0 88 1 0
+0 62 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln1 celln0 coln2 coln3
+0
+4
+0 61 0 1
+0 88 1 0
+0 62 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln1 celln0 coln3 coln4
+0
+4
+0 61 0 1
+0 88 1 0
+0 62 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln1 celln0 coln4 coln5
+0
+4
+0 61 0 1
+0 88 1 0
+0 62 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln1 celln0 coln5 coln6
+0
+4
+0 61 0 1
+0 88 1 0
+0 62 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln1 celln0 coln6 coln7
+0
+4
+0 61 0 1
+0 88 1 0
+0 62 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln1 celln0 coln7 coln8
+0
+4
+0 61 0 1
+0 88 1 0
+0 62 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln2 celln1 coln0 coln1
+0
+4
+0 61 0 1
+0 88 2 1
+0 62 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln2 celln1 coln1 coln2
+0
+4
+0 61 0 1
+0 88 2 1
+0 62 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln2 celln1 coln2 coln3
+0
+4
+0 61 0 1
+0 88 2 1
+0 62 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln2 celln1 coln3 coln4
+0
+4
+0 61 0 1
+0 88 2 1
+0 62 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln2 celln1 coln4 coln5
+0
+4
+0 61 0 1
+0 88 2 1
+0 62 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln2 celln1 coln5 coln6
+0
+4
+0 61 0 1
+0 88 2 1
+0 62 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln2 celln1 coln6 coln7
+0
+4
+0 61 0 1
+0 88 2 1
+0 62 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln2 celln1 coln7 coln8
+0
+4
+0 61 0 1
+0 88 2 1
+0 62 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln3 celln2 coln0 coln1
+0
+4
+0 61 0 1
+0 88 3 2
+0 62 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln3 celln2 coln1 coln2
+0
+4
+0 61 0 1
+0 88 3 2
+0 62 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln3 celln2 coln2 coln3
+0
+4
+0 61 0 1
+0 88 3 2
+0 62 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln3 celln2 coln3 coln4
+0
+4
+0 61 0 1
+0 88 3 2
+0 62 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln3 celln2 coln4 coln5
+0
+4
+0 61 0 1
+0 88 3 2
+0 62 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln3 celln2 coln5 coln6
+0
+4
+0 61 0 1
+0 88 3 2
+0 62 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln3 celln2 coln6 coln7
+0
+4
+0 61 0 1
+0 88 3 2
+0 62 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c6 celln3 celln2 coln7 coln8
+0
+4
+0 61 0 1
+0 88 3 2
+0 62 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln1 celln0 coln0 coln1
+0
+4
+0 66 0 1
+0 88 1 0
+0 65 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln1 celln0 coln1 coln2
+0
+4
+0 66 0 1
+0 88 1 0
+0 65 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln1 celln0 coln2 coln3
+0
+4
+0 66 0 1
+0 88 1 0
+0 65 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln1 celln0 coln3 coln4
+0
+4
+0 66 0 1
+0 88 1 0
+0 65 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln1 celln0 coln4 coln5
+0
+4
+0 66 0 1
+0 88 1 0
+0 65 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln1 celln0 coln5 coln6
+0
+4
+0 66 0 1
+0 88 1 0
+0 65 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln1 celln0 coln6 coln7
+0
+4
+0 66 0 1
+0 88 1 0
+0 65 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln1 celln0 coln7 coln8
+0
+4
+0 66 0 1
+0 88 1 0
+0 65 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln2 celln1 coln0 coln1
+0
+4
+0 66 0 1
+0 88 2 1
+0 65 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln2 celln1 coln1 coln2
+0
+4
+0 66 0 1
+0 88 2 1
+0 65 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln2 celln1 coln2 coln3
+0
+4
+0 66 0 1
+0 88 2 1
+0 65 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln2 celln1 coln3 coln4
+0
+4
+0 66 0 1
+0 88 2 1
+0 65 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln2 celln1 coln4 coln5
+0
+4
+0 66 0 1
+0 88 2 1
+0 65 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln2 celln1 coln5 coln6
+0
+4
+0 66 0 1
+0 88 2 1
+0 65 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln2 celln1 coln6 coln7
+0
+4
+0 66 0 1
+0 88 2 1
+0 65 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln2 celln1 coln7 coln8
+0
+4
+0 66 0 1
+0 88 2 1
+0 65 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln3 celln2 coln0 coln1
+0
+4
+0 66 0 1
+0 88 3 2
+0 65 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln3 celln2 coln1 coln2
+0
+4
+0 66 0 1
+0 88 3 2
+0 65 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln3 celln2 coln2 coln3
+0
+4
+0 66 0 1
+0 88 3 2
+0 65 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln3 celln2 coln3 coln4
+0
+4
+0 66 0 1
+0 88 3 2
+0 65 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln3 celln2 coln4 coln5
+0
+4
+0 66 0 1
+0 88 3 2
+0 65 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln3 celln2 coln5 coln6
+0
+4
+0 66 0 1
+0 88 3 2
+0 65 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln3 celln2 coln6 coln7
+0
+4
+0 66 0 1
+0 88 3 2
+0 65 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c7 celln3 celln2 coln7 coln8
+0
+4
+0 66 0 1
+0 88 3 2
+0 65 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln1 celln0 coln0 coln1
+0
+4
+0 68 0 1
+0 88 1 0
+0 67 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln1 celln0 coln1 coln2
+0
+4
+0 68 0 1
+0 88 1 0
+0 67 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln1 celln0 coln2 coln3
+0
+4
+0 68 0 1
+0 88 1 0
+0 67 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln1 celln0 coln3 coln4
+0
+4
+0 68 0 1
+0 88 1 0
+0 67 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln1 celln0 coln4 coln5
+0
+4
+0 68 0 1
+0 88 1 0
+0 67 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln1 celln0 coln5 coln6
+0
+4
+0 68 0 1
+0 88 1 0
+0 67 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln1 celln0 coln6 coln7
+0
+4
+0 68 0 1
+0 88 1 0
+0 67 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln1 celln0 coln7 coln8
+0
+4
+0 68 0 1
+0 88 1 0
+0 67 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln2 celln1 coln0 coln1
+0
+4
+0 68 0 1
+0 88 2 1
+0 67 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln2 celln1 coln1 coln2
+0
+4
+0 68 0 1
+0 88 2 1
+0 67 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln2 celln1 coln2 coln3
+0
+4
+0 68 0 1
+0 88 2 1
+0 67 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln2 celln1 coln3 coln4
+0
+4
+0 68 0 1
+0 88 2 1
+0 67 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln2 celln1 coln4 coln5
+0
+4
+0 68 0 1
+0 88 2 1
+0 67 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln2 celln1 coln5 coln6
+0
+4
+0 68 0 1
+0 88 2 1
+0 67 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln2 celln1 coln6 coln7
+0
+4
+0 68 0 1
+0 88 2 1
+0 67 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln2 celln1 coln7 coln8
+0
+4
+0 68 0 1
+0 88 2 1
+0 67 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln3 celln2 coln0 coln1
+0
+4
+0 68 0 1
+0 88 3 2
+0 67 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln3 celln2 coln1 coln2
+0
+4
+0 68 0 1
+0 88 3 2
+0 67 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln3 celln2 coln2 coln3
+0
+4
+0 68 0 1
+0 88 3 2
+0 67 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln3 celln2 coln3 coln4
+0
+4
+0 68 0 1
+0 88 3 2
+0 67 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln3 celln2 coln4 coln5
+0
+4
+0 68 0 1
+0 88 3 2
+0 67 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln3 celln2 coln5 coln6
+0
+4
+0 68 0 1
+0 88 3 2
+0 67 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln3 celln2 coln6 coln7
+0
+4
+0 68 0 1
+0 88 3 2
+0 67 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c8 celln3 celln2 coln7 coln8
+0
+4
+0 68 0 1
+0 88 3 2
+0 67 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln1 celln0 coln0 coln1
+0
+4
+0 51 0 1
+0 88 1 0
+0 77 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln1 celln0 coln1 coln2
+0
+4
+0 51 0 1
+0 88 1 0
+0 77 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln1 celln0 coln2 coln3
+0
+4
+0 51 0 1
+0 88 1 0
+0 77 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln1 celln0 coln3 coln4
+0
+4
+0 51 0 1
+0 88 1 0
+0 77 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln1 celln0 coln4 coln5
+0
+4
+0 51 0 1
+0 88 1 0
+0 77 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln1 celln0 coln5 coln6
+0
+4
+0 51 0 1
+0 88 1 0
+0 77 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln1 celln0 coln6 coln7
+0
+4
+0 51 0 1
+0 88 1 0
+0 77 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln1 celln0 coln7 coln8
+0
+4
+0 51 0 1
+0 88 1 0
+0 77 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln2 celln1 coln0 coln1
+0
+4
+0 51 0 1
+0 88 2 1
+0 77 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln2 celln1 coln1 coln2
+0
+4
+0 51 0 1
+0 88 2 1
+0 77 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln2 celln1 coln2 coln3
+0
+4
+0 51 0 1
+0 88 2 1
+0 77 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln2 celln1 coln3 coln4
+0
+4
+0 51 0 1
+0 88 2 1
+0 77 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln2 celln1 coln4 coln5
+0
+4
+0 51 0 1
+0 88 2 1
+0 77 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln2 celln1 coln5 coln6
+0
+4
+0 51 0 1
+0 88 2 1
+0 77 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln2 celln1 coln6 coln7
+0
+4
+0 51 0 1
+0 88 2 1
+0 77 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln2 celln1 coln7 coln8
+0
+4
+0 51 0 1
+0 88 2 1
+0 77 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln3 celln2 coln0 coln1
+0
+4
+0 51 0 1
+0 88 3 2
+0 77 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln3 celln2 coln1 coln2
+0
+4
+0 51 0 1
+0 88 3 2
+0 77 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln3 celln2 coln2 coln3
+0
+4
+0 51 0 1
+0 88 3 2
+0 77 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln3 celln2 coln3 coln4
+0
+4
+0 51 0 1
+0 88 3 2
+0 77 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln3 celln2 coln4 coln5
+0
+4
+0 51 0 1
+0 88 3 2
+0 77 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln3 celln2 coln5 coln6
+0
+4
+0 51 0 1
+0 88 3 2
+0 77 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln3 celln2 coln6 coln7
+0
+4
+0 51 0 1
+0 88 3 2
+0 77 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b c9 celln3 celln2 coln7 coln8
+0
+4
+0 51 0 1
+0 88 3 2
+0 77 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b ca celln1 celln0 coln0 coln1
+0
+4
+0 5 0 1
+0 88 1 0
+0 6 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b ca celln1 celln0 coln1 coln2
+0
+4
+0 5 0 1
+0 88 1 0
+0 6 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b ca celln1 celln0 coln2 coln3
+0
+4
+0 5 0 1
+0 88 1 0
+0 6 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b ca celln1 celln0 coln3 coln4
+0
+4
+0 5 0 1
+0 88 1 0
+0 6 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b ca celln1 celln0 coln4 coln5
+0
+4
+0 5 0 1
+0 88 1 0
+0 6 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b ca celln1 celln0 coln5 coln6
+0
+4
+0 5 0 1
+0 88 1 0
+0 6 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b ca celln1 celln0 coln6 coln7
+0
+4
+0 5 0 1
+0 88 1 0
+0 6 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b ca celln1 celln0 coln7 coln8
+0
+4
+0 5 0 1
+0 88 1 0
+0 6 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b ca celln2 celln1 coln0 coln1
+0
+4
+0 5 0 1
+0 88 2 1
+0 6 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b ca celln2 celln1 coln1 coln2
+0
+4
+0 5 0 1
+0 88 2 1
+0 6 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b ca celln2 celln1 coln2 coln3
+0
+4
+0 5 0 1
+0 88 2 1
+0 6 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b ca celln2 celln1 coln3 coln4
+0
+4
+0 5 0 1
+0 88 2 1
+0 6 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b ca celln2 celln1 coln4 coln5
+0
+4
+0 5 0 1
+0 88 2 1
+0 6 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b ca celln2 celln1 coln5 coln6
+0
+4
+0 5 0 1
+0 88 2 1
+0 6 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b ca celln2 celln1 coln6 coln7
+0
+4
+0 5 0 1
+0 88 2 1
+0 6 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b ca celln2 celln1 coln7 coln8
+0
+4
+0 5 0 1
+0 88 2 1
+0 6 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b ca celln3 celln2 coln0 coln1
+0
+4
+0 5 0 1
+0 88 3 2
+0 6 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b ca celln3 celln2 coln1 coln2
+0
+4
+0 5 0 1
+0 88 3 2
+0 6 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b ca celln3 celln2 coln2 coln3
+0
+4
+0 5 0 1
+0 88 3 2
+0 6 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b ca celln3 celln2 coln3 coln4
+0
+4
+0 5 0 1
+0 88 3 2
+0 6 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b ca celln3 celln2 coln4 coln5
+0
+4
+0 5 0 1
+0 88 3 2
+0 6 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b ca celln3 celln2 coln5 coln6
+0
+4
+0 5 0 1
+0 88 3 2
+0 6 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b ca celln3 celln2 coln6 coln7
+0
+4
+0 5 0 1
+0 88 3 2
+0 6 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b ca celln3 celln2 coln7 coln8
+0
+4
+0 5 0 1
+0 88 3 2
+0 6 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln1 celln0 coln0 coln1
+0
+4
+0 52 0 1
+0 88 1 0
+0 70 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln1 celln0 coln1 coln2
+0
+4
+0 52 0 1
+0 88 1 0
+0 70 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln1 celln0 coln2 coln3
+0
+4
+0 52 0 1
+0 88 1 0
+0 70 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln1 celln0 coln3 coln4
+0
+4
+0 52 0 1
+0 88 1 0
+0 70 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln1 celln0 coln4 coln5
+0
+4
+0 52 0 1
+0 88 1 0
+0 70 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln1 celln0 coln5 coln6
+0
+4
+0 52 0 1
+0 88 1 0
+0 70 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln1 celln0 coln6 coln7
+0
+4
+0 52 0 1
+0 88 1 0
+0 70 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln1 celln0 coln7 coln8
+0
+4
+0 52 0 1
+0 88 1 0
+0 70 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln2 celln1 coln0 coln1
+0
+4
+0 52 0 1
+0 88 2 1
+0 70 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln2 celln1 coln1 coln2
+0
+4
+0 52 0 1
+0 88 2 1
+0 70 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln2 celln1 coln2 coln3
+0
+4
+0 52 0 1
+0 88 2 1
+0 70 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln2 celln1 coln3 coln4
+0
+4
+0 52 0 1
+0 88 2 1
+0 70 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln2 celln1 coln4 coln5
+0
+4
+0 52 0 1
+0 88 2 1
+0 70 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln2 celln1 coln5 coln6
+0
+4
+0 52 0 1
+0 88 2 1
+0 70 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln2 celln1 coln6 coln7
+0
+4
+0 52 0 1
+0 88 2 1
+0 70 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln2 celln1 coln7 coln8
+0
+4
+0 52 0 1
+0 88 2 1
+0 70 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln3 celln2 coln0 coln1
+0
+4
+0 52 0 1
+0 88 3 2
+0 70 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln3 celln2 coln1 coln2
+0
+4
+0 52 0 1
+0 88 3 2
+0 70 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln3 celln2 coln2 coln3
+0
+4
+0 52 0 1
+0 88 3 2
+0 70 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln3 celln2 coln3 coln4
+0
+4
+0 52 0 1
+0 88 3 2
+0 70 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln3 celln2 coln4 coln5
+0
+4
+0 52 0 1
+0 88 3 2
+0 70 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln3 celln2 coln5 coln6
+0
+4
+0 52 0 1
+0 88 3 2
+0 70 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln3 celln2 coln6 coln7
+0
+4
+0 52 0 1
+0 88 3 2
+0 70 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d10 celln3 celln2 coln7 coln8
+0
+4
+0 52 0 1
+0 88 3 2
+0 70 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln1 celln0 coln0 coln1
+0
+4
+0 4 0 1
+0 88 1 0
+0 90 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln1 celln0 coln1 coln2
+0
+4
+0 4 0 1
+0 88 1 0
+0 90 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln1 celln0 coln2 coln3
+0
+4
+0 4 0 1
+0 88 1 0
+0 90 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln1 celln0 coln3 coln4
+0
+4
+0 4 0 1
+0 88 1 0
+0 90 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln1 celln0 coln4 coln5
+0
+4
+0 4 0 1
+0 88 1 0
+0 90 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln1 celln0 coln5 coln6
+0
+4
+0 4 0 1
+0 88 1 0
+0 90 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln1 celln0 coln6 coln7
+0
+4
+0 4 0 1
+0 88 1 0
+0 90 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln1 celln0 coln7 coln8
+0
+4
+0 4 0 1
+0 88 1 0
+0 90 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln2 celln1 coln0 coln1
+0
+4
+0 4 0 1
+0 88 2 1
+0 90 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln2 celln1 coln1 coln2
+0
+4
+0 4 0 1
+0 88 2 1
+0 90 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln2 celln1 coln2 coln3
+0
+4
+0 4 0 1
+0 88 2 1
+0 90 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln2 celln1 coln3 coln4
+0
+4
+0 4 0 1
+0 88 2 1
+0 90 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln2 celln1 coln4 coln5
+0
+4
+0 4 0 1
+0 88 2 1
+0 90 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln2 celln1 coln5 coln6
+0
+4
+0 4 0 1
+0 88 2 1
+0 90 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln2 celln1 coln6 coln7
+0
+4
+0 4 0 1
+0 88 2 1
+0 90 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln2 celln1 coln7 coln8
+0
+4
+0 4 0 1
+0 88 2 1
+0 90 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln3 celln2 coln0 coln1
+0
+4
+0 4 0 1
+0 88 3 2
+0 90 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln3 celln2 coln1 coln2
+0
+4
+0 4 0 1
+0 88 3 2
+0 90 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln3 celln2 coln2 coln3
+0
+4
+0 4 0 1
+0 88 3 2
+0 90 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln3 celln2 coln3 coln4
+0
+4
+0 4 0 1
+0 88 3 2
+0 90 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln3 celln2 coln4 coln5
+0
+4
+0 4 0 1
+0 88 3 2
+0 90 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln3 celln2 coln5 coln6
+0
+4
+0 4 0 1
+0 88 3 2
+0 90 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln3 celln2 coln6 coln7
+0
+4
+0 4 0 1
+0 88 3 2
+0 90 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d11 celln3 celln2 coln7 coln8
+0
+4
+0 4 0 1
+0 88 3 2
+0 90 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln1 celln0 coln0 coln1
+0
+4
+0 18 0 1
+0 88 1 0
+0 17 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln1 celln0 coln1 coln2
+0
+4
+0 18 0 1
+0 88 1 0
+0 17 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln1 celln0 coln2 coln3
+0
+4
+0 18 0 1
+0 88 1 0
+0 17 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln1 celln0 coln3 coln4
+0
+4
+0 18 0 1
+0 88 1 0
+0 17 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln1 celln0 coln4 coln5
+0
+4
+0 18 0 1
+0 88 1 0
+0 17 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln1 celln0 coln5 coln6
+0
+4
+0 18 0 1
+0 88 1 0
+0 17 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln1 celln0 coln6 coln7
+0
+4
+0 18 0 1
+0 88 1 0
+0 17 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln1 celln0 coln7 coln8
+0
+4
+0 18 0 1
+0 88 1 0
+0 17 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln2 celln1 coln0 coln1
+0
+4
+0 18 0 1
+0 88 2 1
+0 17 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln2 celln1 coln1 coln2
+0
+4
+0 18 0 1
+0 88 2 1
+0 17 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln2 celln1 coln2 coln3
+0
+4
+0 18 0 1
+0 88 2 1
+0 17 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln2 celln1 coln3 coln4
+0
+4
+0 18 0 1
+0 88 2 1
+0 17 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln2 celln1 coln4 coln5
+0
+4
+0 18 0 1
+0 88 2 1
+0 17 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln2 celln1 coln5 coln6
+0
+4
+0 18 0 1
+0 88 2 1
+0 17 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln2 celln1 coln6 coln7
+0
+4
+0 18 0 1
+0 88 2 1
+0 17 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln2 celln1 coln7 coln8
+0
+4
+0 18 0 1
+0 88 2 1
+0 17 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln3 celln2 coln0 coln1
+0
+4
+0 18 0 1
+0 88 3 2
+0 17 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln3 celln2 coln1 coln2
+0
+4
+0 18 0 1
+0 88 3 2
+0 17 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln3 celln2 coln2 coln3
+0
+4
+0 18 0 1
+0 88 3 2
+0 17 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln3 celln2 coln3 coln4
+0
+4
+0 18 0 1
+0 88 3 2
+0 17 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln3 celln2 coln4 coln5
+0
+4
+0 18 0 1
+0 88 3 2
+0 17 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln3 celln2 coln5 coln6
+0
+4
+0 18 0 1
+0 88 3 2
+0 17 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln3 celln2 coln6 coln7
+0
+4
+0 18 0 1
+0 88 3 2
+0 17 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d2 celln3 celln2 coln7 coln8
+0
+4
+0 18 0 1
+0 88 3 2
+0 17 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln1 celln0 coln0 coln1
+0
+4
+0 30 0 1
+0 88 1 0
+0 31 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln1 celln0 coln1 coln2
+0
+4
+0 30 0 1
+0 88 1 0
+0 31 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln1 celln0 coln2 coln3
+0
+4
+0 30 0 1
+0 88 1 0
+0 31 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln1 celln0 coln3 coln4
+0
+4
+0 30 0 1
+0 88 1 0
+0 31 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln1 celln0 coln4 coln5
+0
+4
+0 30 0 1
+0 88 1 0
+0 31 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln1 celln0 coln5 coln6
+0
+4
+0 30 0 1
+0 88 1 0
+0 31 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln1 celln0 coln6 coln7
+0
+4
+0 30 0 1
+0 88 1 0
+0 31 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln1 celln0 coln7 coln8
+0
+4
+0 30 0 1
+0 88 1 0
+0 31 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln2 celln1 coln0 coln1
+0
+4
+0 30 0 1
+0 88 2 1
+0 31 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln2 celln1 coln1 coln2
+0
+4
+0 30 0 1
+0 88 2 1
+0 31 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln2 celln1 coln2 coln3
+0
+4
+0 30 0 1
+0 88 2 1
+0 31 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln2 celln1 coln3 coln4
+0
+4
+0 30 0 1
+0 88 2 1
+0 31 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln2 celln1 coln4 coln5
+0
+4
+0 30 0 1
+0 88 2 1
+0 31 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln2 celln1 coln5 coln6
+0
+4
+0 30 0 1
+0 88 2 1
+0 31 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln2 celln1 coln6 coln7
+0
+4
+0 30 0 1
+0 88 2 1
+0 31 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln2 celln1 coln7 coln8
+0
+4
+0 30 0 1
+0 88 2 1
+0 31 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln3 celln2 coln0 coln1
+0
+4
+0 30 0 1
+0 88 3 2
+0 31 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln3 celln2 coln1 coln2
+0
+4
+0 30 0 1
+0 88 3 2
+0 31 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln3 celln2 coln2 coln3
+0
+4
+0 30 0 1
+0 88 3 2
+0 31 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln3 celln2 coln3 coln4
+0
+4
+0 30 0 1
+0 88 3 2
+0 31 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln3 celln2 coln4 coln5
+0
+4
+0 30 0 1
+0 88 3 2
+0 31 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln3 celln2 coln5 coln6
+0
+4
+0 30 0 1
+0 88 3 2
+0 31 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln3 celln2 coln6 coln7
+0
+4
+0 30 0 1
+0 88 3 2
+0 31 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d3 celln3 celln2 coln7 coln8
+0
+4
+0 30 0 1
+0 88 3 2
+0 31 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln1 celln0 coln0 coln1
+0
+4
+0 43 0 1
+0 88 1 0
+0 42 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln1 celln0 coln1 coln2
+0
+4
+0 43 0 1
+0 88 1 0
+0 42 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln1 celln0 coln2 coln3
+0
+4
+0 43 0 1
+0 88 1 0
+0 42 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln1 celln0 coln3 coln4
+0
+4
+0 43 0 1
+0 88 1 0
+0 42 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln1 celln0 coln4 coln5
+0
+4
+0 43 0 1
+0 88 1 0
+0 42 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln1 celln0 coln5 coln6
+0
+4
+0 43 0 1
+0 88 1 0
+0 42 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln1 celln0 coln6 coln7
+0
+4
+0 43 0 1
+0 88 1 0
+0 42 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln1 celln0 coln7 coln8
+0
+4
+0 43 0 1
+0 88 1 0
+0 42 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln2 celln1 coln0 coln1
+0
+4
+0 43 0 1
+0 88 2 1
+0 42 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln2 celln1 coln1 coln2
+0
+4
+0 43 0 1
+0 88 2 1
+0 42 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln2 celln1 coln2 coln3
+0
+4
+0 43 0 1
+0 88 2 1
+0 42 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln2 celln1 coln3 coln4
+0
+4
+0 43 0 1
+0 88 2 1
+0 42 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln2 celln1 coln4 coln5
+0
+4
+0 43 0 1
+0 88 2 1
+0 42 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln2 celln1 coln5 coln6
+0
+4
+0 43 0 1
+0 88 2 1
+0 42 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln2 celln1 coln6 coln7
+0
+4
+0 43 0 1
+0 88 2 1
+0 42 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln2 celln1 coln7 coln8
+0
+4
+0 43 0 1
+0 88 2 1
+0 42 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln3 celln2 coln0 coln1
+0
+4
+0 43 0 1
+0 88 3 2
+0 42 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln3 celln2 coln1 coln2
+0
+4
+0 43 0 1
+0 88 3 2
+0 42 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln3 celln2 coln2 coln3
+0
+4
+0 43 0 1
+0 88 3 2
+0 42 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln3 celln2 coln3 coln4
+0
+4
+0 43 0 1
+0 88 3 2
+0 42 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln3 celln2 coln4 coln5
+0
+4
+0 43 0 1
+0 88 3 2
+0 42 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln3 celln2 coln5 coln6
+0
+4
+0 43 0 1
+0 88 3 2
+0 42 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln3 celln2 coln6 coln7
+0
+4
+0 43 0 1
+0 88 3 2
+0 42 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d4 celln3 celln2 coln7 coln8
+0
+4
+0 43 0 1
+0 88 3 2
+0 42 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln1 celln0 coln0 coln1
+0
+4
+0 41 0 1
+0 88 1 0
+0 40 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln1 celln0 coln1 coln2
+0
+4
+0 41 0 1
+0 88 1 0
+0 40 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln1 celln0 coln2 coln3
+0
+4
+0 41 0 1
+0 88 1 0
+0 40 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln1 celln0 coln3 coln4
+0
+4
+0 41 0 1
+0 88 1 0
+0 40 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln1 celln0 coln4 coln5
+0
+4
+0 41 0 1
+0 88 1 0
+0 40 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln1 celln0 coln5 coln6
+0
+4
+0 41 0 1
+0 88 1 0
+0 40 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln1 celln0 coln6 coln7
+0
+4
+0 41 0 1
+0 88 1 0
+0 40 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln1 celln0 coln7 coln8
+0
+4
+0 41 0 1
+0 88 1 0
+0 40 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln2 celln1 coln0 coln1
+0
+4
+0 41 0 1
+0 88 2 1
+0 40 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln2 celln1 coln1 coln2
+0
+4
+0 41 0 1
+0 88 2 1
+0 40 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln2 celln1 coln2 coln3
+0
+4
+0 41 0 1
+0 88 2 1
+0 40 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln2 celln1 coln3 coln4
+0
+4
+0 41 0 1
+0 88 2 1
+0 40 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln2 celln1 coln4 coln5
+0
+4
+0 41 0 1
+0 88 2 1
+0 40 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln2 celln1 coln5 coln6
+0
+4
+0 41 0 1
+0 88 2 1
+0 40 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln2 celln1 coln6 coln7
+0
+4
+0 41 0 1
+0 88 2 1
+0 40 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln2 celln1 coln7 coln8
+0
+4
+0 41 0 1
+0 88 2 1
+0 40 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln3 celln2 coln0 coln1
+0
+4
+0 41 0 1
+0 88 3 2
+0 40 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln3 celln2 coln1 coln2
+0
+4
+0 41 0 1
+0 88 3 2
+0 40 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln3 celln2 coln2 coln3
+0
+4
+0 41 0 1
+0 88 3 2
+0 40 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln3 celln2 coln3 coln4
+0
+4
+0 41 0 1
+0 88 3 2
+0 40 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln3 celln2 coln4 coln5
+0
+4
+0 41 0 1
+0 88 3 2
+0 40 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln3 celln2 coln5 coln6
+0
+4
+0 41 0 1
+0 88 3 2
+0 40 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln3 celln2 coln6 coln7
+0
+4
+0 41 0 1
+0 88 3 2
+0 40 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d5 celln3 celln2 coln7 coln8
+0
+4
+0 41 0 1
+0 88 3 2
+0 40 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln1 celln0 coln0 coln1
+0
+4
+0 48 0 1
+0 88 1 0
+0 57 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln1 celln0 coln1 coln2
+0
+4
+0 48 0 1
+0 88 1 0
+0 57 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln1 celln0 coln2 coln3
+0
+4
+0 48 0 1
+0 88 1 0
+0 57 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln1 celln0 coln3 coln4
+0
+4
+0 48 0 1
+0 88 1 0
+0 57 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln1 celln0 coln4 coln5
+0
+4
+0 48 0 1
+0 88 1 0
+0 57 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln1 celln0 coln5 coln6
+0
+4
+0 48 0 1
+0 88 1 0
+0 57 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln1 celln0 coln6 coln7
+0
+4
+0 48 0 1
+0 88 1 0
+0 57 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln1 celln0 coln7 coln8
+0
+4
+0 48 0 1
+0 88 1 0
+0 57 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln2 celln1 coln0 coln1
+0
+4
+0 48 0 1
+0 88 2 1
+0 57 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln2 celln1 coln1 coln2
+0
+4
+0 48 0 1
+0 88 2 1
+0 57 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln2 celln1 coln2 coln3
+0
+4
+0 48 0 1
+0 88 2 1
+0 57 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln2 celln1 coln3 coln4
+0
+4
+0 48 0 1
+0 88 2 1
+0 57 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln2 celln1 coln4 coln5
+0
+4
+0 48 0 1
+0 88 2 1
+0 57 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln2 celln1 coln5 coln6
+0
+4
+0 48 0 1
+0 88 2 1
+0 57 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln2 celln1 coln6 coln7
+0
+4
+0 48 0 1
+0 88 2 1
+0 57 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln2 celln1 coln7 coln8
+0
+4
+0 48 0 1
+0 88 2 1
+0 57 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln3 celln2 coln0 coln1
+0
+4
+0 48 0 1
+0 88 3 2
+0 57 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln3 celln2 coln1 coln2
+0
+4
+0 48 0 1
+0 88 3 2
+0 57 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln3 celln2 coln2 coln3
+0
+4
+0 48 0 1
+0 88 3 2
+0 57 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln3 celln2 coln3 coln4
+0
+4
+0 48 0 1
+0 88 3 2
+0 57 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln3 celln2 coln4 coln5
+0
+4
+0 48 0 1
+0 88 3 2
+0 57 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln3 celln2 coln5 coln6
+0
+4
+0 48 0 1
+0 88 3 2
+0 57 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln3 celln2 coln6 coln7
+0
+4
+0 48 0 1
+0 88 3 2
+0 57 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d6 celln3 celln2 coln7 coln8
+0
+4
+0 48 0 1
+0 88 3 2
+0 57 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln1 celln0 coln0 coln1
+0
+4
+0 64 0 1
+0 88 1 0
+0 63 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln1 celln0 coln1 coln2
+0
+4
+0 64 0 1
+0 88 1 0
+0 63 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln1 celln0 coln2 coln3
+0
+4
+0 64 0 1
+0 88 1 0
+0 63 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln1 celln0 coln3 coln4
+0
+4
+0 64 0 1
+0 88 1 0
+0 63 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln1 celln0 coln4 coln5
+0
+4
+0 64 0 1
+0 88 1 0
+0 63 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln1 celln0 coln5 coln6
+0
+4
+0 64 0 1
+0 88 1 0
+0 63 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln1 celln0 coln6 coln7
+0
+4
+0 64 0 1
+0 88 1 0
+0 63 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln1 celln0 coln7 coln8
+0
+4
+0 64 0 1
+0 88 1 0
+0 63 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln2 celln1 coln0 coln1
+0
+4
+0 64 0 1
+0 88 2 1
+0 63 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln2 celln1 coln1 coln2
+0
+4
+0 64 0 1
+0 88 2 1
+0 63 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln2 celln1 coln2 coln3
+0
+4
+0 64 0 1
+0 88 2 1
+0 63 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln2 celln1 coln3 coln4
+0
+4
+0 64 0 1
+0 88 2 1
+0 63 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln2 celln1 coln4 coln5
+0
+4
+0 64 0 1
+0 88 2 1
+0 63 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln2 celln1 coln5 coln6
+0
+4
+0 64 0 1
+0 88 2 1
+0 63 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln2 celln1 coln6 coln7
+0
+4
+0 64 0 1
+0 88 2 1
+0 63 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln2 celln1 coln7 coln8
+0
+4
+0 64 0 1
+0 88 2 1
+0 63 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln3 celln2 coln0 coln1
+0
+4
+0 64 0 1
+0 88 3 2
+0 63 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln3 celln2 coln1 coln2
+0
+4
+0 64 0 1
+0 88 3 2
+0 63 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln3 celln2 coln2 coln3
+0
+4
+0 64 0 1
+0 88 3 2
+0 63 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln3 celln2 coln3 coln4
+0
+4
+0 64 0 1
+0 88 3 2
+0 63 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln3 celln2 coln4 coln5
+0
+4
+0 64 0 1
+0 88 3 2
+0 63 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln3 celln2 coln5 coln6
+0
+4
+0 64 0 1
+0 88 3 2
+0 63 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln3 celln2 coln6 coln7
+0
+4
+0 64 0 1
+0 88 3 2
+0 63 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d7 celln3 celln2 coln7 coln8
+0
+4
+0 64 0 1
+0 88 3 2
+0 63 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln1 celln0 coln0 coln1
+0
+4
+0 76 0 1
+0 88 1 0
+0 75 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln1 celln0 coln1 coln2
+0
+4
+0 76 0 1
+0 88 1 0
+0 75 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln1 celln0 coln2 coln3
+0
+4
+0 76 0 1
+0 88 1 0
+0 75 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln1 celln0 coln3 coln4
+0
+4
+0 76 0 1
+0 88 1 0
+0 75 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln1 celln0 coln4 coln5
+0
+4
+0 76 0 1
+0 88 1 0
+0 75 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln1 celln0 coln5 coln6
+0
+4
+0 76 0 1
+0 88 1 0
+0 75 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln1 celln0 coln6 coln7
+0
+4
+0 76 0 1
+0 88 1 0
+0 75 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln1 celln0 coln7 coln8
+0
+4
+0 76 0 1
+0 88 1 0
+0 75 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln2 celln1 coln0 coln1
+0
+4
+0 76 0 1
+0 88 2 1
+0 75 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln2 celln1 coln1 coln2
+0
+4
+0 76 0 1
+0 88 2 1
+0 75 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln2 celln1 coln2 coln3
+0
+4
+0 76 0 1
+0 88 2 1
+0 75 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln2 celln1 coln3 coln4
+0
+4
+0 76 0 1
+0 88 2 1
+0 75 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln2 celln1 coln4 coln5
+0
+4
+0 76 0 1
+0 88 2 1
+0 75 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln2 celln1 coln5 coln6
+0
+4
+0 76 0 1
+0 88 2 1
+0 75 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln2 celln1 coln6 coln7
+0
+4
+0 76 0 1
+0 88 2 1
+0 75 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln2 celln1 coln7 coln8
+0
+4
+0 76 0 1
+0 88 2 1
+0 75 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln3 celln2 coln0 coln1
+0
+4
+0 76 0 1
+0 88 3 2
+0 75 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln3 celln2 coln1 coln2
+0
+4
+0 76 0 1
+0 88 3 2
+0 75 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln3 celln2 coln2 coln3
+0
+4
+0 76 0 1
+0 88 3 2
+0 75 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln3 celln2 coln3 coln4
+0
+4
+0 76 0 1
+0 88 3 2
+0 75 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln3 celln2 coln4 coln5
+0
+4
+0 76 0 1
+0 88 3 2
+0 75 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln3 celln2 coln5 coln6
+0
+4
+0 76 0 1
+0 88 3 2
+0 75 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln3 celln2 coln6 coln7
+0
+4
+0 76 0 1
+0 88 3 2
+0 75 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d8 celln3 celln2 coln7 coln8
+0
+4
+0 76 0 1
+0 88 3 2
+0 75 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln1 celln0 coln0 coln1
+0
+4
+0 53 0 1
+0 88 1 0
+0 69 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln1 celln0 coln1 coln2
+0
+4
+0 53 0 1
+0 88 1 0
+0 69 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln1 celln0 coln2 coln3
+0
+4
+0 53 0 1
+0 88 1 0
+0 69 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln1 celln0 coln3 coln4
+0
+4
+0 53 0 1
+0 88 1 0
+0 69 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln1 celln0 coln4 coln5
+0
+4
+0 53 0 1
+0 88 1 0
+0 69 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln1 celln0 coln5 coln6
+0
+4
+0 53 0 1
+0 88 1 0
+0 69 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln1 celln0 coln6 coln7
+0
+4
+0 53 0 1
+0 88 1 0
+0 69 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln1 celln0 coln7 coln8
+0
+4
+0 53 0 1
+0 88 1 0
+0 69 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln2 celln1 coln0 coln1
+0
+4
+0 53 0 1
+0 88 2 1
+0 69 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln2 celln1 coln1 coln2
+0
+4
+0 53 0 1
+0 88 2 1
+0 69 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln2 celln1 coln2 coln3
+0
+4
+0 53 0 1
+0 88 2 1
+0 69 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln2 celln1 coln3 coln4
+0
+4
+0 53 0 1
+0 88 2 1
+0 69 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln2 celln1 coln4 coln5
+0
+4
+0 53 0 1
+0 88 2 1
+0 69 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln2 celln1 coln5 coln6
+0
+4
+0 53 0 1
+0 88 2 1
+0 69 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln2 celln1 coln6 coln7
+0
+4
+0 53 0 1
+0 88 2 1
+0 69 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln2 celln1 coln7 coln8
+0
+4
+0 53 0 1
+0 88 2 1
+0 69 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln3 celln2 coln0 coln1
+0
+4
+0 53 0 1
+0 88 3 2
+0 69 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln3 celln2 coln1 coln2
+0
+4
+0 53 0 1
+0 88 3 2
+0 69 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln3 celln2 coln2 coln3
+0
+4
+0 53 0 1
+0 88 3 2
+0 69 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln3 celln2 coln3 coln4
+0
+4
+0 53 0 1
+0 88 3 2
+0 69 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln3 celln2 coln4 coln5
+0
+4
+0 53 0 1
+0 88 3 2
+0 69 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln3 celln2 coln5 coln6
+0
+4
+0 53 0 1
+0 88 3 2
+0 69 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln3 celln2 coln6 coln7
+0
+4
+0 53 0 1
+0 88 3 2
+0 69 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b d9 celln3 celln2 coln7 coln8
+0
+4
+0 53 0 1
+0 88 3 2
+0 69 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b da celln1 celln0 coln0 coln1
+0
+4
+0 11 0 1
+0 88 1 0
+0 12 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b da celln1 celln0 coln1 coln2
+0
+4
+0 11 0 1
+0 88 1 0
+0 12 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b da celln1 celln0 coln2 coln3
+0
+4
+0 11 0 1
+0 88 1 0
+0 12 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b da celln1 celln0 coln3 coln4
+0
+4
+0 11 0 1
+0 88 1 0
+0 12 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b da celln1 celln0 coln4 coln5
+0
+4
+0 11 0 1
+0 88 1 0
+0 12 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b da celln1 celln0 coln5 coln6
+0
+4
+0 11 0 1
+0 88 1 0
+0 12 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b da celln1 celln0 coln6 coln7
+0
+4
+0 11 0 1
+0 88 1 0
+0 12 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b da celln1 celln0 coln7 coln8
+0
+4
+0 11 0 1
+0 88 1 0
+0 12 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b da celln2 celln1 coln0 coln1
+0
+4
+0 11 0 1
+0 88 2 1
+0 12 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b da celln2 celln1 coln1 coln2
+0
+4
+0 11 0 1
+0 88 2 1
+0 12 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b da celln2 celln1 coln2 coln3
+0
+4
+0 11 0 1
+0 88 2 1
+0 12 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b da celln2 celln1 coln3 coln4
+0
+4
+0 11 0 1
+0 88 2 1
+0 12 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b da celln2 celln1 coln4 coln5
+0
+4
+0 11 0 1
+0 88 2 1
+0 12 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b da celln2 celln1 coln5 coln6
+0
+4
+0 11 0 1
+0 88 2 1
+0 12 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b da celln2 celln1 coln6 coln7
+0
+4
+0 11 0 1
+0 88 2 1
+0 12 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b da celln2 celln1 coln7 coln8
+0
+4
+0 11 0 1
+0 88 2 1
+0 12 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b da celln3 celln2 coln0 coln1
+0
+4
+0 11 0 1
+0 88 3 2
+0 12 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b da celln3 celln2 coln1 coln2
+0
+4
+0 11 0 1
+0 88 3 2
+0 12 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b da celln3 celln2 coln2 coln3
+0
+4
+0 11 0 1
+0 88 3 2
+0 12 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b da celln3 celln2 coln3 coln4
+0
+4
+0 11 0 1
+0 88 3 2
+0 12 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b da celln3 celln2 coln4 coln5
+0
+4
+0 11 0 1
+0 88 3 2
+0 12 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b da celln3 celln2 coln5 coln6
+0
+4
+0 11 0 1
+0 88 3 2
+0 12 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b da celln3 celln2 coln6 coln7
+0
+4
+0 11 0 1
+0 88 3 2
+0 12 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b da celln3 celln2 coln7 coln8
+0
+4
+0 11 0 1
+0 88 3 2
+0 12 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln1 celln0 coln0 coln1
+0
+4
+0 83 0 1
+0 88 1 0
+0 82 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln1 celln0 coln1 coln2
+0
+4
+0 83 0 1
+0 88 1 0
+0 82 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln1 celln0 coln2 coln3
+0
+4
+0 83 0 1
+0 88 1 0
+0 82 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln1 celln0 coln3 coln4
+0
+4
+0 83 0 1
+0 88 1 0
+0 82 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln1 celln0 coln4 coln5
+0
+4
+0 83 0 1
+0 88 1 0
+0 82 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln1 celln0 coln5 coln6
+0
+4
+0 83 0 1
+0 88 1 0
+0 82 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln1 celln0 coln6 coln7
+0
+4
+0 83 0 1
+0 88 1 0
+0 82 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln1 celln0 coln7 coln8
+0
+4
+0 83 0 1
+0 88 1 0
+0 82 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln2 celln1 coln0 coln1
+0
+4
+0 83 0 1
+0 88 2 1
+0 82 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln2 celln1 coln1 coln2
+0
+4
+0 83 0 1
+0 88 2 1
+0 82 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln2 celln1 coln2 coln3
+0
+4
+0 83 0 1
+0 88 2 1
+0 82 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln2 celln1 coln3 coln4
+0
+4
+0 83 0 1
+0 88 2 1
+0 82 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln2 celln1 coln4 coln5
+0
+4
+0 83 0 1
+0 88 2 1
+0 82 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln2 celln1 coln5 coln6
+0
+4
+0 83 0 1
+0 88 2 1
+0 82 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln2 celln1 coln6 coln7
+0
+4
+0 83 0 1
+0 88 2 1
+0 82 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln2 celln1 coln7 coln8
+0
+4
+0 83 0 1
+0 88 2 1
+0 82 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln3 celln2 coln0 coln1
+0
+4
+0 83 0 1
+0 88 3 2
+0 82 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln3 celln2 coln1 coln2
+0
+4
+0 83 0 1
+0 88 3 2
+0 82 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln3 celln2 coln2 coln3
+0
+4
+0 83 0 1
+0 88 3 2
+0 82 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln3 celln2 coln3 coln4
+0
+4
+0 83 0 1
+0 88 3 2
+0 82 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln3 celln2 coln4 coln5
+0
+4
+0 83 0 1
+0 88 3 2
+0 82 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln3 celln2 coln5 coln6
+0
+4
+0 83 0 1
+0 88 3 2
+0 82 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln3 celln2 coln6 coln7
+0
+4
+0 83 0 1
+0 88 3 2
+0 82 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h10 celln3 celln2 coln7 coln8
+0
+4
+0 83 0 1
+0 88 3 2
+0 82 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln1 celln0 coln0 coln1
+0
+4
+0 14 0 1
+0 88 1 0
+0 91 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln1 celln0 coln1 coln2
+0
+4
+0 14 0 1
+0 88 1 0
+0 91 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln1 celln0 coln2 coln3
+0
+4
+0 14 0 1
+0 88 1 0
+0 91 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln1 celln0 coln3 coln4
+0
+4
+0 14 0 1
+0 88 1 0
+0 91 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln1 celln0 coln4 coln5
+0
+4
+0 14 0 1
+0 88 1 0
+0 91 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln1 celln0 coln5 coln6
+0
+4
+0 14 0 1
+0 88 1 0
+0 91 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln1 celln0 coln6 coln7
+0
+4
+0 14 0 1
+0 88 1 0
+0 91 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln1 celln0 coln7 coln8
+0
+4
+0 14 0 1
+0 88 1 0
+0 91 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln2 celln1 coln0 coln1
+0
+4
+0 14 0 1
+0 88 2 1
+0 91 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln2 celln1 coln1 coln2
+0
+4
+0 14 0 1
+0 88 2 1
+0 91 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln2 celln1 coln2 coln3
+0
+4
+0 14 0 1
+0 88 2 1
+0 91 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln2 celln1 coln3 coln4
+0
+4
+0 14 0 1
+0 88 2 1
+0 91 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln2 celln1 coln4 coln5
+0
+4
+0 14 0 1
+0 88 2 1
+0 91 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln2 celln1 coln5 coln6
+0
+4
+0 14 0 1
+0 88 2 1
+0 91 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln2 celln1 coln6 coln7
+0
+4
+0 14 0 1
+0 88 2 1
+0 91 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln2 celln1 coln7 coln8
+0
+4
+0 14 0 1
+0 88 2 1
+0 91 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln3 celln2 coln0 coln1
+0
+4
+0 14 0 1
+0 88 3 2
+0 91 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln3 celln2 coln1 coln2
+0
+4
+0 14 0 1
+0 88 3 2
+0 91 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln3 celln2 coln2 coln3
+0
+4
+0 14 0 1
+0 88 3 2
+0 91 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln3 celln2 coln3 coln4
+0
+4
+0 14 0 1
+0 88 3 2
+0 91 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln3 celln2 coln4 coln5
+0
+4
+0 14 0 1
+0 88 3 2
+0 91 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln3 celln2 coln5 coln6
+0
+4
+0 14 0 1
+0 88 3 2
+0 91 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln3 celln2 coln6 coln7
+0
+4
+0 14 0 1
+0 88 3 2
+0 91 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h11 celln3 celln2 coln7 coln8
+0
+4
+0 14 0 1
+0 88 3 2
+0 91 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln1 celln0 coln0 coln1
+0
+4
+0 22 0 1
+0 88 1 0
+0 21 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln1 celln0 coln1 coln2
+0
+4
+0 22 0 1
+0 88 1 0
+0 21 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln1 celln0 coln2 coln3
+0
+4
+0 22 0 1
+0 88 1 0
+0 21 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln1 celln0 coln3 coln4
+0
+4
+0 22 0 1
+0 88 1 0
+0 21 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln1 celln0 coln4 coln5
+0
+4
+0 22 0 1
+0 88 1 0
+0 21 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln1 celln0 coln5 coln6
+0
+4
+0 22 0 1
+0 88 1 0
+0 21 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln1 celln0 coln6 coln7
+0
+4
+0 22 0 1
+0 88 1 0
+0 21 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln1 celln0 coln7 coln8
+0
+4
+0 22 0 1
+0 88 1 0
+0 21 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln2 celln1 coln0 coln1
+0
+4
+0 22 0 1
+0 88 2 1
+0 21 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln2 celln1 coln1 coln2
+0
+4
+0 22 0 1
+0 88 2 1
+0 21 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln2 celln1 coln2 coln3
+0
+4
+0 22 0 1
+0 88 2 1
+0 21 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln2 celln1 coln3 coln4
+0
+4
+0 22 0 1
+0 88 2 1
+0 21 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln2 celln1 coln4 coln5
+0
+4
+0 22 0 1
+0 88 2 1
+0 21 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln2 celln1 coln5 coln6
+0
+4
+0 22 0 1
+0 88 2 1
+0 21 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln2 celln1 coln6 coln7
+0
+4
+0 22 0 1
+0 88 2 1
+0 21 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln2 celln1 coln7 coln8
+0
+4
+0 22 0 1
+0 88 2 1
+0 21 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln3 celln2 coln0 coln1
+0
+4
+0 22 0 1
+0 88 3 2
+0 21 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln3 celln2 coln1 coln2
+0
+4
+0 22 0 1
+0 88 3 2
+0 21 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln3 celln2 coln2 coln3
+0
+4
+0 22 0 1
+0 88 3 2
+0 21 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln3 celln2 coln3 coln4
+0
+4
+0 22 0 1
+0 88 3 2
+0 21 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln3 celln2 coln4 coln5
+0
+4
+0 22 0 1
+0 88 3 2
+0 21 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln3 celln2 coln5 coln6
+0
+4
+0 22 0 1
+0 88 3 2
+0 21 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln3 celln2 coln6 coln7
+0
+4
+0 22 0 1
+0 88 3 2
+0 21 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h2 celln3 celln2 coln7 coln8
+0
+4
+0 22 0 1
+0 88 3 2
+0 21 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln1 celln0 coln0 coln1
+0
+4
+0 28 0 1
+0 88 1 0
+0 27 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln1 celln0 coln1 coln2
+0
+4
+0 28 0 1
+0 88 1 0
+0 27 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln1 celln0 coln2 coln3
+0
+4
+0 28 0 1
+0 88 1 0
+0 27 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln1 celln0 coln3 coln4
+0
+4
+0 28 0 1
+0 88 1 0
+0 27 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln1 celln0 coln4 coln5
+0
+4
+0 28 0 1
+0 88 1 0
+0 27 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln1 celln0 coln5 coln6
+0
+4
+0 28 0 1
+0 88 1 0
+0 27 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln1 celln0 coln6 coln7
+0
+4
+0 28 0 1
+0 88 1 0
+0 27 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln1 celln0 coln7 coln8
+0
+4
+0 28 0 1
+0 88 1 0
+0 27 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln2 celln1 coln0 coln1
+0
+4
+0 28 0 1
+0 88 2 1
+0 27 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln2 celln1 coln1 coln2
+0
+4
+0 28 0 1
+0 88 2 1
+0 27 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln2 celln1 coln2 coln3
+0
+4
+0 28 0 1
+0 88 2 1
+0 27 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln2 celln1 coln3 coln4
+0
+4
+0 28 0 1
+0 88 2 1
+0 27 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln2 celln1 coln4 coln5
+0
+4
+0 28 0 1
+0 88 2 1
+0 27 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln2 celln1 coln5 coln6
+0
+4
+0 28 0 1
+0 88 2 1
+0 27 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln2 celln1 coln6 coln7
+0
+4
+0 28 0 1
+0 88 2 1
+0 27 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln2 celln1 coln7 coln8
+0
+4
+0 28 0 1
+0 88 2 1
+0 27 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln3 celln2 coln0 coln1
+0
+4
+0 28 0 1
+0 88 3 2
+0 27 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln3 celln2 coln1 coln2
+0
+4
+0 28 0 1
+0 88 3 2
+0 27 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln3 celln2 coln2 coln3
+0
+4
+0 28 0 1
+0 88 3 2
+0 27 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln3 celln2 coln3 coln4
+0
+4
+0 28 0 1
+0 88 3 2
+0 27 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln3 celln2 coln4 coln5
+0
+4
+0 28 0 1
+0 88 3 2
+0 27 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln3 celln2 coln5 coln6
+0
+4
+0 28 0 1
+0 88 3 2
+0 27 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln3 celln2 coln6 coln7
+0
+4
+0 28 0 1
+0 88 3 2
+0 27 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h3 celln3 celln2 coln7 coln8
+0
+4
+0 28 0 1
+0 88 3 2
+0 27 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln1 celln0 coln0 coln1
+0
+4
+0 37 0 1
+0 88 1 0
+0 36 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln1 celln0 coln1 coln2
+0
+4
+0 37 0 1
+0 88 1 0
+0 36 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln1 celln0 coln2 coln3
+0
+4
+0 37 0 1
+0 88 1 0
+0 36 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln1 celln0 coln3 coln4
+0
+4
+0 37 0 1
+0 88 1 0
+0 36 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln1 celln0 coln4 coln5
+0
+4
+0 37 0 1
+0 88 1 0
+0 36 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln1 celln0 coln5 coln6
+0
+4
+0 37 0 1
+0 88 1 0
+0 36 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln1 celln0 coln6 coln7
+0
+4
+0 37 0 1
+0 88 1 0
+0 36 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln1 celln0 coln7 coln8
+0
+4
+0 37 0 1
+0 88 1 0
+0 36 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln2 celln1 coln0 coln1
+0
+4
+0 37 0 1
+0 88 2 1
+0 36 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln2 celln1 coln1 coln2
+0
+4
+0 37 0 1
+0 88 2 1
+0 36 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln2 celln1 coln2 coln3
+0
+4
+0 37 0 1
+0 88 2 1
+0 36 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln2 celln1 coln3 coln4
+0
+4
+0 37 0 1
+0 88 2 1
+0 36 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln2 celln1 coln4 coln5
+0
+4
+0 37 0 1
+0 88 2 1
+0 36 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln2 celln1 coln5 coln6
+0
+4
+0 37 0 1
+0 88 2 1
+0 36 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln2 celln1 coln6 coln7
+0
+4
+0 37 0 1
+0 88 2 1
+0 36 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln2 celln1 coln7 coln8
+0
+4
+0 37 0 1
+0 88 2 1
+0 36 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln3 celln2 coln0 coln1
+0
+4
+0 37 0 1
+0 88 3 2
+0 36 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln3 celln2 coln1 coln2
+0
+4
+0 37 0 1
+0 88 3 2
+0 36 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln3 celln2 coln2 coln3
+0
+4
+0 37 0 1
+0 88 3 2
+0 36 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln3 celln2 coln3 coln4
+0
+4
+0 37 0 1
+0 88 3 2
+0 36 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln3 celln2 coln4 coln5
+0
+4
+0 37 0 1
+0 88 3 2
+0 36 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln3 celln2 coln5 coln6
+0
+4
+0 37 0 1
+0 88 3 2
+0 36 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln3 celln2 coln6 coln7
+0
+4
+0 37 0 1
+0 88 3 2
+0 36 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h4 celln3 celln2 coln7 coln8
+0
+4
+0 37 0 1
+0 88 3 2
+0 36 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln1 celln0 coln0 coln1
+0
+4
+0 39 0 1
+0 88 1 0
+0 38 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln1 celln0 coln1 coln2
+0
+4
+0 39 0 1
+0 88 1 0
+0 38 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln1 celln0 coln2 coln3
+0
+4
+0 39 0 1
+0 88 1 0
+0 38 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln1 celln0 coln3 coln4
+0
+4
+0 39 0 1
+0 88 1 0
+0 38 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln1 celln0 coln4 coln5
+0
+4
+0 39 0 1
+0 88 1 0
+0 38 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln1 celln0 coln5 coln6
+0
+4
+0 39 0 1
+0 88 1 0
+0 38 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln1 celln0 coln6 coln7
+0
+4
+0 39 0 1
+0 88 1 0
+0 38 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln1 celln0 coln7 coln8
+0
+4
+0 39 0 1
+0 88 1 0
+0 38 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln2 celln1 coln0 coln1
+0
+4
+0 39 0 1
+0 88 2 1
+0 38 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln2 celln1 coln1 coln2
+0
+4
+0 39 0 1
+0 88 2 1
+0 38 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln2 celln1 coln2 coln3
+0
+4
+0 39 0 1
+0 88 2 1
+0 38 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln2 celln1 coln3 coln4
+0
+4
+0 39 0 1
+0 88 2 1
+0 38 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln2 celln1 coln4 coln5
+0
+4
+0 39 0 1
+0 88 2 1
+0 38 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln2 celln1 coln5 coln6
+0
+4
+0 39 0 1
+0 88 2 1
+0 38 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln2 celln1 coln6 coln7
+0
+4
+0 39 0 1
+0 88 2 1
+0 38 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln2 celln1 coln7 coln8
+0
+4
+0 39 0 1
+0 88 2 1
+0 38 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln3 celln2 coln0 coln1
+0
+4
+0 39 0 1
+0 88 3 2
+0 38 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln3 celln2 coln1 coln2
+0
+4
+0 39 0 1
+0 88 3 2
+0 38 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln3 celln2 coln2 coln3
+0
+4
+0 39 0 1
+0 88 3 2
+0 38 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln3 celln2 coln3 coln4
+0
+4
+0 39 0 1
+0 88 3 2
+0 38 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln3 celln2 coln4 coln5
+0
+4
+0 39 0 1
+0 88 3 2
+0 38 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln3 celln2 coln5 coln6
+0
+4
+0 39 0 1
+0 88 3 2
+0 38 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln3 celln2 coln6 coln7
+0
+4
+0 39 0 1
+0 88 3 2
+0 38 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h5 celln3 celln2 coln7 coln8
+0
+4
+0 39 0 1
+0 88 3 2
+0 38 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln1 celln0 coln0 coln1
+0
+4
+0 59 0 1
+0 88 1 0
+0 58 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln1 celln0 coln1 coln2
+0
+4
+0 59 0 1
+0 88 1 0
+0 58 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln1 celln0 coln2 coln3
+0
+4
+0 59 0 1
+0 88 1 0
+0 58 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln1 celln0 coln3 coln4
+0
+4
+0 59 0 1
+0 88 1 0
+0 58 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln1 celln0 coln4 coln5
+0
+4
+0 59 0 1
+0 88 1 0
+0 58 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln1 celln0 coln5 coln6
+0
+4
+0 59 0 1
+0 88 1 0
+0 58 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln1 celln0 coln6 coln7
+0
+4
+0 59 0 1
+0 88 1 0
+0 58 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln1 celln0 coln7 coln8
+0
+4
+0 59 0 1
+0 88 1 0
+0 58 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln2 celln1 coln0 coln1
+0
+4
+0 59 0 1
+0 88 2 1
+0 58 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln2 celln1 coln1 coln2
+0
+4
+0 59 0 1
+0 88 2 1
+0 58 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln2 celln1 coln2 coln3
+0
+4
+0 59 0 1
+0 88 2 1
+0 58 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln2 celln1 coln3 coln4
+0
+4
+0 59 0 1
+0 88 2 1
+0 58 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln2 celln1 coln4 coln5
+0
+4
+0 59 0 1
+0 88 2 1
+0 58 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln2 celln1 coln5 coln6
+0
+4
+0 59 0 1
+0 88 2 1
+0 58 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln2 celln1 coln6 coln7
+0
+4
+0 59 0 1
+0 88 2 1
+0 58 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln2 celln1 coln7 coln8
+0
+4
+0 59 0 1
+0 88 2 1
+0 58 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln3 celln2 coln0 coln1
+0
+4
+0 59 0 1
+0 88 3 2
+0 58 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln3 celln2 coln1 coln2
+0
+4
+0 59 0 1
+0 88 3 2
+0 58 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln3 celln2 coln2 coln3
+0
+4
+0 59 0 1
+0 88 3 2
+0 58 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln3 celln2 coln3 coln4
+0
+4
+0 59 0 1
+0 88 3 2
+0 58 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln3 celln2 coln4 coln5
+0
+4
+0 59 0 1
+0 88 3 2
+0 58 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln3 celln2 coln5 coln6
+0
+4
+0 59 0 1
+0 88 3 2
+0 58 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln3 celln2 coln6 coln7
+0
+4
+0 59 0 1
+0 88 3 2
+0 58 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h6 celln3 celln2 coln7 coln8
+0
+4
+0 59 0 1
+0 88 3 2
+0 58 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln1 celln0 coln0 coln1
+0
+4
+0 54 0 1
+0 88 1 0
+0 60 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln1 celln0 coln1 coln2
+0
+4
+0 54 0 1
+0 88 1 0
+0 60 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln1 celln0 coln2 coln3
+0
+4
+0 54 0 1
+0 88 1 0
+0 60 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln1 celln0 coln3 coln4
+0
+4
+0 54 0 1
+0 88 1 0
+0 60 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln1 celln0 coln4 coln5
+0
+4
+0 54 0 1
+0 88 1 0
+0 60 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln1 celln0 coln5 coln6
+0
+4
+0 54 0 1
+0 88 1 0
+0 60 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln1 celln0 coln6 coln7
+0
+4
+0 54 0 1
+0 88 1 0
+0 60 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln1 celln0 coln7 coln8
+0
+4
+0 54 0 1
+0 88 1 0
+0 60 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln2 celln1 coln0 coln1
+0
+4
+0 54 0 1
+0 88 2 1
+0 60 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln2 celln1 coln1 coln2
+0
+4
+0 54 0 1
+0 88 2 1
+0 60 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln2 celln1 coln2 coln3
+0
+4
+0 54 0 1
+0 88 2 1
+0 60 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln2 celln1 coln3 coln4
+0
+4
+0 54 0 1
+0 88 2 1
+0 60 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln2 celln1 coln4 coln5
+0
+4
+0 54 0 1
+0 88 2 1
+0 60 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln2 celln1 coln5 coln6
+0
+4
+0 54 0 1
+0 88 2 1
+0 60 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln2 celln1 coln6 coln7
+0
+4
+0 54 0 1
+0 88 2 1
+0 60 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln2 celln1 coln7 coln8
+0
+4
+0 54 0 1
+0 88 2 1
+0 60 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln3 celln2 coln0 coln1
+0
+4
+0 54 0 1
+0 88 3 2
+0 60 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln3 celln2 coln1 coln2
+0
+4
+0 54 0 1
+0 88 3 2
+0 60 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln3 celln2 coln2 coln3
+0
+4
+0 54 0 1
+0 88 3 2
+0 60 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln3 celln2 coln3 coln4
+0
+4
+0 54 0 1
+0 88 3 2
+0 60 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln3 celln2 coln4 coln5
+0
+4
+0 54 0 1
+0 88 3 2
+0 60 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln3 celln2 coln5 coln6
+0
+4
+0 54 0 1
+0 88 3 2
+0 60 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln3 celln2 coln6 coln7
+0
+4
+0 54 0 1
+0 88 3 2
+0 60 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h7 celln3 celln2 coln7 coln8
+0
+4
+0 54 0 1
+0 88 3 2
+0 60 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln1 celln0 coln0 coln1
+0
+4
+0 71 0 1
+0 88 1 0
+0 72 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln1 celln0 coln1 coln2
+0
+4
+0 71 0 1
+0 88 1 0
+0 72 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln1 celln0 coln2 coln3
+0
+4
+0 71 0 1
+0 88 1 0
+0 72 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln1 celln0 coln3 coln4
+0
+4
+0 71 0 1
+0 88 1 0
+0 72 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln1 celln0 coln4 coln5
+0
+4
+0 71 0 1
+0 88 1 0
+0 72 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln1 celln0 coln5 coln6
+0
+4
+0 71 0 1
+0 88 1 0
+0 72 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln1 celln0 coln6 coln7
+0
+4
+0 71 0 1
+0 88 1 0
+0 72 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln1 celln0 coln7 coln8
+0
+4
+0 71 0 1
+0 88 1 0
+0 72 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln2 celln1 coln0 coln1
+0
+4
+0 71 0 1
+0 88 2 1
+0 72 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln2 celln1 coln1 coln2
+0
+4
+0 71 0 1
+0 88 2 1
+0 72 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln2 celln1 coln2 coln3
+0
+4
+0 71 0 1
+0 88 2 1
+0 72 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln2 celln1 coln3 coln4
+0
+4
+0 71 0 1
+0 88 2 1
+0 72 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln2 celln1 coln4 coln5
+0
+4
+0 71 0 1
+0 88 2 1
+0 72 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln2 celln1 coln5 coln6
+0
+4
+0 71 0 1
+0 88 2 1
+0 72 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln2 celln1 coln6 coln7
+0
+4
+0 71 0 1
+0 88 2 1
+0 72 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln2 celln1 coln7 coln8
+0
+4
+0 71 0 1
+0 88 2 1
+0 72 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln3 celln2 coln0 coln1
+0
+4
+0 71 0 1
+0 88 3 2
+0 72 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln3 celln2 coln1 coln2
+0
+4
+0 71 0 1
+0 88 3 2
+0 72 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln3 celln2 coln2 coln3
+0
+4
+0 71 0 1
+0 88 3 2
+0 72 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln3 celln2 coln3 coln4
+0
+4
+0 71 0 1
+0 88 3 2
+0 72 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln3 celln2 coln4 coln5
+0
+4
+0 71 0 1
+0 88 3 2
+0 72 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln3 celln2 coln5 coln6
+0
+4
+0 71 0 1
+0 88 3 2
+0 72 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln3 celln2 coln6 coln7
+0
+4
+0 71 0 1
+0 88 3 2
+0 72 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h8 celln3 celln2 coln7 coln8
+0
+4
+0 71 0 1
+0 88 3 2
+0 72 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln1 celln0 coln0 coln1
+0
+4
+0 50 0 1
+0 88 1 0
+0 81 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln1 celln0 coln1 coln2
+0
+4
+0 50 0 1
+0 88 1 0
+0 81 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln1 celln0 coln2 coln3
+0
+4
+0 50 0 1
+0 88 1 0
+0 81 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln1 celln0 coln3 coln4
+0
+4
+0 50 0 1
+0 88 1 0
+0 81 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln1 celln0 coln4 coln5
+0
+4
+0 50 0 1
+0 88 1 0
+0 81 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln1 celln0 coln5 coln6
+0
+4
+0 50 0 1
+0 88 1 0
+0 81 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln1 celln0 coln6 coln7
+0
+4
+0 50 0 1
+0 88 1 0
+0 81 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln1 celln0 coln7 coln8
+0
+4
+0 50 0 1
+0 88 1 0
+0 81 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln2 celln1 coln0 coln1
+0
+4
+0 50 0 1
+0 88 2 1
+0 81 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln2 celln1 coln1 coln2
+0
+4
+0 50 0 1
+0 88 2 1
+0 81 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln2 celln1 coln2 coln3
+0
+4
+0 50 0 1
+0 88 2 1
+0 81 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln2 celln1 coln3 coln4
+0
+4
+0 50 0 1
+0 88 2 1
+0 81 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln2 celln1 coln4 coln5
+0
+4
+0 50 0 1
+0 88 2 1
+0 81 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln2 celln1 coln5 coln6
+0
+4
+0 50 0 1
+0 88 2 1
+0 81 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln2 celln1 coln6 coln7
+0
+4
+0 50 0 1
+0 88 2 1
+0 81 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln2 celln1 coln7 coln8
+0
+4
+0 50 0 1
+0 88 2 1
+0 81 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln3 celln2 coln0 coln1
+0
+4
+0 50 0 1
+0 88 3 2
+0 81 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln3 celln2 coln1 coln2
+0
+4
+0 50 0 1
+0 88 3 2
+0 81 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln3 celln2 coln2 coln3
+0
+4
+0 50 0 1
+0 88 3 2
+0 81 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln3 celln2 coln3 coln4
+0
+4
+0 50 0 1
+0 88 3 2
+0 81 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln3 celln2 coln4 coln5
+0
+4
+0 50 0 1
+0 88 3 2
+0 81 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln3 celln2 coln5 coln6
+0
+4
+0 50 0 1
+0 88 3 2
+0 81 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln3 celln2 coln6 coln7
+0
+4
+0 50 0 1
+0 88 3 2
+0 81 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b h9 celln3 celln2 coln7 coln8
+0
+4
+0 50 0 1
+0 88 3 2
+0 81 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b ha celln1 celln0 coln0 coln1
+0
+4
+0 9 0 1
+0 88 1 0
+0 10 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b ha celln1 celln0 coln1 coln2
+0
+4
+0 9 0 1
+0 88 1 0
+0 10 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b ha celln1 celln0 coln2 coln3
+0
+4
+0 9 0 1
+0 88 1 0
+0 10 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b ha celln1 celln0 coln3 coln4
+0
+4
+0 9 0 1
+0 88 1 0
+0 10 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b ha celln1 celln0 coln4 coln5
+0
+4
+0 9 0 1
+0 88 1 0
+0 10 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b ha celln1 celln0 coln5 coln6
+0
+4
+0 9 0 1
+0 88 1 0
+0 10 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b ha celln1 celln0 coln6 coln7
+0
+4
+0 9 0 1
+0 88 1 0
+0 10 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b ha celln1 celln0 coln7 coln8
+0
+4
+0 9 0 1
+0 88 1 0
+0 10 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b ha celln2 celln1 coln0 coln1
+0
+4
+0 9 0 1
+0 88 2 1
+0 10 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b ha celln2 celln1 coln1 coln2
+0
+4
+0 9 0 1
+0 88 2 1
+0 10 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b ha celln2 celln1 coln2 coln3
+0
+4
+0 9 0 1
+0 88 2 1
+0 10 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b ha celln2 celln1 coln3 coln4
+0
+4
+0 9 0 1
+0 88 2 1
+0 10 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b ha celln2 celln1 coln4 coln5
+0
+4
+0 9 0 1
+0 88 2 1
+0 10 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b ha celln2 celln1 coln5 coln6
+0
+4
+0 9 0 1
+0 88 2 1
+0 10 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b ha celln2 celln1 coln6 coln7
+0
+4
+0 9 0 1
+0 88 2 1
+0 10 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b ha celln2 celln1 coln7 coln8
+0
+4
+0 9 0 1
+0 88 2 1
+0 10 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b ha celln3 celln2 coln0 coln1
+0
+4
+0 9 0 1
+0 88 3 2
+0 10 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b ha celln3 celln2 coln1 coln2
+0
+4
+0 9 0 1
+0 88 3 2
+0 10 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b ha celln3 celln2 coln2 coln3
+0
+4
+0 9 0 1
+0 88 3 2
+0 10 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b ha celln3 celln2 coln3 coln4
+0
+4
+0 9 0 1
+0 88 3 2
+0 10 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b ha celln3 celln2 coln4 coln5
+0
+4
+0 9 0 1
+0 88 3 2
+0 10 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b ha celln3 celln2 coln5 coln6
+0
+4
+0 9 0 1
+0 88 3 2
+0 10 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b ha celln3 celln2 coln6 coln7
+0
+4
+0 9 0 1
+0 88 3 2
+0 10 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b ha celln3 celln2 coln7 coln8
+0
+4
+0 9 0 1
+0 88 3 2
+0 10 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln1 celln0 coln0 coln1
+0
+4
+0 87 0 1
+0 88 1 0
+0 86 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln1 celln0 coln1 coln2
+0
+4
+0 87 0 1
+0 88 1 0
+0 86 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln1 celln0 coln2 coln3
+0
+4
+0 87 0 1
+0 88 1 0
+0 86 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln1 celln0 coln3 coln4
+0
+4
+0 87 0 1
+0 88 1 0
+0 86 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln1 celln0 coln4 coln5
+0
+4
+0 87 0 1
+0 88 1 0
+0 86 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln1 celln0 coln5 coln6
+0
+4
+0 87 0 1
+0 88 1 0
+0 86 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln1 celln0 coln6 coln7
+0
+4
+0 87 0 1
+0 88 1 0
+0 86 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln1 celln0 coln7 coln8
+0
+4
+0 87 0 1
+0 88 1 0
+0 86 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln2 celln1 coln0 coln1
+0
+4
+0 87 0 1
+0 88 2 1
+0 86 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln2 celln1 coln1 coln2
+0
+4
+0 87 0 1
+0 88 2 1
+0 86 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln2 celln1 coln2 coln3
+0
+4
+0 87 0 1
+0 88 2 1
+0 86 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln2 celln1 coln3 coln4
+0
+4
+0 87 0 1
+0 88 2 1
+0 86 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln2 celln1 coln4 coln5
+0
+4
+0 87 0 1
+0 88 2 1
+0 86 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln2 celln1 coln5 coln6
+0
+4
+0 87 0 1
+0 88 2 1
+0 86 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln2 celln1 coln6 coln7
+0
+4
+0 87 0 1
+0 88 2 1
+0 86 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln2 celln1 coln7 coln8
+0
+4
+0 87 0 1
+0 88 2 1
+0 86 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln3 celln2 coln0 coln1
+0
+4
+0 87 0 1
+0 88 3 2
+0 86 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln3 celln2 coln1 coln2
+0
+4
+0 87 0 1
+0 88 3 2
+0 86 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln3 celln2 coln2 coln3
+0
+4
+0 87 0 1
+0 88 3 2
+0 86 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln3 celln2 coln3 coln4
+0
+4
+0 87 0 1
+0 88 3 2
+0 86 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln3 celln2 coln4 coln5
+0
+4
+0 87 0 1
+0 88 3 2
+0 86 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln3 celln2 coln5 coln6
+0
+4
+0 87 0 1
+0 88 3 2
+0 86 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln3 celln2 coln6 coln7
+0
+4
+0 87 0 1
+0 88 3 2
+0 86 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s10 celln3 celln2 coln7 coln8
+0
+4
+0 87 0 1
+0 88 3 2
+0 86 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln1 celln0 coln0 coln1
+0
+4
+0 15 0 1
+0 88 1 0
+0 93 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln1 celln0 coln1 coln2
+0
+4
+0 15 0 1
+0 88 1 0
+0 93 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln1 celln0 coln2 coln3
+0
+4
+0 15 0 1
+0 88 1 0
+0 93 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln1 celln0 coln3 coln4
+0
+4
+0 15 0 1
+0 88 1 0
+0 93 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln1 celln0 coln4 coln5
+0
+4
+0 15 0 1
+0 88 1 0
+0 93 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln1 celln0 coln5 coln6
+0
+4
+0 15 0 1
+0 88 1 0
+0 93 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln1 celln0 coln6 coln7
+0
+4
+0 15 0 1
+0 88 1 0
+0 93 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln1 celln0 coln7 coln8
+0
+4
+0 15 0 1
+0 88 1 0
+0 93 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln2 celln1 coln0 coln1
+0
+4
+0 15 0 1
+0 88 2 1
+0 93 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln2 celln1 coln1 coln2
+0
+4
+0 15 0 1
+0 88 2 1
+0 93 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln2 celln1 coln2 coln3
+0
+4
+0 15 0 1
+0 88 2 1
+0 93 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln2 celln1 coln3 coln4
+0
+4
+0 15 0 1
+0 88 2 1
+0 93 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln2 celln1 coln4 coln5
+0
+4
+0 15 0 1
+0 88 2 1
+0 93 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln2 celln1 coln5 coln6
+0
+4
+0 15 0 1
+0 88 2 1
+0 93 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln2 celln1 coln6 coln7
+0
+4
+0 15 0 1
+0 88 2 1
+0 93 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln2 celln1 coln7 coln8
+0
+4
+0 15 0 1
+0 88 2 1
+0 93 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln3 celln2 coln0 coln1
+0
+4
+0 15 0 1
+0 88 3 2
+0 93 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln3 celln2 coln1 coln2
+0
+4
+0 15 0 1
+0 88 3 2
+0 93 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln3 celln2 coln2 coln3
+0
+4
+0 15 0 1
+0 88 3 2
+0 93 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln3 celln2 coln3 coln4
+0
+4
+0 15 0 1
+0 88 3 2
+0 93 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln3 celln2 coln4 coln5
+0
+4
+0 15 0 1
+0 88 3 2
+0 93 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln3 celln2 coln5 coln6
+0
+4
+0 15 0 1
+0 88 3 2
+0 93 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln3 celln2 coln6 coln7
+0
+4
+0 15 0 1
+0 88 3 2
+0 93 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s11 celln3 celln2 coln7 coln8
+0
+4
+0 15 0 1
+0 88 3 2
+0 93 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln1 celln0 coln0 coln1
+0
+4
+0 20 0 1
+0 88 1 0
+0 19 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln1 celln0 coln1 coln2
+0
+4
+0 20 0 1
+0 88 1 0
+0 19 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln1 celln0 coln2 coln3
+0
+4
+0 20 0 1
+0 88 1 0
+0 19 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln1 celln0 coln3 coln4
+0
+4
+0 20 0 1
+0 88 1 0
+0 19 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln1 celln0 coln4 coln5
+0
+4
+0 20 0 1
+0 88 1 0
+0 19 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln1 celln0 coln5 coln6
+0
+4
+0 20 0 1
+0 88 1 0
+0 19 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln1 celln0 coln6 coln7
+0
+4
+0 20 0 1
+0 88 1 0
+0 19 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln1 celln0 coln7 coln8
+0
+4
+0 20 0 1
+0 88 1 0
+0 19 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln2 celln1 coln0 coln1
+0
+4
+0 20 0 1
+0 88 2 1
+0 19 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln2 celln1 coln1 coln2
+0
+4
+0 20 0 1
+0 88 2 1
+0 19 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln2 celln1 coln2 coln3
+0
+4
+0 20 0 1
+0 88 2 1
+0 19 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln2 celln1 coln3 coln4
+0
+4
+0 20 0 1
+0 88 2 1
+0 19 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln2 celln1 coln4 coln5
+0
+4
+0 20 0 1
+0 88 2 1
+0 19 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln2 celln1 coln5 coln6
+0
+4
+0 20 0 1
+0 88 2 1
+0 19 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln2 celln1 coln6 coln7
+0
+4
+0 20 0 1
+0 88 2 1
+0 19 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln2 celln1 coln7 coln8
+0
+4
+0 20 0 1
+0 88 2 1
+0 19 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln3 celln2 coln0 coln1
+0
+4
+0 20 0 1
+0 88 3 2
+0 19 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln3 celln2 coln1 coln2
+0
+4
+0 20 0 1
+0 88 3 2
+0 19 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln3 celln2 coln2 coln3
+0
+4
+0 20 0 1
+0 88 3 2
+0 19 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln3 celln2 coln3 coln4
+0
+4
+0 20 0 1
+0 88 3 2
+0 19 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln3 celln2 coln4 coln5
+0
+4
+0 20 0 1
+0 88 3 2
+0 19 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln3 celln2 coln5 coln6
+0
+4
+0 20 0 1
+0 88 3 2
+0 19 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln3 celln2 coln6 coln7
+0
+4
+0 20 0 1
+0 88 3 2
+0 19 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s2 celln3 celln2 coln7 coln8
+0
+4
+0 20 0 1
+0 88 3 2
+0 19 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln1 celln0 coln0 coln1
+0
+4
+0 24 0 1
+0 88 1 0
+0 25 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln1 celln0 coln1 coln2
+0
+4
+0 24 0 1
+0 88 1 0
+0 25 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln1 celln0 coln2 coln3
+0
+4
+0 24 0 1
+0 88 1 0
+0 25 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln1 celln0 coln3 coln4
+0
+4
+0 24 0 1
+0 88 1 0
+0 25 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln1 celln0 coln4 coln5
+0
+4
+0 24 0 1
+0 88 1 0
+0 25 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln1 celln0 coln5 coln6
+0
+4
+0 24 0 1
+0 88 1 0
+0 25 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln1 celln0 coln6 coln7
+0
+4
+0 24 0 1
+0 88 1 0
+0 25 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln1 celln0 coln7 coln8
+0
+4
+0 24 0 1
+0 88 1 0
+0 25 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln2 celln1 coln0 coln1
+0
+4
+0 24 0 1
+0 88 2 1
+0 25 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln2 celln1 coln1 coln2
+0
+4
+0 24 0 1
+0 88 2 1
+0 25 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln2 celln1 coln2 coln3
+0
+4
+0 24 0 1
+0 88 2 1
+0 25 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln2 celln1 coln3 coln4
+0
+4
+0 24 0 1
+0 88 2 1
+0 25 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln2 celln1 coln4 coln5
+0
+4
+0 24 0 1
+0 88 2 1
+0 25 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln2 celln1 coln5 coln6
+0
+4
+0 24 0 1
+0 88 2 1
+0 25 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln2 celln1 coln6 coln7
+0
+4
+0 24 0 1
+0 88 2 1
+0 25 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln2 celln1 coln7 coln8
+0
+4
+0 24 0 1
+0 88 2 1
+0 25 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln3 celln2 coln0 coln1
+0
+4
+0 24 0 1
+0 88 3 2
+0 25 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln3 celln2 coln1 coln2
+0
+4
+0 24 0 1
+0 88 3 2
+0 25 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln3 celln2 coln2 coln3
+0
+4
+0 24 0 1
+0 88 3 2
+0 25 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln3 celln2 coln3 coln4
+0
+4
+0 24 0 1
+0 88 3 2
+0 25 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln3 celln2 coln4 coln5
+0
+4
+0 24 0 1
+0 88 3 2
+0 25 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln3 celln2 coln5 coln6
+0
+4
+0 24 0 1
+0 88 3 2
+0 25 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln3 celln2 coln6 coln7
+0
+4
+0 24 0 1
+0 88 3 2
+0 25 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s3 celln3 celln2 coln7 coln8
+0
+4
+0 24 0 1
+0 88 3 2
+0 25 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln1 celln0 coln0 coln1
+0
+4
+0 26 0 1
+0 88 1 0
+0 29 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln1 celln0 coln1 coln2
+0
+4
+0 26 0 1
+0 88 1 0
+0 29 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln1 celln0 coln2 coln3
+0
+4
+0 26 0 1
+0 88 1 0
+0 29 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln1 celln0 coln3 coln4
+0
+4
+0 26 0 1
+0 88 1 0
+0 29 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln1 celln0 coln4 coln5
+0
+4
+0 26 0 1
+0 88 1 0
+0 29 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln1 celln0 coln5 coln6
+0
+4
+0 26 0 1
+0 88 1 0
+0 29 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln1 celln0 coln6 coln7
+0
+4
+0 26 0 1
+0 88 1 0
+0 29 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln1 celln0 coln7 coln8
+0
+4
+0 26 0 1
+0 88 1 0
+0 29 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln2 celln1 coln0 coln1
+0
+4
+0 26 0 1
+0 88 2 1
+0 29 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln2 celln1 coln1 coln2
+0
+4
+0 26 0 1
+0 88 2 1
+0 29 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln2 celln1 coln2 coln3
+0
+4
+0 26 0 1
+0 88 2 1
+0 29 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln2 celln1 coln3 coln4
+0
+4
+0 26 0 1
+0 88 2 1
+0 29 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln2 celln1 coln4 coln5
+0
+4
+0 26 0 1
+0 88 2 1
+0 29 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln2 celln1 coln5 coln6
+0
+4
+0 26 0 1
+0 88 2 1
+0 29 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln2 celln1 coln6 coln7
+0
+4
+0 26 0 1
+0 88 2 1
+0 29 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln2 celln1 coln7 coln8
+0
+4
+0 26 0 1
+0 88 2 1
+0 29 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln3 celln2 coln0 coln1
+0
+4
+0 26 0 1
+0 88 3 2
+0 29 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln3 celln2 coln1 coln2
+0
+4
+0 26 0 1
+0 88 3 2
+0 29 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln3 celln2 coln2 coln3
+0
+4
+0 26 0 1
+0 88 3 2
+0 29 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln3 celln2 coln3 coln4
+0
+4
+0 26 0 1
+0 88 3 2
+0 29 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln3 celln2 coln4 coln5
+0
+4
+0 26 0 1
+0 88 3 2
+0 29 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln3 celln2 coln5 coln6
+0
+4
+0 26 0 1
+0 88 3 2
+0 29 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln3 celln2 coln6 coln7
+0
+4
+0 26 0 1
+0 88 3 2
+0 29 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s4 celln3 celln2 coln7 coln8
+0
+4
+0 26 0 1
+0 88 3 2
+0 29 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln1 celln0 coln0 coln1
+0
+4
+0 45 0 1
+0 88 1 0
+0 44 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln1 celln0 coln1 coln2
+0
+4
+0 45 0 1
+0 88 1 0
+0 44 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln1 celln0 coln2 coln3
+0
+4
+0 45 0 1
+0 88 1 0
+0 44 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln1 celln0 coln3 coln4
+0
+4
+0 45 0 1
+0 88 1 0
+0 44 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln1 celln0 coln4 coln5
+0
+4
+0 45 0 1
+0 88 1 0
+0 44 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln1 celln0 coln5 coln6
+0
+4
+0 45 0 1
+0 88 1 0
+0 44 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln1 celln0 coln6 coln7
+0
+4
+0 45 0 1
+0 88 1 0
+0 44 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln1 celln0 coln7 coln8
+0
+4
+0 45 0 1
+0 88 1 0
+0 44 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln2 celln1 coln0 coln1
+0
+4
+0 45 0 1
+0 88 2 1
+0 44 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln2 celln1 coln1 coln2
+0
+4
+0 45 0 1
+0 88 2 1
+0 44 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln2 celln1 coln2 coln3
+0
+4
+0 45 0 1
+0 88 2 1
+0 44 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln2 celln1 coln3 coln4
+0
+4
+0 45 0 1
+0 88 2 1
+0 44 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln2 celln1 coln4 coln5
+0
+4
+0 45 0 1
+0 88 2 1
+0 44 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln2 celln1 coln5 coln6
+0
+4
+0 45 0 1
+0 88 2 1
+0 44 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln2 celln1 coln6 coln7
+0
+4
+0 45 0 1
+0 88 2 1
+0 44 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln2 celln1 coln7 coln8
+0
+4
+0 45 0 1
+0 88 2 1
+0 44 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln3 celln2 coln0 coln1
+0
+4
+0 45 0 1
+0 88 3 2
+0 44 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln3 celln2 coln1 coln2
+0
+4
+0 45 0 1
+0 88 3 2
+0 44 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln3 celln2 coln2 coln3
+0
+4
+0 45 0 1
+0 88 3 2
+0 44 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln3 celln2 coln3 coln4
+0
+4
+0 45 0 1
+0 88 3 2
+0 44 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln3 celln2 coln4 coln5
+0
+4
+0 45 0 1
+0 88 3 2
+0 44 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln3 celln2 coln5 coln6
+0
+4
+0 45 0 1
+0 88 3 2
+0 44 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln3 celln2 coln6 coln7
+0
+4
+0 45 0 1
+0 88 3 2
+0 44 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s5 celln3 celln2 coln7 coln8
+0
+4
+0 45 0 1
+0 88 3 2
+0 44 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln1 celln0 coln0 coln1
+0
+4
+0 47 0 1
+0 88 1 0
+0 46 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln1 celln0 coln1 coln2
+0
+4
+0 47 0 1
+0 88 1 0
+0 46 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln1 celln0 coln2 coln3
+0
+4
+0 47 0 1
+0 88 1 0
+0 46 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln1 celln0 coln3 coln4
+0
+4
+0 47 0 1
+0 88 1 0
+0 46 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln1 celln0 coln4 coln5
+0
+4
+0 47 0 1
+0 88 1 0
+0 46 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln1 celln0 coln5 coln6
+0
+4
+0 47 0 1
+0 88 1 0
+0 46 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln1 celln0 coln6 coln7
+0
+4
+0 47 0 1
+0 88 1 0
+0 46 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln1 celln0 coln7 coln8
+0
+4
+0 47 0 1
+0 88 1 0
+0 46 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln2 celln1 coln0 coln1
+0
+4
+0 47 0 1
+0 88 2 1
+0 46 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln2 celln1 coln1 coln2
+0
+4
+0 47 0 1
+0 88 2 1
+0 46 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln2 celln1 coln2 coln3
+0
+4
+0 47 0 1
+0 88 2 1
+0 46 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln2 celln1 coln3 coln4
+0
+4
+0 47 0 1
+0 88 2 1
+0 46 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln2 celln1 coln4 coln5
+0
+4
+0 47 0 1
+0 88 2 1
+0 46 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln2 celln1 coln5 coln6
+0
+4
+0 47 0 1
+0 88 2 1
+0 46 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln2 celln1 coln6 coln7
+0
+4
+0 47 0 1
+0 88 2 1
+0 46 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln2 celln1 coln7 coln8
+0
+4
+0 47 0 1
+0 88 2 1
+0 46 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln3 celln2 coln0 coln1
+0
+4
+0 47 0 1
+0 88 3 2
+0 46 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln3 celln2 coln1 coln2
+0
+4
+0 47 0 1
+0 88 3 2
+0 46 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln3 celln2 coln2 coln3
+0
+4
+0 47 0 1
+0 88 3 2
+0 46 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln3 celln2 coln3 coln4
+0
+4
+0 47 0 1
+0 88 3 2
+0 46 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln3 celln2 coln4 coln5
+0
+4
+0 47 0 1
+0 88 3 2
+0 46 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln3 celln2 coln5 coln6
+0
+4
+0 47 0 1
+0 88 3 2
+0 46 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln3 celln2 coln6 coln7
+0
+4
+0 47 0 1
+0 88 3 2
+0 46 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s6 celln3 celln2 coln7 coln8
+0
+4
+0 47 0 1
+0 88 3 2
+0 46 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln1 celln0 coln0 coln1
+0
+4
+0 73 0 1
+0 88 1 0
+0 74 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln1 celln0 coln1 coln2
+0
+4
+0 73 0 1
+0 88 1 0
+0 74 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln1 celln0 coln2 coln3
+0
+4
+0 73 0 1
+0 88 1 0
+0 74 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln1 celln0 coln3 coln4
+0
+4
+0 73 0 1
+0 88 1 0
+0 74 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln1 celln0 coln4 coln5
+0
+4
+0 73 0 1
+0 88 1 0
+0 74 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln1 celln0 coln5 coln6
+0
+4
+0 73 0 1
+0 88 1 0
+0 74 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln1 celln0 coln6 coln7
+0
+4
+0 73 0 1
+0 88 1 0
+0 74 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln1 celln0 coln7 coln8
+0
+4
+0 73 0 1
+0 88 1 0
+0 74 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln2 celln1 coln0 coln1
+0
+4
+0 73 0 1
+0 88 2 1
+0 74 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln2 celln1 coln1 coln2
+0
+4
+0 73 0 1
+0 88 2 1
+0 74 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln2 celln1 coln2 coln3
+0
+4
+0 73 0 1
+0 88 2 1
+0 74 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln2 celln1 coln3 coln4
+0
+4
+0 73 0 1
+0 88 2 1
+0 74 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln2 celln1 coln4 coln5
+0
+4
+0 73 0 1
+0 88 2 1
+0 74 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln2 celln1 coln5 coln6
+0
+4
+0 73 0 1
+0 88 2 1
+0 74 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln2 celln1 coln6 coln7
+0
+4
+0 73 0 1
+0 88 2 1
+0 74 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln2 celln1 coln7 coln8
+0
+4
+0 73 0 1
+0 88 2 1
+0 74 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln3 celln2 coln0 coln1
+0
+4
+0 73 0 1
+0 88 3 2
+0 74 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln3 celln2 coln1 coln2
+0
+4
+0 73 0 1
+0 88 3 2
+0 74 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln3 celln2 coln2 coln3
+0
+4
+0 73 0 1
+0 88 3 2
+0 74 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln3 celln2 coln3 coln4
+0
+4
+0 73 0 1
+0 88 3 2
+0 74 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln3 celln2 coln4 coln5
+0
+4
+0 73 0 1
+0 88 3 2
+0 74 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln3 celln2 coln5 coln6
+0
+4
+0 73 0 1
+0 88 3 2
+0 74 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln3 celln2 coln6 coln7
+0
+4
+0 73 0 1
+0 88 3 2
+0 74 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s7 celln3 celln2 coln7 coln8
+0
+4
+0 73 0 1
+0 88 3 2
+0 74 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln1 celln0 coln0 coln1
+0
+4
+0 80 0 1
+0 88 1 0
+0 79 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln1 celln0 coln1 coln2
+0
+4
+0 80 0 1
+0 88 1 0
+0 79 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln1 celln0 coln2 coln3
+0
+4
+0 80 0 1
+0 88 1 0
+0 79 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln1 celln0 coln3 coln4
+0
+4
+0 80 0 1
+0 88 1 0
+0 79 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln1 celln0 coln4 coln5
+0
+4
+0 80 0 1
+0 88 1 0
+0 79 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln1 celln0 coln5 coln6
+0
+4
+0 80 0 1
+0 88 1 0
+0 79 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln1 celln0 coln6 coln7
+0
+4
+0 80 0 1
+0 88 1 0
+0 79 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln1 celln0 coln7 coln8
+0
+4
+0 80 0 1
+0 88 1 0
+0 79 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln2 celln1 coln0 coln1
+0
+4
+0 80 0 1
+0 88 2 1
+0 79 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln2 celln1 coln1 coln2
+0
+4
+0 80 0 1
+0 88 2 1
+0 79 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln2 celln1 coln2 coln3
+0
+4
+0 80 0 1
+0 88 2 1
+0 79 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln2 celln1 coln3 coln4
+0
+4
+0 80 0 1
+0 88 2 1
+0 79 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln2 celln1 coln4 coln5
+0
+4
+0 80 0 1
+0 88 2 1
+0 79 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln2 celln1 coln5 coln6
+0
+4
+0 80 0 1
+0 88 2 1
+0 79 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln2 celln1 coln6 coln7
+0
+4
+0 80 0 1
+0 88 2 1
+0 79 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln2 celln1 coln7 coln8
+0
+4
+0 80 0 1
+0 88 2 1
+0 79 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln3 celln2 coln0 coln1
+0
+4
+0 80 0 1
+0 88 3 2
+0 79 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln3 celln2 coln1 coln2
+0
+4
+0 80 0 1
+0 88 3 2
+0 79 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln3 celln2 coln2 coln3
+0
+4
+0 80 0 1
+0 88 3 2
+0 79 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln3 celln2 coln3 coln4
+0
+4
+0 80 0 1
+0 88 3 2
+0 79 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln3 celln2 coln4 coln5
+0
+4
+0 80 0 1
+0 88 3 2
+0 79 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln3 celln2 coln5 coln6
+0
+4
+0 80 0 1
+0 88 3 2
+0 79 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln3 celln2 coln6 coln7
+0
+4
+0 80 0 1
+0 88 3 2
+0 79 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s8 celln3 celln2 coln7 coln8
+0
+4
+0 80 0 1
+0 88 3 2
+0 79 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln1 celln0 coln0 coln1
+0
+4
+0 49 0 1
+0 88 1 0
+0 78 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln1 celln0 coln1 coln2
+0
+4
+0 49 0 1
+0 88 1 0
+0 78 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln1 celln0 coln2 coln3
+0
+4
+0 49 0 1
+0 88 1 0
+0 78 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln1 celln0 coln3 coln4
+0
+4
+0 49 0 1
+0 88 1 0
+0 78 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln1 celln0 coln4 coln5
+0
+4
+0 49 0 1
+0 88 1 0
+0 78 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln1 celln0 coln5 coln6
+0
+4
+0 49 0 1
+0 88 1 0
+0 78 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln1 celln0 coln6 coln7
+0
+4
+0 49 0 1
+0 88 1 0
+0 78 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln1 celln0 coln7 coln8
+0
+4
+0 49 0 1
+0 88 1 0
+0 78 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln2 celln1 coln0 coln1
+0
+4
+0 49 0 1
+0 88 2 1
+0 78 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln2 celln1 coln1 coln2
+0
+4
+0 49 0 1
+0 88 2 1
+0 78 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln2 celln1 coln2 coln3
+0
+4
+0 49 0 1
+0 88 2 1
+0 78 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln2 celln1 coln3 coln4
+0
+4
+0 49 0 1
+0 88 2 1
+0 78 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln2 celln1 coln4 coln5
+0
+4
+0 49 0 1
+0 88 2 1
+0 78 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln2 celln1 coln5 coln6
+0
+4
+0 49 0 1
+0 88 2 1
+0 78 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln2 celln1 coln6 coln7
+0
+4
+0 49 0 1
+0 88 2 1
+0 78 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln2 celln1 coln7 coln8
+0
+4
+0 49 0 1
+0 88 2 1
+0 78 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln3 celln2 coln0 coln1
+0
+4
+0 49 0 1
+0 88 3 2
+0 78 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln3 celln2 coln1 coln2
+0
+4
+0 49 0 1
+0 88 3 2
+0 78 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln3 celln2 coln2 coln3
+0
+4
+0 49 0 1
+0 88 3 2
+0 78 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln3 celln2 coln3 coln4
+0
+4
+0 49 0 1
+0 88 3 2
+0 78 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln3 celln2 coln4 coln5
+0
+4
+0 49 0 1
+0 88 3 2
+0 78 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln3 celln2 coln5 coln6
+0
+4
+0 49 0 1
+0 88 3 2
+0 78 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln3 celln2 coln6 coln7
+0
+4
+0 49 0 1
+0 88 3 2
+0 78 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b s9 celln3 celln2 coln7 coln8
+0
+4
+0 49 0 1
+0 88 3 2
+0 78 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b sa celln1 celln0 coln0 coln1
+0
+4
+0 7 0 1
+0 88 1 0
+0 8 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b sa celln1 celln0 coln1 coln2
+0
+4
+0 7 0 1
+0 88 1 0
+0 8 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b sa celln1 celln0 coln2 coln3
+0
+4
+0 7 0 1
+0 88 1 0
+0 8 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b sa celln1 celln0 coln3 coln4
+0
+4
+0 7 0 1
+0 88 1 0
+0 8 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b sa celln1 celln0 coln4 coln5
+0
+4
+0 7 0 1
+0 88 1 0
+0 8 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b sa celln1 celln0 coln5 coln6
+0
+4
+0 7 0 1
+0 88 1 0
+0 8 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b sa celln1 celln0 coln6 coln7
+0
+4
+0 7 0 1
+0 88 1 0
+0 8 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b sa celln1 celln0 coln7 coln8
+0
+4
+0 7 0 1
+0 88 1 0
+0 8 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b sa celln2 celln1 coln0 coln1
+0
+4
+0 7 0 1
+0 88 2 1
+0 8 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b sa celln2 celln1 coln1 coln2
+0
+4
+0 7 0 1
+0 88 2 1
+0 8 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b sa celln2 celln1 coln2 coln3
+0
+4
+0 7 0 1
+0 88 2 1
+0 8 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b sa celln2 celln1 coln3 coln4
+0
+4
+0 7 0 1
+0 88 2 1
+0 8 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b sa celln2 celln1 coln4 coln5
+0
+4
+0 7 0 1
+0 88 2 1
+0 8 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b sa celln2 celln1 coln5 coln6
+0
+4
+0 7 0 1
+0 88 2 1
+0 8 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b sa celln2 celln1 coln6 coln7
+0
+4
+0 7 0 1
+0 88 2 1
+0 8 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b sa celln2 celln1 coln7 coln8
+0
+4
+0 7 0 1
+0 88 2 1
+0 8 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtofree-b sa celln3 celln2 coln0 coln1
+0
+4
+0 7 0 1
+0 88 3 2
+0 8 0 2
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtofree-b sa celln3 celln2 coln1 coln2
+0
+4
+0 7 0 1
+0 88 3 2
+0 8 0 2
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtofree-b sa celln3 celln2 coln2 coln3
+0
+4
+0 7 0 1
+0 88 3 2
+0 8 0 2
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtofree-b sa celln3 celln2 coln3 coln4
+0
+4
+0 7 0 1
+0 88 3 2
+0 8 0 2
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtofree-b sa celln3 celln2 coln4 coln5
+0
+4
+0 7 0 1
+0 88 3 2
+0 8 0 2
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtofree-b sa celln3 celln2 coln5 coln6
+0
+4
+0 7 0 1
+0 88 3 2
+0 8 0 2
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtofree-b sa celln3 celln2 coln6 coln7
+0
+4
+0 7 0 1
+0 88 3 2
+0 8 0 2
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtofree-b sa celln3 celln2 coln7 coln8
+0
+4
+0 7 0 1
+0 88 3 2
+0 8 0 2
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome c10 d11 c n10 c9 n9
+0
+3
+0 84 0 1
+0 77 1 6
+0 90 3 0
+1
+end_operator
+begin_operator
+sendtohome c10 h11 c n10 c9 n9
+0
+3
+0 84 0 1
+0 77 1 6
+0 91 3 0
+1
+end_operator
+begin_operator
+sendtohome c10 s9 c n10 c9 n9
+0
+3
+0 84 0 1
+0 77 1 6
+0 78 3 0
+1
+end_operator
+begin_operator
+sendtohome c11 ha c n11 c10 n10
+0
+3
+0 84 1 6
+0 92 0 1
+0 10 3 0
+1
+end_operator
+begin_operator
+sendtohome c2 c4 c n2 ca n1
+0
+4
+0 23 -1 1
+0 16 0 1
+0 32 3 0
+0 6 1 4
+1
+end_operator
+begin_operator
+sendtohome c2 d3 c n2 ca n1
+0
+4
+0 23 -1 1
+0 16 0 1
+0 6 1 4
+0 31 3 0
+1
+end_operator
+begin_operator
+sendtohome c2 h3 c n2 ca n1
+0
+4
+0 23 -1 1
+0 16 0 1
+0 6 1 4
+0 27 3 0
+1
+end_operator
+begin_operator
+sendtohome c3 d4 c n3 c2 n2
+0
+3
+0 23 1 3
+0 34 0 1
+0 42 3 0
+1
+end_operator
+begin_operator
+sendtohome c3 d5 c n3 c2 n2
+0
+3
+0 23 1 3
+0 34 0 1
+0 40 3 0
+1
+end_operator
+begin_operator
+sendtohome c3 h4 c n3 c2 n2
+0
+3
+0 23 1 3
+0 34 0 1
+0 36 3 0
+1
+end_operator
+begin_operator
+sendtohome c4 d5 c n4 c3 n3
+0
+3
+0 34 1 6
+0 32 0 1
+0 40 4 0
+1
+end_operator
+begin_operator
+sendtohome c4 h10 c n4 c3 n3
+0
+3
+0 34 1 6
+0 32 0 1
+0 82 3 0
+1
+end_operator
+begin_operator
+sendtohome c4 h5 c n4 c3 n3
+0
+3
+0 34 1 6
+0 32 0 1
+0 38 3 0
+1
+end_operator
+begin_operator
+sendtohome c5 c11 c n5 c4 n4
+0
+3
+0 92 3 0
+0 32 1 6
+0 56 0 1
+1
+end_operator
+begin_operator
+sendtohome c5 d6 c n5 c4 n4
+0
+3
+0 32 1 6
+0 56 0 1
+0 57 3 0
+1
+end_operator
+begin_operator
+sendtohome c5 h6 c n5 c4 n4
+0
+3
+0 32 1 6
+0 56 0 1
+0 58 3 0
+1
+end_operator
+begin_operator
+sendtohome c6 d7 c n6 c5 n5
+0
+3
+0 56 1 6
+0 62 0 1
+0 63 3 0
+1
+end_operator
+begin_operator
+sendtohome c6 h7 c n6 c5 n5
+0
+3
+0 56 1 6
+0 62 0 1
+0 60 3 0
+1
+end_operator
+begin_operator
+sendtohome c6 s10 c n6 c5 n5
+0
+3
+0 56 1 6
+0 62 0 1
+0 86 3 0
+1
+end_operator
+begin_operator
+sendtohome c7 d8 c n7 c6 n6
+0
+3
+0 62 1 6
+0 65 0 1
+0 75 3 0
+1
+end_operator
+begin_operator
+sendtohome c7 h8 c n7 c6 n6
+0
+3
+0 62 1 6
+0 65 0 1
+0 72 3 0
+1
+end_operator
+begin_operator
+sendtohome c7 s11 c n7 c6 n6
+0
+3
+0 62 1 6
+0 65 0 1
+0 93 3 0
+1
+end_operator
+begin_operator
+sendtohome c8 d9 c n8 c7 n7
+0
+3
+0 65 1 6
+0 67 0 1
+0 69 3 0
+1
+end_operator
+begin_operator
+sendtohome c8 h11 c n8 c7 n7
+0
+3
+0 65 1 6
+0 67 0 1
+0 91 4 0
+1
+end_operator
+begin_operator
+sendtohome c8 h9 c n8 c7 n7
+0
+3
+0 65 1 6
+0 67 0 1
+0 81 3 0
+1
+end_operator
+begin_operator
+sendtohome c9 d10 c n9 c8 n8
+0
+3
+0 67 1 6
+0 77 0 1
+0 70 3 0
+1
+end_operator
+begin_operator
+sendtohome c9 h10 c n9 c8 n8
+0
+3
+0 67 1 6
+0 77 0 1
+0 82 4 0
+1
+end_operator
+begin_operator
+sendtohome c9 s2 c n9 c8 n8
+0
+3
+0 67 1 6
+0 77 0 1
+0 19 3 0
+1
+end_operator
+begin_operator
+sendtohome ca s4 c n1 c0 n0
+0
+3
+0 6 0 1
+0 29 3 0
+0 0 0 1
+1
+end_operator
+begin_operator
+sendtohome d10 c11 d n10 d9 n9
+0
+3
+0 92 4 0
+0 70 0 1
+0 69 1 5
+1
+end_operator
+begin_operator
+sendtohome d10 h2 d n10 d9 n9
+0
+3
+0 70 0 1
+0 69 1 5
+0 21 3 0
+1
+end_operator
+begin_operator
+sendtohome d10 s11 d n10 d9 n9
+0
+3
+0 70 0 1
+0 69 1 5
+0 93 4 0
+1
+end_operator
+begin_operator
+sendtohome d2 c3 d n2 da n1
+0
+3
+0 34 3 0
+0 17 0 1
+0 12 1 4
+1
+end_operator
+begin_operator
+sendtohome d2 s3 d n2 da n1
+0
+3
+0 17 0 1
+0 12 1 4
+0 25 3 0
+1
+end_operator
+begin_operator
+sendtohome d3 c4 d n3 d2 n2
+0
+3
+0 32 4 0
+0 17 1 4
+0 31 0 1
+1
+end_operator
+begin_operator
+sendtohome d3 ca d n3 d2 n2
+0
+3
+0 6 3 0
+0 17 1 4
+0 31 0 1
+1
+end_operator
+begin_operator
+sendtohome d3 s4 d n3 d2 n2
+0
+3
+0 17 1 4
+0 31 0 1
+0 29 4 0
+1
+end_operator
+begin_operator
+sendtohome d4 c5 d n4 d3 n3
+0
+3
+0 56 3 0
+0 31 1 6
+0 42 0 1
+1
+end_operator
+begin_operator
+sendtohome d4 s5 d n4 d3 n3
+0
+3
+0 31 1 6
+0 42 0 1
+0 44 3 0
+1
+end_operator
+begin_operator
+sendtohome d4 s6 d n4 d3 n3
+0
+3
+0 31 1 6
+0 42 0 1
+0 46 3 0
+1
+end_operator
+begin_operator
+sendtohome d5 c6 d n5 d4 n4
+0
+3
+0 62 3 0
+0 42 1 6
+0 40 0 1
+1
+end_operator
+begin_operator
+sendtohome d5 c7 d n5 d4 n4
+0
+3
+0 65 3 0
+0 42 1 6
+0 40 0 1
+1
+end_operator
+begin_operator
+sendtohome d5 s6 d n5 d4 n4
+0
+3
+0 42 1 6
+0 40 0 1
+0 46 4 0
+1
+end_operator
+begin_operator
+sendtohome d6 c7 d n6 d5 n5
+0
+3
+0 65 4 0
+0 40 1 6
+0 57 0 1
+1
+end_operator
+begin_operator
+sendtohome d6 d4 d n6 d5 n5
+0
+3
+0 42 4 0
+0 40 1 6
+0 57 0 1
+1
+end_operator
+begin_operator
+sendtohome d6 s7 d n6 d5 n5
+0
+3
+0 40 1 6
+0 57 0 1
+0 74 3 0
+1
+end_operator
+begin_operator
+sendtohome d7 c8 d n7 d6 n6
+0
+3
+0 67 3 0
+0 57 1 6
+0 63 0 1
+1
+end_operator
+begin_operator
+sendtohome d7 h8 d n7 d6 n6
+0
+3
+0 57 1 6
+0 63 0 1
+0 72 4 0
+1
+end_operator
+begin_operator
+sendtohome d7 s8 d n7 d6 n6
+0
+3
+0 57 1 6
+0 63 0 1
+0 79 3 0
+1
+end_operator
+begin_operator
+sendtohome d8 c6 d n8 d7 n7
+0
+3
+0 62 4 0
+0 63 1 5
+0 75 0 1
+1
+end_operator
+begin_operator
+sendtohome d8 c9 d n8 d7 n7
+0
+3
+0 77 3 0
+0 63 1 5
+0 75 0 1
+1
+end_operator
+begin_operator
+sendtohome d8 s9 d n8 d7 n7
+0
+3
+0 63 1 5
+0 75 0 1
+0 78 4 0
+1
+end_operator
+begin_operator
+sendtohome d9 c10 d n9 d8 n8
+0
+3
+0 84 3 0
+0 75 1 6
+0 69 0 1
+1
+end_operator
+begin_operator
+sendtohome d9 s10 d n9 d8 n8
+0
+3
+0 75 1 6
+0 69 0 1
+0 86 4 0
+1
+end_operator
+begin_operator
+sendtohome d9 s3 d n9 d8 n8
+0
+3
+0 75 1 6
+0 69 0 1
+0 25 4 0
+1
+end_operator
+begin_operator
+sendtohome da h3 d n1 d0 n0
+0
+3
+0 12 0 1
+0 27 4 0
+0 3 0 1
+1
+end_operator
+begin_operator
+sendtohome h10 c11 h n10 h9 n9
+0
+3
+0 92 5 0
+0 82 0 1
+0 81 1 6
+1
+end_operator
+begin_operator
+sendtohome h10 c9 h n10 h9 n9
+0
+3
+0 77 4 0
+0 82 0 1
+0 81 1 6
+1
+end_operator
+begin_operator
+sendtohome h10 s11 h n10 h9 n9
+0
+3
+0 82 0 1
+0 81 1 6
+0 93 5 0
+1
+end_operator
+begin_operator
+sendtohome h11 s8 h n11 h10 n10
+0
+3
+0 82 1 6
+0 91 0 1
+0 79 4 0
+1
+end_operator
+begin_operator
+sendtohome h2 c3 h n2 ha n1
+0
+3
+0 34 4 0
+0 21 0 1
+0 10 1 4
+1
+end_operator
+begin_operator
+sendtohome h2 h5 h n2 ha n1
+0
+3
+0 21 0 1
+0 38 4 0
+0 10 1 4
+1
+end_operator
+begin_operator
+sendtohome h2 s3 h n2 ha n1
+0
+3
+0 21 0 1
+0 10 1 4
+0 25 5 0
+1
+end_operator
+begin_operator
+sendtohome h3 c4 h n3 h2 n2
+0
+3
+0 32 5 0
+0 21 1 4
+0 27 0 1
+1
+end_operator
+begin_operator
+sendtohome h3 s4 h n3 h2 n2
+0
+3
+0 21 1 4
+0 27 0 1
+0 29 5 0
+1
+end_operator
+begin_operator
+sendtohome h3 sa h n3 h2 n2
+0
+3
+0 21 1 4
+0 27 0 1
+0 8 3 0
+1
+end_operator
+begin_operator
+sendtohome h4 c5 h n4 h3 n3
+0
+3
+0 56 4 0
+0 27 1 6
+0 36 0 1
+1
+end_operator
+begin_operator
+sendtohome h4 d10 h n4 h3 n3
+0
+3
+0 70 4 0
+0 27 1 6
+0 36 0 1
+1
+end_operator
+begin_operator
+sendtohome h4 s5 h n4 h3 n3
+0
+3
+0 27 1 6
+0 36 0 1
+0 44 4 0
+1
+end_operator
+begin_operator
+sendtohome h5 c6 h n5 h4 n4
+0
+3
+0 62 5 0
+0 36 1 5
+0 38 0 1
+1
+end_operator
+begin_operator
+sendtohome h5 c8 h n5 h4 n4
+0
+3
+0 67 4 0
+0 36 1 5
+0 38 0 1
+1
+end_operator
+begin_operator
+sendtohome h5 s6 h n5 h4 n4
+0
+3
+0 36 1 5
+0 38 0 1
+0 46 5 0
+1
+end_operator
+begin_operator
+sendtohome h6 c7 h n6 h5 n5
+0
+3
+0 65 5 0
+0 38 1 6
+0 58 0 1
+1
+end_operator
+begin_operator
+sendtohome h6 d6 h n6 h5 n5
+0
+3
+0 57 4 0
+0 38 1 6
+0 58 0 1
+1
+end_operator
+begin_operator
+sendtohome h6 s7 h n6 h5 n5
+0
+3
+0 38 1 6
+0 58 0 1
+0 74 4 0
+1
+end_operator
+begin_operator
+sendtohome h7 c8 h n7 h6 n6
+0
+3
+0 67 5 0
+0 58 1 6
+0 60 0 1
+1
+end_operator
+begin_operator
+sendtohome h7 d3 h n7 h6 n6
+0
+3
+0 31 4 0
+0 58 1 6
+0 60 0 1
+1
+end_operator
+begin_operator
+sendtohome h7 s8 h n7 h6 n6
+0
+3
+0 58 1 6
+0 60 0 1
+0 79 5 0
+1
+end_operator
+begin_operator
+sendtohome h8 c5 h n8 h7 n7
+0
+3
+0 56 5 0
+0 60 1 6
+0 72 0 1
+1
+end_operator
+begin_operator
+sendtohome h8 c9 h n8 h7 n7
+0
+3
+0 77 5 0
+0 60 1 6
+0 72 0 1
+1
+end_operator
+begin_operator
+sendtohome h8 s9 h n8 h7 n7
+0
+3
+0 60 1 6
+0 72 0 1
+0 78 5 0
+1
+end_operator
+begin_operator
+sendtohome h9 c10 h n9 h8 n8
+0
+3
+0 84 4 0
+0 72 1 6
+0 81 0 1
+1
+end_operator
+begin_operator
+sendtohome h9 d2 h n9 h8 n8
+0
+3
+0 17 3 0
+0 72 1 6
+0 81 0 1
+1
+end_operator
+begin_operator
+sendtohome h9 s10 h n9 h8 n8
+0
+3
+0 72 1 6
+0 81 0 1
+0 86 5 0
+1
+end_operator
+begin_operator
+sendtohome ha h6 h n1 h0 n0
+0
+3
+0 58 4 0
+0 10 0 1
+0 2 0 1
+1
+end_operator
+begin_operator
+sendtohome s10 d11 s n10 s9 n9
+0
+3
+0 90 4 0
+0 86 0 1
+0 78 1 6
+1
+end_operator
+begin_operator
+sendtohome s10 h11 s n10 s9 n9
+0
+3
+0 91 5 0
+0 86 0 1
+0 78 1 6
+1
+end_operator
+begin_operator
+sendtohome s10 s7 s n10 s9 n9
+0
+3
+0 86 0 1
+0 74 5 0
+0 78 1 6
+1
+end_operator
+begin_operator
+sendtohome s11 h7 s n11 s10 n10
+0
+3
+0 60 4 0
+0 86 1 6
+0 93 0 1
+1
+end_operator
+begin_operator
+sendtohome s2 d3 s n2 sa n1
+0
+3
+0 31 5 0
+0 19 0 1
+0 8 1 4
+1
+end_operator
+begin_operator
+sendtohome s2 h3 s n2 sa n1
+0
+3
+0 27 5 0
+0 19 0 1
+0 8 1 4
+1
+end_operator
+begin_operator
+sendtohome s2 s5 s n2 sa n1
+0
+3
+0 19 0 1
+0 44 5 0
+0 8 1 4
+1
+end_operator
+begin_operator
+sendtohome s3 d4 s n3 s2 n2
+0
+3
+0 42 5 0
+0 19 1 4
+0 25 0 1
+1
+end_operator
+begin_operator
+sendtohome s3 h4 s n3 s2 n2
+0
+3
+0 36 4 0
+0 19 1 4
+0 25 0 1
+1
+end_operator
+begin_operator
+sendtohome s4 d5 s n4 s3 n3
+0
+3
+0 40 5 0
+0 25 1 6
+0 29 0 1
+1
+end_operator
+begin_operator
+sendtohome s4 h5 s n4 s3 n3
+0
+3
+0 38 5 0
+0 25 1 6
+0 29 0 1
+1
+end_operator
+begin_operator
+sendtohome s5 c10 s n5 s4 n4
+0
+3
+0 84 5 0
+0 29 1 6
+0 44 0 1
+1
+end_operator
+begin_operator
+sendtohome s5 d6 s n5 s4 n4
+0
+3
+0 57 5 0
+0 29 1 6
+0 44 0 1
+1
+end_operator
+begin_operator
+sendtohome s5 h6 s n5 s4 n4
+0
+3
+0 58 5 0
+0 29 1 6
+0 44 0 1
+1
+end_operator
+begin_operator
+sendtohome s6 c3 s n6 s5 n5
+0
+3
+0 34 5 0
+0 44 1 6
+0 46 0 1
+1
+end_operator
+begin_operator
+sendtohome s6 d7 s n6 s5 n5
+0
+3
+0 63 4 0
+0 44 1 6
+0 46 0 1
+1
+end_operator
+begin_operator
+sendtohome s6 h7 s n6 s5 n5
+0
+3
+0 60 5 0
+0 44 1 6
+0 46 0 1
+1
+end_operator
+begin_operator
+sendtohome s7 d11 s n7 s6 n6
+0
+3
+0 90 5 0
+0 46 1 6
+0 74 0 1
+1
+end_operator
+begin_operator
+sendtohome s7 d8 s n7 s6 n6
+0
+3
+0 75 4 0
+0 46 1 6
+0 74 0 1
+1
+end_operator
+begin_operator
+sendtohome s7 h8 s n7 s6 n6
+0
+3
+0 72 5 0
+0 46 1 6
+0 74 0 1
+1
+end_operator
+begin_operator
+sendtohome s8 d8 s n8 s7 n7
+0
+3
+0 75 5 0
+0 74 1 6
+0 79 0 1
+1
+end_operator
+begin_operator
+sendtohome s8 d9 s n8 s7 n7
+0
+3
+0 69 4 0
+0 74 1 6
+0 79 0 1
+1
+end_operator
+begin_operator
+sendtohome s8 h9 s n8 s7 n7
+0
+3
+0 81 4 0
+0 74 1 6
+0 79 0 1
+1
+end_operator
+begin_operator
+sendtohome s9 d10 s n9 s8 n8
+0
+3
+0 70 5 0
+0 79 1 6
+0 78 0 1
+1
+end_operator
+begin_operator
+sendtohome s9 da s n9 s8 n8
+0
+3
+0 12 3 0
+0 79 1 6
+0 78 0 1
+1
+end_operator
+begin_operator
+sendtohome s9 h10 s n9 s8 n8
+0
+3
+0 82 5 0
+0 79 1 6
+0 78 0 1
+1
+end_operator
+begin_operator
+sendtohome sa h9 s n1 s0 n0
+0
+3
+0 81 5 0
+0 8 0 1
+0 1 0 1
+1
+end_operator
+begin_operator
+sendtohome-b c10 c n10 c9 n9 coln0 coln1
+0
+4
+0 85 0 1
+0 84 0 1
+0 77 1 6
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b c10 c n10 c9 n9 coln1 coln2
+0
+4
+0 85 0 1
+0 84 0 1
+0 77 1 6
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b c10 c n10 c9 n9 coln2 coln3
+0
+4
+0 85 0 1
+0 84 0 1
+0 77 1 6
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b c10 c n10 c9 n9 coln3 coln4
+0
+4
+0 85 0 1
+0 84 0 1
+0 77 1 6
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b c10 c n10 c9 n9 coln4 coln5
+0
+4
+0 85 0 1
+0 84 0 1
+0 77 1 6
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b c10 c n10 c9 n9 coln5 coln6
+0
+4
+0 85 0 1
+0 84 0 1
+0 77 1 6
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b c10 c n10 c9 n9 coln6 coln7
+0
+4
+0 85 0 1
+0 84 0 1
+0 77 1 6
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b c10 c n10 c9 n9 coln7 coln8
+0
+4
+0 85 0 1
+0 84 0 1
+0 77 1 6
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b c11 c n11 c10 n10 coln0 coln1
+0
+4
+0 13 0 1
+0 84 1 6
+0 92 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b c11 c n11 c10 n10 coln1 coln2
+0
+4
+0 13 0 1
+0 84 1 6
+0 92 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b c11 c n11 c10 n10 coln2 coln3
+0
+4
+0 13 0 1
+0 84 1 6
+0 92 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b c11 c n11 c10 n10 coln3 coln4
+0
+4
+0 13 0 1
+0 84 1 6
+0 92 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b c11 c n11 c10 n10 coln4 coln5
+0
+4
+0 13 0 1
+0 84 1 6
+0 92 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b c11 c n11 c10 n10 coln5 coln6
+0
+4
+0 13 0 1
+0 84 1 6
+0 92 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b c11 c n11 c10 n10 coln6 coln7
+0
+4
+0 13 0 1
+0 84 1 6
+0 92 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b c11 c n11 c10 n10 coln7 coln8
+0
+4
+0 13 0 1
+0 84 1 6
+0 92 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b c2 c n2 ca n1 coln0 coln1
+0
+4
+0 23 0 1
+0 16 0 1
+0 6 1 4
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b c2 c n2 ca n1 coln1 coln2
+0
+4
+0 23 0 1
+0 16 0 1
+0 6 1 4
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b c2 c n2 ca n1 coln2 coln3
+0
+4
+0 23 0 1
+0 16 0 1
+0 6 1 4
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b c2 c n2 ca n1 coln3 coln4
+0
+4
+0 23 0 1
+0 16 0 1
+0 6 1 4
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b c2 c n2 ca n1 coln4 coln5
+0
+4
+0 23 0 1
+0 16 0 1
+0 6 1 4
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b c2 c n2 ca n1 coln5 coln6
+0
+4
+0 23 0 1
+0 16 0 1
+0 6 1 4
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b c2 c n2 ca n1 coln6 coln7
+0
+4
+0 23 0 1
+0 16 0 1
+0 6 1 4
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b c2 c n2 ca n1 coln7 coln8
+0
+4
+0 23 0 1
+0 16 0 1
+0 6 1 4
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b c3 c n3 c2 n2 coln0 coln1
+0
+4
+0 23 1 3
+0 35 0 1
+0 34 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b c3 c n3 c2 n2 coln1 coln2
+0
+4
+0 23 1 3
+0 35 0 1
+0 34 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b c3 c n3 c2 n2 coln2 coln3
+0
+4
+0 23 1 3
+0 35 0 1
+0 34 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b c3 c n3 c2 n2 coln3 coln4
+0
+4
+0 23 1 3
+0 35 0 1
+0 34 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b c3 c n3 c2 n2 coln4 coln5
+0
+4
+0 23 1 3
+0 35 0 1
+0 34 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b c3 c n3 c2 n2 coln5 coln6
+0
+4
+0 23 1 3
+0 35 0 1
+0 34 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b c3 c n3 c2 n2 coln6 coln7
+0
+4
+0 23 1 3
+0 35 0 1
+0 34 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b c3 c n3 c2 n2 coln7 coln8
+0
+4
+0 23 1 3
+0 35 0 1
+0 34 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b c4 c n4 c3 n3 coln0 coln1
+0
+4
+0 33 0 1
+0 34 1 6
+0 32 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b c4 c n4 c3 n3 coln1 coln2
+0
+4
+0 33 0 1
+0 34 1 6
+0 32 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b c4 c n4 c3 n3 coln2 coln3
+0
+4
+0 33 0 1
+0 34 1 6
+0 32 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b c4 c n4 c3 n3 coln3 coln4
+0
+4
+0 33 0 1
+0 34 1 6
+0 32 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b c4 c n4 c3 n3 coln4 coln5
+0
+4
+0 33 0 1
+0 34 1 6
+0 32 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b c4 c n4 c3 n3 coln5 coln6
+0
+4
+0 33 0 1
+0 34 1 6
+0 32 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b c4 c n4 c3 n3 coln6 coln7
+0
+4
+0 33 0 1
+0 34 1 6
+0 32 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b c4 c n4 c3 n3 coln7 coln8
+0
+4
+0 33 0 1
+0 34 1 6
+0 32 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b c5 c n5 c4 n4 coln0 coln1
+0
+4
+0 55 0 1
+0 32 1 6
+0 56 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b c5 c n5 c4 n4 coln1 coln2
+0
+4
+0 55 0 1
+0 32 1 6
+0 56 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b c5 c n5 c4 n4 coln2 coln3
+0
+4
+0 55 0 1
+0 32 1 6
+0 56 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b c5 c n5 c4 n4 coln3 coln4
+0
+4
+0 55 0 1
+0 32 1 6
+0 56 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b c5 c n5 c4 n4 coln4 coln5
+0
+4
+0 55 0 1
+0 32 1 6
+0 56 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b c5 c n5 c4 n4 coln5 coln6
+0
+4
+0 55 0 1
+0 32 1 6
+0 56 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b c5 c n5 c4 n4 coln6 coln7
+0
+4
+0 55 0 1
+0 32 1 6
+0 56 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b c5 c n5 c4 n4 coln7 coln8
+0
+4
+0 55 0 1
+0 32 1 6
+0 56 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b c6 c n6 c5 n5 coln0 coln1
+0
+4
+0 61 0 1
+0 56 1 6
+0 62 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b c6 c n6 c5 n5 coln1 coln2
+0
+4
+0 61 0 1
+0 56 1 6
+0 62 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b c6 c n6 c5 n5 coln2 coln3
+0
+4
+0 61 0 1
+0 56 1 6
+0 62 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b c6 c n6 c5 n5 coln3 coln4
+0
+4
+0 61 0 1
+0 56 1 6
+0 62 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b c6 c n6 c5 n5 coln4 coln5
+0
+4
+0 61 0 1
+0 56 1 6
+0 62 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b c6 c n6 c5 n5 coln5 coln6
+0
+4
+0 61 0 1
+0 56 1 6
+0 62 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b c6 c n6 c5 n5 coln6 coln7
+0
+4
+0 61 0 1
+0 56 1 6
+0 62 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b c6 c n6 c5 n5 coln7 coln8
+0
+4
+0 61 0 1
+0 56 1 6
+0 62 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b c7 c n7 c6 n6 coln0 coln1
+0
+4
+0 66 0 1
+0 62 1 6
+0 65 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b c7 c n7 c6 n6 coln1 coln2
+0
+4
+0 66 0 1
+0 62 1 6
+0 65 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b c7 c n7 c6 n6 coln2 coln3
+0
+4
+0 66 0 1
+0 62 1 6
+0 65 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b c7 c n7 c6 n6 coln3 coln4
+0
+4
+0 66 0 1
+0 62 1 6
+0 65 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b c7 c n7 c6 n6 coln4 coln5
+0
+4
+0 66 0 1
+0 62 1 6
+0 65 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b c7 c n7 c6 n6 coln5 coln6
+0
+4
+0 66 0 1
+0 62 1 6
+0 65 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b c7 c n7 c6 n6 coln6 coln7
+0
+4
+0 66 0 1
+0 62 1 6
+0 65 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b c7 c n7 c6 n6 coln7 coln8
+0
+4
+0 66 0 1
+0 62 1 6
+0 65 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b c8 c n8 c7 n7 coln0 coln1
+0
+4
+0 68 0 1
+0 65 1 6
+0 67 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b c8 c n8 c7 n7 coln1 coln2
+0
+4
+0 68 0 1
+0 65 1 6
+0 67 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b c8 c n8 c7 n7 coln2 coln3
+0
+4
+0 68 0 1
+0 65 1 6
+0 67 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b c8 c n8 c7 n7 coln3 coln4
+0
+4
+0 68 0 1
+0 65 1 6
+0 67 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b c8 c n8 c7 n7 coln4 coln5
+0
+4
+0 68 0 1
+0 65 1 6
+0 67 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b c8 c n8 c7 n7 coln5 coln6
+0
+4
+0 68 0 1
+0 65 1 6
+0 67 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b c8 c n8 c7 n7 coln6 coln7
+0
+4
+0 68 0 1
+0 65 1 6
+0 67 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b c8 c n8 c7 n7 coln7 coln8
+0
+4
+0 68 0 1
+0 65 1 6
+0 67 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b c9 c n9 c8 n8 coln0 coln1
+0
+4
+0 51 0 1
+0 67 1 6
+0 77 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b c9 c n9 c8 n8 coln1 coln2
+0
+4
+0 51 0 1
+0 67 1 6
+0 77 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b c9 c n9 c8 n8 coln2 coln3
+0
+4
+0 51 0 1
+0 67 1 6
+0 77 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b c9 c n9 c8 n8 coln3 coln4
+0
+4
+0 51 0 1
+0 67 1 6
+0 77 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b c9 c n9 c8 n8 coln4 coln5
+0
+4
+0 51 0 1
+0 67 1 6
+0 77 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b c9 c n9 c8 n8 coln5 coln6
+0
+4
+0 51 0 1
+0 67 1 6
+0 77 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b c9 c n9 c8 n8 coln6 coln7
+0
+4
+0 51 0 1
+0 67 1 6
+0 77 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b c9 c n9 c8 n8 coln7 coln8
+0
+4
+0 51 0 1
+0 67 1 6
+0 77 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b ca c n1 c0 n0 coln0 coln1
+0
+4
+0 5 0 1
+0 6 0 1
+0 89 0 1
+0 0 0 1
+1
+end_operator
+begin_operator
+sendtohome-b ca c n1 c0 n0 coln1 coln2
+0
+4
+0 5 0 1
+0 6 0 1
+0 89 1 2
+0 0 0 1
+1
+end_operator
+begin_operator
+sendtohome-b ca c n1 c0 n0 coln2 coln3
+0
+4
+0 5 0 1
+0 6 0 1
+0 89 2 3
+0 0 0 1
+1
+end_operator
+begin_operator
+sendtohome-b ca c n1 c0 n0 coln3 coln4
+0
+4
+0 5 0 1
+0 6 0 1
+0 89 3 4
+0 0 0 1
+1
+end_operator
+begin_operator
+sendtohome-b ca c n1 c0 n0 coln4 coln5
+0
+4
+0 5 0 1
+0 6 0 1
+0 89 4 5
+0 0 0 1
+1
+end_operator
+begin_operator
+sendtohome-b ca c n1 c0 n0 coln5 coln6
+0
+4
+0 5 0 1
+0 6 0 1
+0 89 5 6
+0 0 0 1
+1
+end_operator
+begin_operator
+sendtohome-b ca c n1 c0 n0 coln6 coln7
+0
+4
+0 5 0 1
+0 6 0 1
+0 89 6 7
+0 0 0 1
+1
+end_operator
+begin_operator
+sendtohome-b ca c n1 c0 n0 coln7 coln8
+0
+4
+0 5 0 1
+0 6 0 1
+0 89 7 8
+0 0 0 1
+1
+end_operator
+begin_operator
+sendtohome-b d10 d n10 d9 n9 coln0 coln1
+0
+4
+0 52 0 1
+0 70 0 1
+0 69 1 5
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b d10 d n10 d9 n9 coln1 coln2
+0
+4
+0 52 0 1
+0 70 0 1
+0 69 1 5
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b d10 d n10 d9 n9 coln2 coln3
+0
+4
+0 52 0 1
+0 70 0 1
+0 69 1 5
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b d10 d n10 d9 n9 coln3 coln4
+0
+4
+0 52 0 1
+0 70 0 1
+0 69 1 5
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b d10 d n10 d9 n9 coln4 coln5
+0
+4
+0 52 0 1
+0 70 0 1
+0 69 1 5
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b d10 d n10 d9 n9 coln5 coln6
+0
+4
+0 52 0 1
+0 70 0 1
+0 69 1 5
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b d10 d n10 d9 n9 coln6 coln7
+0
+4
+0 52 0 1
+0 70 0 1
+0 69 1 5
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b d10 d n10 d9 n9 coln7 coln8
+0
+4
+0 52 0 1
+0 70 0 1
+0 69 1 5
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b d11 d n11 d10 n10 coln0 coln1
+0
+4
+0 4 0 1
+0 70 1 6
+0 90 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b d11 d n11 d10 n10 coln1 coln2
+0
+4
+0 4 0 1
+0 70 1 6
+0 90 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b d11 d n11 d10 n10 coln2 coln3
+0
+4
+0 4 0 1
+0 70 1 6
+0 90 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b d11 d n11 d10 n10 coln3 coln4
+0
+4
+0 4 0 1
+0 70 1 6
+0 90 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b d11 d n11 d10 n10 coln4 coln5
+0
+4
+0 4 0 1
+0 70 1 6
+0 90 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b d11 d n11 d10 n10 coln5 coln6
+0
+4
+0 4 0 1
+0 70 1 6
+0 90 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b d11 d n11 d10 n10 coln6 coln7
+0
+4
+0 4 0 1
+0 70 1 6
+0 90 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b d11 d n11 d10 n10 coln7 coln8
+0
+4
+0 4 0 1
+0 70 1 6
+0 90 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b d2 d n2 da n1 coln0 coln1
+0
+4
+0 18 0 1
+0 17 0 1
+0 12 1 4
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b d2 d n2 da n1 coln1 coln2
+0
+4
+0 18 0 1
+0 17 0 1
+0 12 1 4
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b d2 d n2 da n1 coln2 coln3
+0
+4
+0 18 0 1
+0 17 0 1
+0 12 1 4
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b d2 d n2 da n1 coln3 coln4
+0
+4
+0 18 0 1
+0 17 0 1
+0 12 1 4
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b d2 d n2 da n1 coln4 coln5
+0
+4
+0 18 0 1
+0 17 0 1
+0 12 1 4
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b d2 d n2 da n1 coln5 coln6
+0
+4
+0 18 0 1
+0 17 0 1
+0 12 1 4
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b d2 d n2 da n1 coln6 coln7
+0
+4
+0 18 0 1
+0 17 0 1
+0 12 1 4
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b d2 d n2 da n1 coln7 coln8
+0
+4
+0 18 0 1
+0 17 0 1
+0 12 1 4
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b d3 d n3 d2 n2 coln0 coln1
+0
+4
+0 30 0 1
+0 17 1 4
+0 31 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b d3 d n3 d2 n2 coln1 coln2
+0
+4
+0 30 0 1
+0 17 1 4
+0 31 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b d3 d n3 d2 n2 coln2 coln3
+0
+4
+0 30 0 1
+0 17 1 4
+0 31 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b d3 d n3 d2 n2 coln3 coln4
+0
+4
+0 30 0 1
+0 17 1 4
+0 31 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b d3 d n3 d2 n2 coln4 coln5
+0
+4
+0 30 0 1
+0 17 1 4
+0 31 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b d3 d n3 d2 n2 coln5 coln6
+0
+4
+0 30 0 1
+0 17 1 4
+0 31 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b d3 d n3 d2 n2 coln6 coln7
+0
+4
+0 30 0 1
+0 17 1 4
+0 31 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b d3 d n3 d2 n2 coln7 coln8
+0
+4
+0 30 0 1
+0 17 1 4
+0 31 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b d4 d n4 d3 n3 coln0 coln1
+0
+4
+0 43 0 1
+0 31 1 6
+0 42 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b d4 d n4 d3 n3 coln1 coln2
+0
+4
+0 43 0 1
+0 31 1 6
+0 42 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b d4 d n4 d3 n3 coln2 coln3
+0
+4
+0 43 0 1
+0 31 1 6
+0 42 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b d4 d n4 d3 n3 coln3 coln4
+0
+4
+0 43 0 1
+0 31 1 6
+0 42 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b d4 d n4 d3 n3 coln4 coln5
+0
+4
+0 43 0 1
+0 31 1 6
+0 42 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b d4 d n4 d3 n3 coln5 coln6
+0
+4
+0 43 0 1
+0 31 1 6
+0 42 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b d4 d n4 d3 n3 coln6 coln7
+0
+4
+0 43 0 1
+0 31 1 6
+0 42 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b d4 d n4 d3 n3 coln7 coln8
+0
+4
+0 43 0 1
+0 31 1 6
+0 42 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b d5 d n5 d4 n4 coln0 coln1
+0
+4
+0 41 0 1
+0 42 1 6
+0 40 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b d5 d n5 d4 n4 coln1 coln2
+0
+4
+0 41 0 1
+0 42 1 6
+0 40 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b d5 d n5 d4 n4 coln2 coln3
+0
+4
+0 41 0 1
+0 42 1 6
+0 40 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b d5 d n5 d4 n4 coln3 coln4
+0
+4
+0 41 0 1
+0 42 1 6
+0 40 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b d5 d n5 d4 n4 coln4 coln5
+0
+4
+0 41 0 1
+0 42 1 6
+0 40 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b d5 d n5 d4 n4 coln5 coln6
+0
+4
+0 41 0 1
+0 42 1 6
+0 40 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b d5 d n5 d4 n4 coln6 coln7
+0
+4
+0 41 0 1
+0 42 1 6
+0 40 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b d5 d n5 d4 n4 coln7 coln8
+0
+4
+0 41 0 1
+0 42 1 6
+0 40 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b d6 d n6 d5 n5 coln0 coln1
+0
+4
+0 48 0 1
+0 40 1 6
+0 57 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b d6 d n6 d5 n5 coln1 coln2
+0
+4
+0 48 0 1
+0 40 1 6
+0 57 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b d6 d n6 d5 n5 coln2 coln3
+0
+4
+0 48 0 1
+0 40 1 6
+0 57 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b d6 d n6 d5 n5 coln3 coln4
+0
+4
+0 48 0 1
+0 40 1 6
+0 57 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b d6 d n6 d5 n5 coln4 coln5
+0
+4
+0 48 0 1
+0 40 1 6
+0 57 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b d6 d n6 d5 n5 coln5 coln6
+0
+4
+0 48 0 1
+0 40 1 6
+0 57 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b d6 d n6 d5 n5 coln6 coln7
+0
+4
+0 48 0 1
+0 40 1 6
+0 57 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b d6 d n6 d5 n5 coln7 coln8
+0
+4
+0 48 0 1
+0 40 1 6
+0 57 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b d7 d n7 d6 n6 coln0 coln1
+0
+4
+0 64 0 1
+0 57 1 6
+0 63 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b d7 d n7 d6 n6 coln1 coln2
+0
+4
+0 64 0 1
+0 57 1 6
+0 63 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b d7 d n7 d6 n6 coln2 coln3
+0
+4
+0 64 0 1
+0 57 1 6
+0 63 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b d7 d n7 d6 n6 coln3 coln4
+0
+4
+0 64 0 1
+0 57 1 6
+0 63 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b d7 d n7 d6 n6 coln4 coln5
+0
+4
+0 64 0 1
+0 57 1 6
+0 63 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b d7 d n7 d6 n6 coln5 coln6
+0
+4
+0 64 0 1
+0 57 1 6
+0 63 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b d7 d n7 d6 n6 coln6 coln7
+0
+4
+0 64 0 1
+0 57 1 6
+0 63 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b d7 d n7 d6 n6 coln7 coln8
+0
+4
+0 64 0 1
+0 57 1 6
+0 63 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b d8 d n8 d7 n7 coln0 coln1
+0
+4
+0 76 0 1
+0 63 1 5
+0 75 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b d8 d n8 d7 n7 coln1 coln2
+0
+4
+0 76 0 1
+0 63 1 5
+0 75 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b d8 d n8 d7 n7 coln2 coln3
+0
+4
+0 76 0 1
+0 63 1 5
+0 75 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b d8 d n8 d7 n7 coln3 coln4
+0
+4
+0 76 0 1
+0 63 1 5
+0 75 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b d8 d n8 d7 n7 coln4 coln5
+0
+4
+0 76 0 1
+0 63 1 5
+0 75 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b d8 d n8 d7 n7 coln5 coln6
+0
+4
+0 76 0 1
+0 63 1 5
+0 75 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b d8 d n8 d7 n7 coln6 coln7
+0
+4
+0 76 0 1
+0 63 1 5
+0 75 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b d8 d n8 d7 n7 coln7 coln8
+0
+4
+0 76 0 1
+0 63 1 5
+0 75 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b d9 d n9 d8 n8 coln0 coln1
+0
+4
+0 53 0 1
+0 75 1 6
+0 69 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b d9 d n9 d8 n8 coln1 coln2
+0
+4
+0 53 0 1
+0 75 1 6
+0 69 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b d9 d n9 d8 n8 coln2 coln3
+0
+4
+0 53 0 1
+0 75 1 6
+0 69 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b d9 d n9 d8 n8 coln3 coln4
+0
+4
+0 53 0 1
+0 75 1 6
+0 69 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b d9 d n9 d8 n8 coln4 coln5
+0
+4
+0 53 0 1
+0 75 1 6
+0 69 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b d9 d n9 d8 n8 coln5 coln6
+0
+4
+0 53 0 1
+0 75 1 6
+0 69 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b d9 d n9 d8 n8 coln6 coln7
+0
+4
+0 53 0 1
+0 75 1 6
+0 69 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b d9 d n9 d8 n8 coln7 coln8
+0
+4
+0 53 0 1
+0 75 1 6
+0 69 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b da d n1 d0 n0 coln0 coln1
+0
+4
+0 11 0 1
+0 12 0 1
+0 89 0 1
+0 3 0 1
+1
+end_operator
+begin_operator
+sendtohome-b da d n1 d0 n0 coln1 coln2
+0
+4
+0 11 0 1
+0 12 0 1
+0 89 1 2
+0 3 0 1
+1
+end_operator
+begin_operator
+sendtohome-b da d n1 d0 n0 coln2 coln3
+0
+4
+0 11 0 1
+0 12 0 1
+0 89 2 3
+0 3 0 1
+1
+end_operator
+begin_operator
+sendtohome-b da d n1 d0 n0 coln3 coln4
+0
+4
+0 11 0 1
+0 12 0 1
+0 89 3 4
+0 3 0 1
+1
+end_operator
+begin_operator
+sendtohome-b da d n1 d0 n0 coln4 coln5
+0
+4
+0 11 0 1
+0 12 0 1
+0 89 4 5
+0 3 0 1
+1
+end_operator
+begin_operator
+sendtohome-b da d n1 d0 n0 coln5 coln6
+0
+4
+0 11 0 1
+0 12 0 1
+0 89 5 6
+0 3 0 1
+1
+end_operator
+begin_operator
+sendtohome-b da d n1 d0 n0 coln6 coln7
+0
+4
+0 11 0 1
+0 12 0 1
+0 89 6 7
+0 3 0 1
+1
+end_operator
+begin_operator
+sendtohome-b da d n1 d0 n0 coln7 coln8
+0
+4
+0 11 0 1
+0 12 0 1
+0 89 7 8
+0 3 0 1
+1
+end_operator
+begin_operator
+sendtohome-b h10 h n10 h9 n9 coln0 coln1
+0
+4
+0 83 0 1
+0 82 0 1
+0 81 1 6
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b h10 h n10 h9 n9 coln1 coln2
+0
+4
+0 83 0 1
+0 82 0 1
+0 81 1 6
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b h10 h n10 h9 n9 coln2 coln3
+0
+4
+0 83 0 1
+0 82 0 1
+0 81 1 6
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b h10 h n10 h9 n9 coln3 coln4
+0
+4
+0 83 0 1
+0 82 0 1
+0 81 1 6
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b h10 h n10 h9 n9 coln4 coln5
+0
+4
+0 83 0 1
+0 82 0 1
+0 81 1 6
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b h10 h n10 h9 n9 coln5 coln6
+0
+4
+0 83 0 1
+0 82 0 1
+0 81 1 6
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b h10 h n10 h9 n9 coln6 coln7
+0
+4
+0 83 0 1
+0 82 0 1
+0 81 1 6
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b h10 h n10 h9 n9 coln7 coln8
+0
+4
+0 83 0 1
+0 82 0 1
+0 81 1 6
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b h11 h n11 h10 n10 coln0 coln1
+0
+4
+0 14 0 1
+0 82 1 6
+0 91 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b h11 h n11 h10 n10 coln1 coln2
+0
+4
+0 14 0 1
+0 82 1 6
+0 91 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b h11 h n11 h10 n10 coln2 coln3
+0
+4
+0 14 0 1
+0 82 1 6
+0 91 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b h11 h n11 h10 n10 coln3 coln4
+0
+4
+0 14 0 1
+0 82 1 6
+0 91 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b h11 h n11 h10 n10 coln4 coln5
+0
+4
+0 14 0 1
+0 82 1 6
+0 91 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b h11 h n11 h10 n10 coln5 coln6
+0
+4
+0 14 0 1
+0 82 1 6
+0 91 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b h11 h n11 h10 n10 coln6 coln7
+0
+4
+0 14 0 1
+0 82 1 6
+0 91 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b h11 h n11 h10 n10 coln7 coln8
+0
+4
+0 14 0 1
+0 82 1 6
+0 91 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b h2 h n2 ha n1 coln0 coln1
+0
+4
+0 22 0 1
+0 21 0 1
+0 10 1 4
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b h2 h n2 ha n1 coln1 coln2
+0
+4
+0 22 0 1
+0 21 0 1
+0 10 1 4
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b h2 h n2 ha n1 coln2 coln3
+0
+4
+0 22 0 1
+0 21 0 1
+0 10 1 4
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b h2 h n2 ha n1 coln3 coln4
+0
+4
+0 22 0 1
+0 21 0 1
+0 10 1 4
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b h2 h n2 ha n1 coln4 coln5
+0
+4
+0 22 0 1
+0 21 0 1
+0 10 1 4
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b h2 h n2 ha n1 coln5 coln6
+0
+4
+0 22 0 1
+0 21 0 1
+0 10 1 4
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b h2 h n2 ha n1 coln6 coln7
+0
+4
+0 22 0 1
+0 21 0 1
+0 10 1 4
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b h2 h n2 ha n1 coln7 coln8
+0
+4
+0 22 0 1
+0 21 0 1
+0 10 1 4
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b h3 h n3 h2 n2 coln0 coln1
+0
+4
+0 28 0 1
+0 21 1 4
+0 27 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b h3 h n3 h2 n2 coln1 coln2
+0
+4
+0 28 0 1
+0 21 1 4
+0 27 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b h3 h n3 h2 n2 coln2 coln3
+0
+4
+0 28 0 1
+0 21 1 4
+0 27 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b h3 h n3 h2 n2 coln3 coln4
+0
+4
+0 28 0 1
+0 21 1 4
+0 27 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b h3 h n3 h2 n2 coln4 coln5
+0
+4
+0 28 0 1
+0 21 1 4
+0 27 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b h3 h n3 h2 n2 coln5 coln6
+0
+4
+0 28 0 1
+0 21 1 4
+0 27 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b h3 h n3 h2 n2 coln6 coln7
+0
+4
+0 28 0 1
+0 21 1 4
+0 27 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b h3 h n3 h2 n2 coln7 coln8
+0
+4
+0 28 0 1
+0 21 1 4
+0 27 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b h4 h n4 h3 n3 coln0 coln1
+0
+4
+0 37 0 1
+0 27 1 6
+0 36 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b h4 h n4 h3 n3 coln1 coln2
+0
+4
+0 37 0 1
+0 27 1 6
+0 36 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b h4 h n4 h3 n3 coln2 coln3
+0
+4
+0 37 0 1
+0 27 1 6
+0 36 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b h4 h n4 h3 n3 coln3 coln4
+0
+4
+0 37 0 1
+0 27 1 6
+0 36 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b h4 h n4 h3 n3 coln4 coln5
+0
+4
+0 37 0 1
+0 27 1 6
+0 36 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b h4 h n4 h3 n3 coln5 coln6
+0
+4
+0 37 0 1
+0 27 1 6
+0 36 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b h4 h n4 h3 n3 coln6 coln7
+0
+4
+0 37 0 1
+0 27 1 6
+0 36 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b h4 h n4 h3 n3 coln7 coln8
+0
+4
+0 37 0 1
+0 27 1 6
+0 36 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b h5 h n5 h4 n4 coln0 coln1
+0
+4
+0 39 0 1
+0 36 1 5
+0 38 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b h5 h n5 h4 n4 coln1 coln2
+0
+4
+0 39 0 1
+0 36 1 5
+0 38 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b h5 h n5 h4 n4 coln2 coln3
+0
+4
+0 39 0 1
+0 36 1 5
+0 38 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b h5 h n5 h4 n4 coln3 coln4
+0
+4
+0 39 0 1
+0 36 1 5
+0 38 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b h5 h n5 h4 n4 coln4 coln5
+0
+4
+0 39 0 1
+0 36 1 5
+0 38 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b h5 h n5 h4 n4 coln5 coln6
+0
+4
+0 39 0 1
+0 36 1 5
+0 38 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b h5 h n5 h4 n4 coln6 coln7
+0
+4
+0 39 0 1
+0 36 1 5
+0 38 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b h5 h n5 h4 n4 coln7 coln8
+0
+4
+0 39 0 1
+0 36 1 5
+0 38 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b h6 h n6 h5 n5 coln0 coln1
+0
+4
+0 59 0 1
+0 38 1 6
+0 58 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b h6 h n6 h5 n5 coln1 coln2
+0
+4
+0 59 0 1
+0 38 1 6
+0 58 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b h6 h n6 h5 n5 coln2 coln3
+0
+4
+0 59 0 1
+0 38 1 6
+0 58 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b h6 h n6 h5 n5 coln3 coln4
+0
+4
+0 59 0 1
+0 38 1 6
+0 58 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b h6 h n6 h5 n5 coln4 coln5
+0
+4
+0 59 0 1
+0 38 1 6
+0 58 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b h6 h n6 h5 n5 coln5 coln6
+0
+4
+0 59 0 1
+0 38 1 6
+0 58 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b h6 h n6 h5 n5 coln6 coln7
+0
+4
+0 59 0 1
+0 38 1 6
+0 58 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b h6 h n6 h5 n5 coln7 coln8
+0
+4
+0 59 0 1
+0 38 1 6
+0 58 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b h7 h n7 h6 n6 coln0 coln1
+0
+4
+0 54 0 1
+0 58 1 6
+0 60 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b h7 h n7 h6 n6 coln1 coln2
+0
+4
+0 54 0 1
+0 58 1 6
+0 60 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b h7 h n7 h6 n6 coln2 coln3
+0
+4
+0 54 0 1
+0 58 1 6
+0 60 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b h7 h n7 h6 n6 coln3 coln4
+0
+4
+0 54 0 1
+0 58 1 6
+0 60 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b h7 h n7 h6 n6 coln4 coln5
+0
+4
+0 54 0 1
+0 58 1 6
+0 60 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b h7 h n7 h6 n6 coln5 coln6
+0
+4
+0 54 0 1
+0 58 1 6
+0 60 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b h7 h n7 h6 n6 coln6 coln7
+0
+4
+0 54 0 1
+0 58 1 6
+0 60 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b h7 h n7 h6 n6 coln7 coln8
+0
+4
+0 54 0 1
+0 58 1 6
+0 60 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b h8 h n8 h7 n7 coln0 coln1
+0
+4
+0 71 0 1
+0 60 1 6
+0 72 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b h8 h n8 h7 n7 coln1 coln2
+0
+4
+0 71 0 1
+0 60 1 6
+0 72 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b h8 h n8 h7 n7 coln2 coln3
+0
+4
+0 71 0 1
+0 60 1 6
+0 72 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b h8 h n8 h7 n7 coln3 coln4
+0
+4
+0 71 0 1
+0 60 1 6
+0 72 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b h8 h n8 h7 n7 coln4 coln5
+0
+4
+0 71 0 1
+0 60 1 6
+0 72 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b h8 h n8 h7 n7 coln5 coln6
+0
+4
+0 71 0 1
+0 60 1 6
+0 72 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b h8 h n8 h7 n7 coln6 coln7
+0
+4
+0 71 0 1
+0 60 1 6
+0 72 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b h8 h n8 h7 n7 coln7 coln8
+0
+4
+0 71 0 1
+0 60 1 6
+0 72 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b h9 h n9 h8 n8 coln0 coln1
+0
+4
+0 50 0 1
+0 72 1 6
+0 81 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b h9 h n9 h8 n8 coln1 coln2
+0
+4
+0 50 0 1
+0 72 1 6
+0 81 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b h9 h n9 h8 n8 coln2 coln3
+0
+4
+0 50 0 1
+0 72 1 6
+0 81 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b h9 h n9 h8 n8 coln3 coln4
+0
+4
+0 50 0 1
+0 72 1 6
+0 81 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b h9 h n9 h8 n8 coln4 coln5
+0
+4
+0 50 0 1
+0 72 1 6
+0 81 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b h9 h n9 h8 n8 coln5 coln6
+0
+4
+0 50 0 1
+0 72 1 6
+0 81 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b h9 h n9 h8 n8 coln6 coln7
+0
+4
+0 50 0 1
+0 72 1 6
+0 81 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b h9 h n9 h8 n8 coln7 coln8
+0
+4
+0 50 0 1
+0 72 1 6
+0 81 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b ha h n1 h0 n0 coln0 coln1
+0
+4
+0 9 0 1
+0 10 0 1
+0 89 0 1
+0 2 0 1
+1
+end_operator
+begin_operator
+sendtohome-b ha h n1 h0 n0 coln1 coln2
+0
+4
+0 9 0 1
+0 10 0 1
+0 89 1 2
+0 2 0 1
+1
+end_operator
+begin_operator
+sendtohome-b ha h n1 h0 n0 coln2 coln3
+0
+4
+0 9 0 1
+0 10 0 1
+0 89 2 3
+0 2 0 1
+1
+end_operator
+begin_operator
+sendtohome-b ha h n1 h0 n0 coln3 coln4
+0
+4
+0 9 0 1
+0 10 0 1
+0 89 3 4
+0 2 0 1
+1
+end_operator
+begin_operator
+sendtohome-b ha h n1 h0 n0 coln4 coln5
+0
+4
+0 9 0 1
+0 10 0 1
+0 89 4 5
+0 2 0 1
+1
+end_operator
+begin_operator
+sendtohome-b ha h n1 h0 n0 coln5 coln6
+0
+4
+0 9 0 1
+0 10 0 1
+0 89 5 6
+0 2 0 1
+1
+end_operator
+begin_operator
+sendtohome-b ha h n1 h0 n0 coln6 coln7
+0
+4
+0 9 0 1
+0 10 0 1
+0 89 6 7
+0 2 0 1
+1
+end_operator
+begin_operator
+sendtohome-b ha h n1 h0 n0 coln7 coln8
+0
+4
+0 9 0 1
+0 10 0 1
+0 89 7 8
+0 2 0 1
+1
+end_operator
+begin_operator
+sendtohome-b s10 s n10 s9 n9 coln0 coln1
+0
+4
+0 87 0 1
+0 86 0 1
+0 78 1 6
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b s10 s n10 s9 n9 coln1 coln2
+0
+4
+0 87 0 1
+0 86 0 1
+0 78 1 6
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b s10 s n10 s9 n9 coln2 coln3
+0
+4
+0 87 0 1
+0 86 0 1
+0 78 1 6
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b s10 s n10 s9 n9 coln3 coln4
+0
+4
+0 87 0 1
+0 86 0 1
+0 78 1 6
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b s10 s n10 s9 n9 coln4 coln5
+0
+4
+0 87 0 1
+0 86 0 1
+0 78 1 6
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b s10 s n10 s9 n9 coln5 coln6
+0
+4
+0 87 0 1
+0 86 0 1
+0 78 1 6
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b s10 s n10 s9 n9 coln6 coln7
+0
+4
+0 87 0 1
+0 86 0 1
+0 78 1 6
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b s10 s n10 s9 n9 coln7 coln8
+0
+4
+0 87 0 1
+0 86 0 1
+0 78 1 6
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b s11 s n11 s10 n10 coln0 coln1
+0
+4
+0 15 0 1
+0 86 1 6
+0 93 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b s11 s n11 s10 n10 coln1 coln2
+0
+4
+0 15 0 1
+0 86 1 6
+0 93 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b s11 s n11 s10 n10 coln2 coln3
+0
+4
+0 15 0 1
+0 86 1 6
+0 93 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b s11 s n11 s10 n10 coln3 coln4
+0
+4
+0 15 0 1
+0 86 1 6
+0 93 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b s11 s n11 s10 n10 coln4 coln5
+0
+4
+0 15 0 1
+0 86 1 6
+0 93 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b s11 s n11 s10 n10 coln5 coln6
+0
+4
+0 15 0 1
+0 86 1 6
+0 93 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b s11 s n11 s10 n10 coln6 coln7
+0
+4
+0 15 0 1
+0 86 1 6
+0 93 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b s11 s n11 s10 n10 coln7 coln8
+0
+4
+0 15 0 1
+0 86 1 6
+0 93 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b s2 s n2 sa n1 coln0 coln1
+0
+4
+0 20 0 1
+0 19 0 1
+0 8 1 4
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b s2 s n2 sa n1 coln1 coln2
+0
+4
+0 20 0 1
+0 19 0 1
+0 8 1 4
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b s2 s n2 sa n1 coln2 coln3
+0
+4
+0 20 0 1
+0 19 0 1
+0 8 1 4
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b s2 s n2 sa n1 coln3 coln4
+0
+4
+0 20 0 1
+0 19 0 1
+0 8 1 4
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b s2 s n2 sa n1 coln4 coln5
+0
+4
+0 20 0 1
+0 19 0 1
+0 8 1 4
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b s2 s n2 sa n1 coln5 coln6
+0
+4
+0 20 0 1
+0 19 0 1
+0 8 1 4
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b s2 s n2 sa n1 coln6 coln7
+0
+4
+0 20 0 1
+0 19 0 1
+0 8 1 4
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b s2 s n2 sa n1 coln7 coln8
+0
+4
+0 20 0 1
+0 19 0 1
+0 8 1 4
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b s3 s n3 s2 n2 coln0 coln1
+0
+4
+0 24 0 1
+0 19 1 4
+0 25 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b s3 s n3 s2 n2 coln1 coln2
+0
+4
+0 24 0 1
+0 19 1 4
+0 25 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b s3 s n3 s2 n2 coln2 coln3
+0
+4
+0 24 0 1
+0 19 1 4
+0 25 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b s3 s n3 s2 n2 coln3 coln4
+0
+4
+0 24 0 1
+0 19 1 4
+0 25 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b s3 s n3 s2 n2 coln4 coln5
+0
+4
+0 24 0 1
+0 19 1 4
+0 25 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b s3 s n3 s2 n2 coln5 coln6
+0
+4
+0 24 0 1
+0 19 1 4
+0 25 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b s3 s n3 s2 n2 coln6 coln7
+0
+4
+0 24 0 1
+0 19 1 4
+0 25 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b s3 s n3 s2 n2 coln7 coln8
+0
+4
+0 24 0 1
+0 19 1 4
+0 25 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b s4 s n4 s3 n3 coln0 coln1
+0
+4
+0 26 0 1
+0 25 1 6
+0 29 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b s4 s n4 s3 n3 coln1 coln2
+0
+4
+0 26 0 1
+0 25 1 6
+0 29 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b s4 s n4 s3 n3 coln2 coln3
+0
+4
+0 26 0 1
+0 25 1 6
+0 29 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b s4 s n4 s3 n3 coln3 coln4
+0
+4
+0 26 0 1
+0 25 1 6
+0 29 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b s4 s n4 s3 n3 coln4 coln5
+0
+4
+0 26 0 1
+0 25 1 6
+0 29 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b s4 s n4 s3 n3 coln5 coln6
+0
+4
+0 26 0 1
+0 25 1 6
+0 29 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b s4 s n4 s3 n3 coln6 coln7
+0
+4
+0 26 0 1
+0 25 1 6
+0 29 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b s4 s n4 s3 n3 coln7 coln8
+0
+4
+0 26 0 1
+0 25 1 6
+0 29 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b s5 s n5 s4 n4 coln0 coln1
+0
+4
+0 45 0 1
+0 29 1 6
+0 44 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b s5 s n5 s4 n4 coln1 coln2
+0
+4
+0 45 0 1
+0 29 1 6
+0 44 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b s5 s n5 s4 n4 coln2 coln3
+0
+4
+0 45 0 1
+0 29 1 6
+0 44 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b s5 s n5 s4 n4 coln3 coln4
+0
+4
+0 45 0 1
+0 29 1 6
+0 44 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b s5 s n5 s4 n4 coln4 coln5
+0
+4
+0 45 0 1
+0 29 1 6
+0 44 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b s5 s n5 s4 n4 coln5 coln6
+0
+4
+0 45 0 1
+0 29 1 6
+0 44 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b s5 s n5 s4 n4 coln6 coln7
+0
+4
+0 45 0 1
+0 29 1 6
+0 44 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b s5 s n5 s4 n4 coln7 coln8
+0
+4
+0 45 0 1
+0 29 1 6
+0 44 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b s6 s n6 s5 n5 coln0 coln1
+0
+4
+0 47 0 1
+0 44 1 6
+0 46 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b s6 s n6 s5 n5 coln1 coln2
+0
+4
+0 47 0 1
+0 44 1 6
+0 46 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b s6 s n6 s5 n5 coln2 coln3
+0
+4
+0 47 0 1
+0 44 1 6
+0 46 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b s6 s n6 s5 n5 coln3 coln4
+0
+4
+0 47 0 1
+0 44 1 6
+0 46 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b s6 s n6 s5 n5 coln4 coln5
+0
+4
+0 47 0 1
+0 44 1 6
+0 46 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b s6 s n6 s5 n5 coln5 coln6
+0
+4
+0 47 0 1
+0 44 1 6
+0 46 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b s6 s n6 s5 n5 coln6 coln7
+0
+4
+0 47 0 1
+0 44 1 6
+0 46 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b s6 s n6 s5 n5 coln7 coln8
+0
+4
+0 47 0 1
+0 44 1 6
+0 46 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b s7 s n7 s6 n6 coln0 coln1
+0
+4
+0 73 0 1
+0 46 1 6
+0 74 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b s7 s n7 s6 n6 coln1 coln2
+0
+4
+0 73 0 1
+0 46 1 6
+0 74 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b s7 s n7 s6 n6 coln2 coln3
+0
+4
+0 73 0 1
+0 46 1 6
+0 74 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b s7 s n7 s6 n6 coln3 coln4
+0
+4
+0 73 0 1
+0 46 1 6
+0 74 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b s7 s n7 s6 n6 coln4 coln5
+0
+4
+0 73 0 1
+0 46 1 6
+0 74 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b s7 s n7 s6 n6 coln5 coln6
+0
+4
+0 73 0 1
+0 46 1 6
+0 74 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b s7 s n7 s6 n6 coln6 coln7
+0
+4
+0 73 0 1
+0 46 1 6
+0 74 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b s7 s n7 s6 n6 coln7 coln8
+0
+4
+0 73 0 1
+0 46 1 6
+0 74 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b s8 s n8 s7 n7 coln0 coln1
+0
+4
+0 80 0 1
+0 74 1 6
+0 79 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b s8 s n8 s7 n7 coln1 coln2
+0
+4
+0 80 0 1
+0 74 1 6
+0 79 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b s8 s n8 s7 n7 coln2 coln3
+0
+4
+0 80 0 1
+0 74 1 6
+0 79 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b s8 s n8 s7 n7 coln3 coln4
+0
+4
+0 80 0 1
+0 74 1 6
+0 79 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b s8 s n8 s7 n7 coln4 coln5
+0
+4
+0 80 0 1
+0 74 1 6
+0 79 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b s8 s n8 s7 n7 coln5 coln6
+0
+4
+0 80 0 1
+0 74 1 6
+0 79 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b s8 s n8 s7 n7 coln6 coln7
+0
+4
+0 80 0 1
+0 74 1 6
+0 79 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b s8 s n8 s7 n7 coln7 coln8
+0
+4
+0 80 0 1
+0 74 1 6
+0 79 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b s9 s n9 s8 n8 coln0 coln1
+0
+4
+0 49 0 1
+0 79 1 6
+0 78 0 1
+0 89 0 1
+1
+end_operator
+begin_operator
+sendtohome-b s9 s n9 s8 n8 coln1 coln2
+0
+4
+0 49 0 1
+0 79 1 6
+0 78 0 1
+0 89 1 2
+1
+end_operator
+begin_operator
+sendtohome-b s9 s n9 s8 n8 coln2 coln3
+0
+4
+0 49 0 1
+0 79 1 6
+0 78 0 1
+0 89 2 3
+1
+end_operator
+begin_operator
+sendtohome-b s9 s n9 s8 n8 coln3 coln4
+0
+4
+0 49 0 1
+0 79 1 6
+0 78 0 1
+0 89 3 4
+1
+end_operator
+begin_operator
+sendtohome-b s9 s n9 s8 n8 coln4 coln5
+0
+4
+0 49 0 1
+0 79 1 6
+0 78 0 1
+0 89 4 5
+1
+end_operator
+begin_operator
+sendtohome-b s9 s n9 s8 n8 coln5 coln6
+0
+4
+0 49 0 1
+0 79 1 6
+0 78 0 1
+0 89 5 6
+1
+end_operator
+begin_operator
+sendtohome-b s9 s n9 s8 n8 coln6 coln7
+0
+4
+0 49 0 1
+0 79 1 6
+0 78 0 1
+0 89 6 7
+1
+end_operator
+begin_operator
+sendtohome-b s9 s n9 s8 n8 coln7 coln8
+0
+4
+0 49 0 1
+0 79 1 6
+0 78 0 1
+0 89 7 8
+1
+end_operator
+begin_operator
+sendtohome-b sa s n1 s0 n0 coln0 coln1
+0
+4
+0 7 0 1
+0 8 0 1
+0 89 0 1
+0 1 0 1
+1
+end_operator
+begin_operator
+sendtohome-b sa s n1 s0 n0 coln1 coln2
+0
+4
+0 7 0 1
+0 8 0 1
+0 89 1 2
+0 1 0 1
+1
+end_operator
+begin_operator
+sendtohome-b sa s n1 s0 n0 coln2 coln3
+0
+4
+0 7 0 1
+0 8 0 1
+0 89 2 3
+0 1 0 1
+1
+end_operator
+begin_operator
+sendtohome-b sa s n1 s0 n0 coln3 coln4
+0
+4
+0 7 0 1
+0 8 0 1
+0 89 3 4
+0 1 0 1
+1
+end_operator
+begin_operator
+sendtohome-b sa s n1 s0 n0 coln4 coln5
+0
+4
+0 7 0 1
+0 8 0 1
+0 89 4 5
+0 1 0 1
+1
+end_operator
+begin_operator
+sendtohome-b sa s n1 s0 n0 coln5 coln6
+0
+4
+0 7 0 1
+0 8 0 1
+0 89 5 6
+0 1 0 1
+1
+end_operator
+begin_operator
+sendtohome-b sa s n1 s0 n0 coln6 coln7
+0
+4
+0 7 0 1
+0 8 0 1
+0 89 6 7
+0 1 0 1
+1
+end_operator
+begin_operator
+sendtohome-b sa s n1 s0 n0 coln7 coln8
+0
+4
+0 7 0 1
+0 8 0 1
+0 89 7 8
+0 1 0 1
+1
+end_operator
+begin_operator
+sendtonewcol c10 d11 coln1 coln0
+1
+84 0
+3
+0 85 -1 0
+0 90 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c10 d11 coln2 coln1
+1
+84 0
+3
+0 85 -1 0
+0 90 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c10 d11 coln3 coln2
+1
+84 0
+3
+0 85 -1 0
+0 90 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c10 d11 coln4 coln3
+1
+84 0
+3
+0 85 -1 0
+0 90 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c10 d11 coln5 coln4
+1
+84 0
+3
+0 85 -1 0
+0 90 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c10 d11 coln6 coln5
+1
+84 0
+3
+0 85 -1 0
+0 90 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c10 d11 coln7 coln6
+1
+84 0
+3
+0 85 -1 0
+0 90 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c10 d11 coln8 coln7
+1
+84 0
+3
+0 85 -1 0
+0 90 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c10 h11 coln1 coln0
+1
+84 0
+3
+0 85 -1 0
+0 91 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c10 h11 coln2 coln1
+1
+84 0
+3
+0 85 -1 0
+0 91 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c10 h11 coln3 coln2
+1
+84 0
+3
+0 85 -1 0
+0 91 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c10 h11 coln4 coln3
+1
+84 0
+3
+0 85 -1 0
+0 91 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c10 h11 coln5 coln4
+1
+84 0
+3
+0 85 -1 0
+0 91 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c10 h11 coln6 coln5
+1
+84 0
+3
+0 85 -1 0
+0 91 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c10 h11 coln7 coln6
+1
+84 0
+3
+0 85 -1 0
+0 91 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c10 h11 coln8 coln7
+1
+84 0
+3
+0 85 -1 0
+0 91 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c10 s9 coln1 coln0
+1
+84 0
+3
+0 85 -1 0
+0 78 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c10 s9 coln2 coln1
+1
+84 0
+3
+0 85 -1 0
+0 78 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c10 s9 coln3 coln2
+1
+84 0
+3
+0 85 -1 0
+0 78 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c10 s9 coln4 coln3
+1
+84 0
+3
+0 85 -1 0
+0 78 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c10 s9 coln5 coln4
+1
+84 0
+3
+0 85 -1 0
+0 78 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c10 s9 coln6 coln5
+1
+84 0
+3
+0 85 -1 0
+0 78 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c10 s9 coln7 coln6
+1
+84 0
+3
+0 85 -1 0
+0 78 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c10 s9 coln8 coln7
+1
+84 0
+3
+0 85 -1 0
+0 78 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c11 ha coln1 coln0
+1
+92 0
+3
+0 13 -1 0
+0 10 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c11 ha coln2 coln1
+1
+92 0
+3
+0 13 -1 0
+0 10 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c11 ha coln3 coln2
+1
+92 0
+3
+0 13 -1 0
+0 10 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c11 ha coln4 coln3
+1
+92 0
+3
+0 13 -1 0
+0 10 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c11 ha coln5 coln4
+1
+92 0
+3
+0 13 -1 0
+0 10 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c11 ha coln6 coln5
+1
+92 0
+3
+0 13 -1 0
+0 10 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c11 ha coln7 coln6
+1
+92 0
+3
+0 13 -1 0
+0 10 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c11 ha coln8 coln7
+1
+92 0
+3
+0 13 -1 0
+0 10 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c2 c4 coln1 coln0
+1
+16 0
+3
+0 23 -1 0
+0 32 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c2 c4 coln2 coln1
+1
+16 0
+3
+0 23 -1 0
+0 32 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c2 c4 coln3 coln2
+1
+16 0
+3
+0 23 -1 0
+0 32 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c2 c4 coln4 coln3
+1
+16 0
+3
+0 23 -1 0
+0 32 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c2 c4 coln5 coln4
+1
+16 0
+3
+0 23 -1 0
+0 32 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c2 c4 coln6 coln5
+1
+16 0
+3
+0 23 -1 0
+0 32 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c2 c4 coln7 coln6
+1
+16 0
+3
+0 23 -1 0
+0 32 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c2 c4 coln8 coln7
+1
+16 0
+3
+0 23 -1 0
+0 32 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c2 d3 coln1 coln0
+1
+16 0
+3
+0 23 -1 0
+0 31 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c2 d3 coln2 coln1
+1
+16 0
+3
+0 23 -1 0
+0 31 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c2 d3 coln3 coln2
+1
+16 0
+3
+0 23 -1 0
+0 31 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c2 d3 coln4 coln3
+1
+16 0
+3
+0 23 -1 0
+0 31 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c2 d3 coln5 coln4
+1
+16 0
+3
+0 23 -1 0
+0 31 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c2 d3 coln6 coln5
+1
+16 0
+3
+0 23 -1 0
+0 31 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c2 d3 coln7 coln6
+1
+16 0
+3
+0 23 -1 0
+0 31 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c2 d3 coln8 coln7
+1
+16 0
+3
+0 23 -1 0
+0 31 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c2 h3 coln1 coln0
+1
+16 0
+3
+0 23 -1 0
+0 27 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c2 h3 coln2 coln1
+1
+16 0
+3
+0 23 -1 0
+0 27 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c2 h3 coln3 coln2
+1
+16 0
+3
+0 23 -1 0
+0 27 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c2 h3 coln4 coln3
+1
+16 0
+3
+0 23 -1 0
+0 27 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c2 h3 coln5 coln4
+1
+16 0
+3
+0 23 -1 0
+0 27 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c2 h3 coln6 coln5
+1
+16 0
+3
+0 23 -1 0
+0 27 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c2 h3 coln7 coln6
+1
+16 0
+3
+0 23 -1 0
+0 27 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c2 h3 coln8 coln7
+1
+16 0
+3
+0 23 -1 0
+0 27 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c3 d4 coln1 coln0
+1
+34 0
+3
+0 35 -1 0
+0 42 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c3 d4 coln2 coln1
+1
+34 0
+3
+0 35 -1 0
+0 42 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c3 d4 coln3 coln2
+1
+34 0
+3
+0 35 -1 0
+0 42 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c3 d4 coln4 coln3
+1
+34 0
+3
+0 35 -1 0
+0 42 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c3 d4 coln5 coln4
+1
+34 0
+3
+0 35 -1 0
+0 42 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c3 d4 coln6 coln5
+1
+34 0
+3
+0 35 -1 0
+0 42 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c3 d4 coln7 coln6
+1
+34 0
+3
+0 35 -1 0
+0 42 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c3 d4 coln8 coln7
+1
+34 0
+3
+0 35 -1 0
+0 42 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c3 d5 coln1 coln0
+1
+34 0
+3
+0 35 -1 0
+0 40 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c3 d5 coln2 coln1
+1
+34 0
+3
+0 35 -1 0
+0 40 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c3 d5 coln3 coln2
+1
+34 0
+3
+0 35 -1 0
+0 40 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c3 d5 coln4 coln3
+1
+34 0
+3
+0 35 -1 0
+0 40 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c3 d5 coln5 coln4
+1
+34 0
+3
+0 35 -1 0
+0 40 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c3 d5 coln6 coln5
+1
+34 0
+3
+0 35 -1 0
+0 40 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c3 d5 coln7 coln6
+1
+34 0
+3
+0 35 -1 0
+0 40 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c3 d5 coln8 coln7
+1
+34 0
+3
+0 35 -1 0
+0 40 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c3 h4 coln1 coln0
+1
+34 0
+3
+0 35 -1 0
+0 36 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c3 h4 coln2 coln1
+1
+34 0
+3
+0 35 -1 0
+0 36 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c3 h4 coln3 coln2
+1
+34 0
+3
+0 35 -1 0
+0 36 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c3 h4 coln4 coln3
+1
+34 0
+3
+0 35 -1 0
+0 36 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c3 h4 coln5 coln4
+1
+34 0
+3
+0 35 -1 0
+0 36 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c3 h4 coln6 coln5
+1
+34 0
+3
+0 35 -1 0
+0 36 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c3 h4 coln7 coln6
+1
+34 0
+3
+0 35 -1 0
+0 36 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c3 h4 coln8 coln7
+1
+34 0
+3
+0 35 -1 0
+0 36 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c4 d5 coln1 coln0
+1
+32 0
+3
+0 33 -1 0
+0 40 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c4 d5 coln2 coln1
+1
+32 0
+3
+0 33 -1 0
+0 40 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c4 d5 coln3 coln2
+1
+32 0
+3
+0 33 -1 0
+0 40 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c4 d5 coln4 coln3
+1
+32 0
+3
+0 33 -1 0
+0 40 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c4 d5 coln5 coln4
+1
+32 0
+3
+0 33 -1 0
+0 40 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c4 d5 coln6 coln5
+1
+32 0
+3
+0 33 -1 0
+0 40 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c4 d5 coln7 coln6
+1
+32 0
+3
+0 33 -1 0
+0 40 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c4 d5 coln8 coln7
+1
+32 0
+3
+0 33 -1 0
+0 40 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c4 h10 coln1 coln0
+1
+32 0
+3
+0 33 -1 0
+0 82 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c4 h10 coln2 coln1
+1
+32 0
+3
+0 33 -1 0
+0 82 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c4 h10 coln3 coln2
+1
+32 0
+3
+0 33 -1 0
+0 82 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c4 h10 coln4 coln3
+1
+32 0
+3
+0 33 -1 0
+0 82 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c4 h10 coln5 coln4
+1
+32 0
+3
+0 33 -1 0
+0 82 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c4 h10 coln6 coln5
+1
+32 0
+3
+0 33 -1 0
+0 82 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c4 h10 coln7 coln6
+1
+32 0
+3
+0 33 -1 0
+0 82 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c4 h10 coln8 coln7
+1
+32 0
+3
+0 33 -1 0
+0 82 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c4 h5 coln1 coln0
+1
+32 0
+3
+0 33 -1 0
+0 38 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c4 h5 coln2 coln1
+1
+32 0
+3
+0 33 -1 0
+0 38 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c4 h5 coln3 coln2
+1
+32 0
+3
+0 33 -1 0
+0 38 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c4 h5 coln4 coln3
+1
+32 0
+3
+0 33 -1 0
+0 38 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c4 h5 coln5 coln4
+1
+32 0
+3
+0 33 -1 0
+0 38 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c4 h5 coln6 coln5
+1
+32 0
+3
+0 33 -1 0
+0 38 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c4 h5 coln7 coln6
+1
+32 0
+3
+0 33 -1 0
+0 38 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c4 h5 coln8 coln7
+1
+32 0
+3
+0 33 -1 0
+0 38 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c5 c11 coln1 coln0
+1
+56 0
+3
+0 55 -1 0
+0 92 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c5 c11 coln2 coln1
+1
+56 0
+3
+0 55 -1 0
+0 92 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c5 c11 coln3 coln2
+1
+56 0
+3
+0 55 -1 0
+0 92 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c5 c11 coln4 coln3
+1
+56 0
+3
+0 55 -1 0
+0 92 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c5 c11 coln5 coln4
+1
+56 0
+3
+0 55 -1 0
+0 92 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c5 c11 coln6 coln5
+1
+56 0
+3
+0 55 -1 0
+0 92 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c5 c11 coln7 coln6
+1
+56 0
+3
+0 55 -1 0
+0 92 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c5 c11 coln8 coln7
+1
+56 0
+3
+0 55 -1 0
+0 92 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c5 d6 coln1 coln0
+1
+56 0
+3
+0 55 -1 0
+0 57 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c5 d6 coln2 coln1
+1
+56 0
+3
+0 55 -1 0
+0 57 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c5 d6 coln3 coln2
+1
+56 0
+3
+0 55 -1 0
+0 57 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c5 d6 coln4 coln3
+1
+56 0
+3
+0 55 -1 0
+0 57 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c5 d6 coln5 coln4
+1
+56 0
+3
+0 55 -1 0
+0 57 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c5 d6 coln6 coln5
+1
+56 0
+3
+0 55 -1 0
+0 57 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c5 d6 coln7 coln6
+1
+56 0
+3
+0 55 -1 0
+0 57 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c5 d6 coln8 coln7
+1
+56 0
+3
+0 55 -1 0
+0 57 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c5 h6 coln1 coln0
+1
+56 0
+3
+0 55 -1 0
+0 58 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c5 h6 coln2 coln1
+1
+56 0
+3
+0 55 -1 0
+0 58 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c5 h6 coln3 coln2
+1
+56 0
+3
+0 55 -1 0
+0 58 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c5 h6 coln4 coln3
+1
+56 0
+3
+0 55 -1 0
+0 58 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c5 h6 coln5 coln4
+1
+56 0
+3
+0 55 -1 0
+0 58 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c5 h6 coln6 coln5
+1
+56 0
+3
+0 55 -1 0
+0 58 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c5 h6 coln7 coln6
+1
+56 0
+3
+0 55 -1 0
+0 58 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c5 h6 coln8 coln7
+1
+56 0
+3
+0 55 -1 0
+0 58 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c6 d7 coln1 coln0
+1
+62 0
+3
+0 61 -1 0
+0 63 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c6 d7 coln2 coln1
+1
+62 0
+3
+0 61 -1 0
+0 63 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c6 d7 coln3 coln2
+1
+62 0
+3
+0 61 -1 0
+0 63 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c6 d7 coln4 coln3
+1
+62 0
+3
+0 61 -1 0
+0 63 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c6 d7 coln5 coln4
+1
+62 0
+3
+0 61 -1 0
+0 63 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c6 d7 coln6 coln5
+1
+62 0
+3
+0 61 -1 0
+0 63 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c6 d7 coln7 coln6
+1
+62 0
+3
+0 61 -1 0
+0 63 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c6 d7 coln8 coln7
+1
+62 0
+3
+0 61 -1 0
+0 63 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c6 h7 coln1 coln0
+1
+62 0
+3
+0 61 -1 0
+0 60 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c6 h7 coln2 coln1
+1
+62 0
+3
+0 61 -1 0
+0 60 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c6 h7 coln3 coln2
+1
+62 0
+3
+0 61 -1 0
+0 60 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c6 h7 coln4 coln3
+1
+62 0
+3
+0 61 -1 0
+0 60 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c6 h7 coln5 coln4
+1
+62 0
+3
+0 61 -1 0
+0 60 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c6 h7 coln6 coln5
+1
+62 0
+3
+0 61 -1 0
+0 60 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c6 h7 coln7 coln6
+1
+62 0
+3
+0 61 -1 0
+0 60 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c6 h7 coln8 coln7
+1
+62 0
+3
+0 61 -1 0
+0 60 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c6 s10 coln1 coln0
+1
+62 0
+3
+0 61 -1 0
+0 86 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c6 s10 coln2 coln1
+1
+62 0
+3
+0 61 -1 0
+0 86 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c6 s10 coln3 coln2
+1
+62 0
+3
+0 61 -1 0
+0 86 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c6 s10 coln4 coln3
+1
+62 0
+3
+0 61 -1 0
+0 86 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c6 s10 coln5 coln4
+1
+62 0
+3
+0 61 -1 0
+0 86 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c6 s10 coln6 coln5
+1
+62 0
+3
+0 61 -1 0
+0 86 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c6 s10 coln7 coln6
+1
+62 0
+3
+0 61 -1 0
+0 86 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c6 s10 coln8 coln7
+1
+62 0
+3
+0 61 -1 0
+0 86 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c7 d8 coln1 coln0
+1
+65 0
+3
+0 66 -1 0
+0 75 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c7 d8 coln2 coln1
+1
+65 0
+3
+0 66 -1 0
+0 75 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c7 d8 coln3 coln2
+1
+65 0
+3
+0 66 -1 0
+0 75 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c7 d8 coln4 coln3
+1
+65 0
+3
+0 66 -1 0
+0 75 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c7 d8 coln5 coln4
+1
+65 0
+3
+0 66 -1 0
+0 75 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c7 d8 coln6 coln5
+1
+65 0
+3
+0 66 -1 0
+0 75 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c7 d8 coln7 coln6
+1
+65 0
+3
+0 66 -1 0
+0 75 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c7 d8 coln8 coln7
+1
+65 0
+3
+0 66 -1 0
+0 75 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c7 h8 coln1 coln0
+1
+65 0
+3
+0 66 -1 0
+0 72 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c7 h8 coln2 coln1
+1
+65 0
+3
+0 66 -1 0
+0 72 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c7 h8 coln3 coln2
+1
+65 0
+3
+0 66 -1 0
+0 72 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c7 h8 coln4 coln3
+1
+65 0
+3
+0 66 -1 0
+0 72 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c7 h8 coln5 coln4
+1
+65 0
+3
+0 66 -1 0
+0 72 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c7 h8 coln6 coln5
+1
+65 0
+3
+0 66 -1 0
+0 72 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c7 h8 coln7 coln6
+1
+65 0
+3
+0 66 -1 0
+0 72 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c7 h8 coln8 coln7
+1
+65 0
+3
+0 66 -1 0
+0 72 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c7 s11 coln1 coln0
+1
+65 0
+3
+0 66 -1 0
+0 93 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c7 s11 coln2 coln1
+1
+65 0
+3
+0 66 -1 0
+0 93 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c7 s11 coln3 coln2
+1
+65 0
+3
+0 66 -1 0
+0 93 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c7 s11 coln4 coln3
+1
+65 0
+3
+0 66 -1 0
+0 93 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c7 s11 coln5 coln4
+1
+65 0
+3
+0 66 -1 0
+0 93 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c7 s11 coln6 coln5
+1
+65 0
+3
+0 66 -1 0
+0 93 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c7 s11 coln7 coln6
+1
+65 0
+3
+0 66 -1 0
+0 93 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c7 s11 coln8 coln7
+1
+65 0
+3
+0 66 -1 0
+0 93 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c8 d9 coln1 coln0
+1
+67 0
+3
+0 68 -1 0
+0 69 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c8 d9 coln2 coln1
+1
+67 0
+3
+0 68 -1 0
+0 69 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c8 d9 coln3 coln2
+1
+67 0
+3
+0 68 -1 0
+0 69 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c8 d9 coln4 coln3
+1
+67 0
+3
+0 68 -1 0
+0 69 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c8 d9 coln5 coln4
+1
+67 0
+3
+0 68 -1 0
+0 69 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c8 d9 coln6 coln5
+1
+67 0
+3
+0 68 -1 0
+0 69 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c8 d9 coln7 coln6
+1
+67 0
+3
+0 68 -1 0
+0 69 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c8 d9 coln8 coln7
+1
+67 0
+3
+0 68 -1 0
+0 69 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c8 h11 coln1 coln0
+1
+67 0
+3
+0 68 -1 0
+0 91 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c8 h11 coln2 coln1
+1
+67 0
+3
+0 68 -1 0
+0 91 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c8 h11 coln3 coln2
+1
+67 0
+3
+0 68 -1 0
+0 91 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c8 h11 coln4 coln3
+1
+67 0
+3
+0 68 -1 0
+0 91 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c8 h11 coln5 coln4
+1
+67 0
+3
+0 68 -1 0
+0 91 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c8 h11 coln6 coln5
+1
+67 0
+3
+0 68 -1 0
+0 91 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c8 h11 coln7 coln6
+1
+67 0
+3
+0 68 -1 0
+0 91 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c8 h11 coln8 coln7
+1
+67 0
+3
+0 68 -1 0
+0 91 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c8 h9 coln1 coln0
+1
+67 0
+3
+0 68 -1 0
+0 81 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c8 h9 coln2 coln1
+1
+67 0
+3
+0 68 -1 0
+0 81 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c8 h9 coln3 coln2
+1
+67 0
+3
+0 68 -1 0
+0 81 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c8 h9 coln4 coln3
+1
+67 0
+3
+0 68 -1 0
+0 81 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c8 h9 coln5 coln4
+1
+67 0
+3
+0 68 -1 0
+0 81 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c8 h9 coln6 coln5
+1
+67 0
+3
+0 68 -1 0
+0 81 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c8 h9 coln7 coln6
+1
+67 0
+3
+0 68 -1 0
+0 81 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c8 h9 coln8 coln7
+1
+67 0
+3
+0 68 -1 0
+0 81 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c9 d10 coln1 coln0
+1
+77 0
+3
+0 51 -1 0
+0 70 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c9 d10 coln2 coln1
+1
+77 0
+3
+0 51 -1 0
+0 70 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c9 d10 coln3 coln2
+1
+77 0
+3
+0 51 -1 0
+0 70 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c9 d10 coln4 coln3
+1
+77 0
+3
+0 51 -1 0
+0 70 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c9 d10 coln5 coln4
+1
+77 0
+3
+0 51 -1 0
+0 70 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c9 d10 coln6 coln5
+1
+77 0
+3
+0 51 -1 0
+0 70 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c9 d10 coln7 coln6
+1
+77 0
+3
+0 51 -1 0
+0 70 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c9 d10 coln8 coln7
+1
+77 0
+3
+0 51 -1 0
+0 70 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c9 h10 coln1 coln0
+1
+77 0
+3
+0 51 -1 0
+0 82 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c9 h10 coln2 coln1
+1
+77 0
+3
+0 51 -1 0
+0 82 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c9 h10 coln3 coln2
+1
+77 0
+3
+0 51 -1 0
+0 82 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c9 h10 coln4 coln3
+1
+77 0
+3
+0 51 -1 0
+0 82 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c9 h10 coln5 coln4
+1
+77 0
+3
+0 51 -1 0
+0 82 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c9 h10 coln6 coln5
+1
+77 0
+3
+0 51 -1 0
+0 82 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c9 h10 coln7 coln6
+1
+77 0
+3
+0 51 -1 0
+0 82 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c9 h10 coln8 coln7
+1
+77 0
+3
+0 51 -1 0
+0 82 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol c9 s2 coln1 coln0
+1
+77 0
+3
+0 51 -1 0
+0 19 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol c9 s2 coln2 coln1
+1
+77 0
+3
+0 51 -1 0
+0 19 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol c9 s2 coln3 coln2
+1
+77 0
+3
+0 51 -1 0
+0 19 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol c9 s2 coln4 coln3
+1
+77 0
+3
+0 51 -1 0
+0 19 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol c9 s2 coln5 coln4
+1
+77 0
+3
+0 51 -1 0
+0 19 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol c9 s2 coln6 coln5
+1
+77 0
+3
+0 51 -1 0
+0 19 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol c9 s2 coln7 coln6
+1
+77 0
+3
+0 51 -1 0
+0 19 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol c9 s2 coln8 coln7
+1
+77 0
+3
+0 51 -1 0
+0 19 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol ca s4 coln1 coln0
+1
+6 0
+3
+0 5 -1 0
+0 29 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol ca s4 coln2 coln1
+1
+6 0
+3
+0 5 -1 0
+0 29 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol ca s4 coln3 coln2
+1
+6 0
+3
+0 5 -1 0
+0 29 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol ca s4 coln4 coln3
+1
+6 0
+3
+0 5 -1 0
+0 29 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol ca s4 coln5 coln4
+1
+6 0
+3
+0 5 -1 0
+0 29 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol ca s4 coln6 coln5
+1
+6 0
+3
+0 5 -1 0
+0 29 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol ca s4 coln7 coln6
+1
+6 0
+3
+0 5 -1 0
+0 29 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol ca s4 coln8 coln7
+1
+6 0
+3
+0 5 -1 0
+0 29 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d10 c11 coln1 coln0
+1
+70 0
+3
+0 52 -1 0
+0 92 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d10 c11 coln2 coln1
+1
+70 0
+3
+0 52 -1 0
+0 92 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d10 c11 coln3 coln2
+1
+70 0
+3
+0 52 -1 0
+0 92 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d10 c11 coln4 coln3
+1
+70 0
+3
+0 52 -1 0
+0 92 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d10 c11 coln5 coln4
+1
+70 0
+3
+0 52 -1 0
+0 92 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d10 c11 coln6 coln5
+1
+70 0
+3
+0 52 -1 0
+0 92 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d10 c11 coln7 coln6
+1
+70 0
+3
+0 52 -1 0
+0 92 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d10 c11 coln8 coln7
+1
+70 0
+3
+0 52 -1 0
+0 92 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d10 h2 coln1 coln0
+1
+70 0
+3
+0 52 -1 0
+0 21 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d10 h2 coln2 coln1
+1
+70 0
+3
+0 52 -1 0
+0 21 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d10 h2 coln3 coln2
+1
+70 0
+3
+0 52 -1 0
+0 21 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d10 h2 coln4 coln3
+1
+70 0
+3
+0 52 -1 0
+0 21 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d10 h2 coln5 coln4
+1
+70 0
+3
+0 52 -1 0
+0 21 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d10 h2 coln6 coln5
+1
+70 0
+3
+0 52 -1 0
+0 21 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d10 h2 coln7 coln6
+1
+70 0
+3
+0 52 -1 0
+0 21 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d10 h2 coln8 coln7
+1
+70 0
+3
+0 52 -1 0
+0 21 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d10 s11 coln1 coln0
+1
+70 0
+3
+0 52 -1 0
+0 93 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d10 s11 coln2 coln1
+1
+70 0
+3
+0 52 -1 0
+0 93 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d10 s11 coln3 coln2
+1
+70 0
+3
+0 52 -1 0
+0 93 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d10 s11 coln4 coln3
+1
+70 0
+3
+0 52 -1 0
+0 93 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d10 s11 coln5 coln4
+1
+70 0
+3
+0 52 -1 0
+0 93 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d10 s11 coln6 coln5
+1
+70 0
+3
+0 52 -1 0
+0 93 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d10 s11 coln7 coln6
+1
+70 0
+3
+0 52 -1 0
+0 93 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d10 s11 coln8 coln7
+1
+70 0
+3
+0 52 -1 0
+0 93 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d2 c3 coln1 coln0
+1
+17 0
+3
+0 18 -1 0
+0 34 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d2 c3 coln2 coln1
+1
+17 0
+3
+0 18 -1 0
+0 34 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d2 c3 coln3 coln2
+1
+17 0
+3
+0 18 -1 0
+0 34 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d2 c3 coln4 coln3
+1
+17 0
+3
+0 18 -1 0
+0 34 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d2 c3 coln5 coln4
+1
+17 0
+3
+0 18 -1 0
+0 34 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d2 c3 coln6 coln5
+1
+17 0
+3
+0 18 -1 0
+0 34 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d2 c3 coln7 coln6
+1
+17 0
+3
+0 18 -1 0
+0 34 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d2 c3 coln8 coln7
+1
+17 0
+3
+0 18 -1 0
+0 34 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d2 s3 coln1 coln0
+1
+17 0
+3
+0 18 -1 0
+0 25 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d2 s3 coln2 coln1
+1
+17 0
+3
+0 18 -1 0
+0 25 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d2 s3 coln3 coln2
+1
+17 0
+3
+0 18 -1 0
+0 25 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d2 s3 coln4 coln3
+1
+17 0
+3
+0 18 -1 0
+0 25 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d2 s3 coln5 coln4
+1
+17 0
+3
+0 18 -1 0
+0 25 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d2 s3 coln6 coln5
+1
+17 0
+3
+0 18 -1 0
+0 25 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d2 s3 coln7 coln6
+1
+17 0
+3
+0 18 -1 0
+0 25 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d2 s3 coln8 coln7
+1
+17 0
+3
+0 18 -1 0
+0 25 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d3 c4 coln1 coln0
+1
+31 0
+3
+0 30 -1 0
+0 32 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d3 c4 coln2 coln1
+1
+31 0
+3
+0 30 -1 0
+0 32 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d3 c4 coln3 coln2
+1
+31 0
+3
+0 30 -1 0
+0 32 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d3 c4 coln4 coln3
+1
+31 0
+3
+0 30 -1 0
+0 32 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d3 c4 coln5 coln4
+1
+31 0
+3
+0 30 -1 0
+0 32 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d3 c4 coln6 coln5
+1
+31 0
+3
+0 30 -1 0
+0 32 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d3 c4 coln7 coln6
+1
+31 0
+3
+0 30 -1 0
+0 32 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d3 c4 coln8 coln7
+1
+31 0
+3
+0 30 -1 0
+0 32 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d3 ca coln1 coln0
+1
+31 0
+3
+0 30 -1 0
+0 6 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d3 ca coln2 coln1
+1
+31 0
+3
+0 30 -1 0
+0 6 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d3 ca coln3 coln2
+1
+31 0
+3
+0 30 -1 0
+0 6 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d3 ca coln4 coln3
+1
+31 0
+3
+0 30 -1 0
+0 6 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d3 ca coln5 coln4
+1
+31 0
+3
+0 30 -1 0
+0 6 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d3 ca coln6 coln5
+1
+31 0
+3
+0 30 -1 0
+0 6 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d3 ca coln7 coln6
+1
+31 0
+3
+0 30 -1 0
+0 6 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d3 ca coln8 coln7
+1
+31 0
+3
+0 30 -1 0
+0 6 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d3 s4 coln1 coln0
+1
+31 0
+3
+0 30 -1 0
+0 29 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d3 s4 coln2 coln1
+1
+31 0
+3
+0 30 -1 0
+0 29 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d3 s4 coln3 coln2
+1
+31 0
+3
+0 30 -1 0
+0 29 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d3 s4 coln4 coln3
+1
+31 0
+3
+0 30 -1 0
+0 29 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d3 s4 coln5 coln4
+1
+31 0
+3
+0 30 -1 0
+0 29 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d3 s4 coln6 coln5
+1
+31 0
+3
+0 30 -1 0
+0 29 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d3 s4 coln7 coln6
+1
+31 0
+3
+0 30 -1 0
+0 29 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d3 s4 coln8 coln7
+1
+31 0
+3
+0 30 -1 0
+0 29 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d4 c5 coln1 coln0
+1
+42 0
+3
+0 43 -1 0
+0 56 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d4 c5 coln2 coln1
+1
+42 0
+3
+0 43 -1 0
+0 56 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d4 c5 coln3 coln2
+1
+42 0
+3
+0 43 -1 0
+0 56 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d4 c5 coln4 coln3
+1
+42 0
+3
+0 43 -1 0
+0 56 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d4 c5 coln5 coln4
+1
+42 0
+3
+0 43 -1 0
+0 56 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d4 c5 coln6 coln5
+1
+42 0
+3
+0 43 -1 0
+0 56 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d4 c5 coln7 coln6
+1
+42 0
+3
+0 43 -1 0
+0 56 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d4 c5 coln8 coln7
+1
+42 0
+3
+0 43 -1 0
+0 56 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d4 s5 coln1 coln0
+1
+42 0
+3
+0 43 -1 0
+0 44 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d4 s5 coln2 coln1
+1
+42 0
+3
+0 43 -1 0
+0 44 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d4 s5 coln3 coln2
+1
+42 0
+3
+0 43 -1 0
+0 44 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d4 s5 coln4 coln3
+1
+42 0
+3
+0 43 -1 0
+0 44 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d4 s5 coln5 coln4
+1
+42 0
+3
+0 43 -1 0
+0 44 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d4 s5 coln6 coln5
+1
+42 0
+3
+0 43 -1 0
+0 44 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d4 s5 coln7 coln6
+1
+42 0
+3
+0 43 -1 0
+0 44 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d4 s5 coln8 coln7
+1
+42 0
+3
+0 43 -1 0
+0 44 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d4 s6 coln1 coln0
+1
+42 0
+3
+0 43 -1 0
+0 46 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d4 s6 coln2 coln1
+1
+42 0
+3
+0 43 -1 0
+0 46 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d4 s6 coln3 coln2
+1
+42 0
+3
+0 43 -1 0
+0 46 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d4 s6 coln4 coln3
+1
+42 0
+3
+0 43 -1 0
+0 46 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d4 s6 coln5 coln4
+1
+42 0
+3
+0 43 -1 0
+0 46 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d4 s6 coln6 coln5
+1
+42 0
+3
+0 43 -1 0
+0 46 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d4 s6 coln7 coln6
+1
+42 0
+3
+0 43 -1 0
+0 46 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d4 s6 coln8 coln7
+1
+42 0
+3
+0 43 -1 0
+0 46 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d5 c6 coln1 coln0
+1
+40 0
+3
+0 41 -1 0
+0 62 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d5 c6 coln2 coln1
+1
+40 0
+3
+0 41 -1 0
+0 62 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d5 c6 coln3 coln2
+1
+40 0
+3
+0 41 -1 0
+0 62 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d5 c6 coln4 coln3
+1
+40 0
+3
+0 41 -1 0
+0 62 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d5 c6 coln5 coln4
+1
+40 0
+3
+0 41 -1 0
+0 62 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d5 c6 coln6 coln5
+1
+40 0
+3
+0 41 -1 0
+0 62 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d5 c6 coln7 coln6
+1
+40 0
+3
+0 41 -1 0
+0 62 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d5 c6 coln8 coln7
+1
+40 0
+3
+0 41 -1 0
+0 62 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d5 c7 coln1 coln0
+1
+40 0
+3
+0 41 -1 0
+0 65 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d5 c7 coln2 coln1
+1
+40 0
+3
+0 41 -1 0
+0 65 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d5 c7 coln3 coln2
+1
+40 0
+3
+0 41 -1 0
+0 65 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d5 c7 coln4 coln3
+1
+40 0
+3
+0 41 -1 0
+0 65 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d5 c7 coln5 coln4
+1
+40 0
+3
+0 41 -1 0
+0 65 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d5 c7 coln6 coln5
+1
+40 0
+3
+0 41 -1 0
+0 65 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d5 c7 coln7 coln6
+1
+40 0
+3
+0 41 -1 0
+0 65 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d5 c7 coln8 coln7
+1
+40 0
+3
+0 41 -1 0
+0 65 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d5 s6 coln1 coln0
+1
+40 0
+3
+0 41 -1 0
+0 46 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d5 s6 coln2 coln1
+1
+40 0
+3
+0 41 -1 0
+0 46 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d5 s6 coln3 coln2
+1
+40 0
+3
+0 41 -1 0
+0 46 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d5 s6 coln4 coln3
+1
+40 0
+3
+0 41 -1 0
+0 46 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d5 s6 coln5 coln4
+1
+40 0
+3
+0 41 -1 0
+0 46 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d5 s6 coln6 coln5
+1
+40 0
+3
+0 41 -1 0
+0 46 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d5 s6 coln7 coln6
+1
+40 0
+3
+0 41 -1 0
+0 46 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d5 s6 coln8 coln7
+1
+40 0
+3
+0 41 -1 0
+0 46 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d6 c7 coln1 coln0
+1
+57 0
+3
+0 48 -1 0
+0 65 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d6 c7 coln2 coln1
+1
+57 0
+3
+0 48 -1 0
+0 65 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d6 c7 coln3 coln2
+1
+57 0
+3
+0 48 -1 0
+0 65 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d6 c7 coln4 coln3
+1
+57 0
+3
+0 48 -1 0
+0 65 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d6 c7 coln5 coln4
+1
+57 0
+3
+0 48 -1 0
+0 65 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d6 c7 coln6 coln5
+1
+57 0
+3
+0 48 -1 0
+0 65 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d6 c7 coln7 coln6
+1
+57 0
+3
+0 48 -1 0
+0 65 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d6 c7 coln8 coln7
+1
+57 0
+3
+0 48 -1 0
+0 65 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d6 d4 coln1 coln0
+1
+57 0
+3
+0 48 -1 0
+0 42 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d6 d4 coln2 coln1
+1
+57 0
+3
+0 48 -1 0
+0 42 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d6 d4 coln3 coln2
+1
+57 0
+3
+0 48 -1 0
+0 42 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d6 d4 coln4 coln3
+1
+57 0
+3
+0 48 -1 0
+0 42 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d6 d4 coln5 coln4
+1
+57 0
+3
+0 48 -1 0
+0 42 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d6 d4 coln6 coln5
+1
+57 0
+3
+0 48 -1 0
+0 42 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d6 d4 coln7 coln6
+1
+57 0
+3
+0 48 -1 0
+0 42 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d6 d4 coln8 coln7
+1
+57 0
+3
+0 48 -1 0
+0 42 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d6 s7 coln1 coln0
+1
+57 0
+3
+0 48 -1 0
+0 74 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d6 s7 coln2 coln1
+1
+57 0
+3
+0 48 -1 0
+0 74 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d6 s7 coln3 coln2
+1
+57 0
+3
+0 48 -1 0
+0 74 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d6 s7 coln4 coln3
+1
+57 0
+3
+0 48 -1 0
+0 74 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d6 s7 coln5 coln4
+1
+57 0
+3
+0 48 -1 0
+0 74 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d6 s7 coln6 coln5
+1
+57 0
+3
+0 48 -1 0
+0 74 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d6 s7 coln7 coln6
+1
+57 0
+3
+0 48 -1 0
+0 74 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d6 s7 coln8 coln7
+1
+57 0
+3
+0 48 -1 0
+0 74 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d7 c8 coln1 coln0
+1
+63 0
+3
+0 64 -1 0
+0 67 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d7 c8 coln2 coln1
+1
+63 0
+3
+0 64 -1 0
+0 67 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d7 c8 coln3 coln2
+1
+63 0
+3
+0 64 -1 0
+0 67 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d7 c8 coln4 coln3
+1
+63 0
+3
+0 64 -1 0
+0 67 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d7 c8 coln5 coln4
+1
+63 0
+3
+0 64 -1 0
+0 67 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d7 c8 coln6 coln5
+1
+63 0
+3
+0 64 -1 0
+0 67 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d7 c8 coln7 coln6
+1
+63 0
+3
+0 64 -1 0
+0 67 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d7 c8 coln8 coln7
+1
+63 0
+3
+0 64 -1 0
+0 67 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d7 h8 coln1 coln0
+1
+63 0
+3
+0 64 -1 0
+0 72 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d7 h8 coln2 coln1
+1
+63 0
+3
+0 64 -1 0
+0 72 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d7 h8 coln3 coln2
+1
+63 0
+3
+0 64 -1 0
+0 72 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d7 h8 coln4 coln3
+1
+63 0
+3
+0 64 -1 0
+0 72 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d7 h8 coln5 coln4
+1
+63 0
+3
+0 64 -1 0
+0 72 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d7 h8 coln6 coln5
+1
+63 0
+3
+0 64 -1 0
+0 72 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d7 h8 coln7 coln6
+1
+63 0
+3
+0 64 -1 0
+0 72 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d7 h8 coln8 coln7
+1
+63 0
+3
+0 64 -1 0
+0 72 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d7 s8 coln1 coln0
+1
+63 0
+3
+0 64 -1 0
+0 79 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d7 s8 coln2 coln1
+1
+63 0
+3
+0 64 -1 0
+0 79 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d7 s8 coln3 coln2
+1
+63 0
+3
+0 64 -1 0
+0 79 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d7 s8 coln4 coln3
+1
+63 0
+3
+0 64 -1 0
+0 79 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d7 s8 coln5 coln4
+1
+63 0
+3
+0 64 -1 0
+0 79 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d7 s8 coln6 coln5
+1
+63 0
+3
+0 64 -1 0
+0 79 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d7 s8 coln7 coln6
+1
+63 0
+3
+0 64 -1 0
+0 79 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d7 s8 coln8 coln7
+1
+63 0
+3
+0 64 -1 0
+0 79 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d8 c6 coln1 coln0
+1
+75 0
+3
+0 76 -1 0
+0 62 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d8 c6 coln2 coln1
+1
+75 0
+3
+0 76 -1 0
+0 62 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d8 c6 coln3 coln2
+1
+75 0
+3
+0 76 -1 0
+0 62 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d8 c6 coln4 coln3
+1
+75 0
+3
+0 76 -1 0
+0 62 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d8 c6 coln5 coln4
+1
+75 0
+3
+0 76 -1 0
+0 62 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d8 c6 coln6 coln5
+1
+75 0
+3
+0 76 -1 0
+0 62 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d8 c6 coln7 coln6
+1
+75 0
+3
+0 76 -1 0
+0 62 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d8 c6 coln8 coln7
+1
+75 0
+3
+0 76 -1 0
+0 62 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d8 c9 coln1 coln0
+1
+75 0
+3
+0 76 -1 0
+0 77 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d8 c9 coln2 coln1
+1
+75 0
+3
+0 76 -1 0
+0 77 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d8 c9 coln3 coln2
+1
+75 0
+3
+0 76 -1 0
+0 77 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d8 c9 coln4 coln3
+1
+75 0
+3
+0 76 -1 0
+0 77 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d8 c9 coln5 coln4
+1
+75 0
+3
+0 76 -1 0
+0 77 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d8 c9 coln6 coln5
+1
+75 0
+3
+0 76 -1 0
+0 77 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d8 c9 coln7 coln6
+1
+75 0
+3
+0 76 -1 0
+0 77 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d8 c9 coln8 coln7
+1
+75 0
+3
+0 76 -1 0
+0 77 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d8 s9 coln1 coln0
+1
+75 0
+3
+0 76 -1 0
+0 78 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d8 s9 coln2 coln1
+1
+75 0
+3
+0 76 -1 0
+0 78 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d8 s9 coln3 coln2
+1
+75 0
+3
+0 76 -1 0
+0 78 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d8 s9 coln4 coln3
+1
+75 0
+3
+0 76 -1 0
+0 78 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d8 s9 coln5 coln4
+1
+75 0
+3
+0 76 -1 0
+0 78 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d8 s9 coln6 coln5
+1
+75 0
+3
+0 76 -1 0
+0 78 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d8 s9 coln7 coln6
+1
+75 0
+3
+0 76 -1 0
+0 78 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d8 s9 coln8 coln7
+1
+75 0
+3
+0 76 -1 0
+0 78 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d9 c10 coln1 coln0
+1
+69 0
+3
+0 53 -1 0
+0 84 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d9 c10 coln2 coln1
+1
+69 0
+3
+0 53 -1 0
+0 84 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d9 c10 coln3 coln2
+1
+69 0
+3
+0 53 -1 0
+0 84 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d9 c10 coln4 coln3
+1
+69 0
+3
+0 53 -1 0
+0 84 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d9 c10 coln5 coln4
+1
+69 0
+3
+0 53 -1 0
+0 84 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d9 c10 coln6 coln5
+1
+69 0
+3
+0 53 -1 0
+0 84 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d9 c10 coln7 coln6
+1
+69 0
+3
+0 53 -1 0
+0 84 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d9 c10 coln8 coln7
+1
+69 0
+3
+0 53 -1 0
+0 84 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d9 s10 coln1 coln0
+1
+69 0
+3
+0 53 -1 0
+0 86 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d9 s10 coln2 coln1
+1
+69 0
+3
+0 53 -1 0
+0 86 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d9 s10 coln3 coln2
+1
+69 0
+3
+0 53 -1 0
+0 86 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d9 s10 coln4 coln3
+1
+69 0
+3
+0 53 -1 0
+0 86 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d9 s10 coln5 coln4
+1
+69 0
+3
+0 53 -1 0
+0 86 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d9 s10 coln6 coln5
+1
+69 0
+3
+0 53 -1 0
+0 86 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d9 s10 coln7 coln6
+1
+69 0
+3
+0 53 -1 0
+0 86 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d9 s10 coln8 coln7
+1
+69 0
+3
+0 53 -1 0
+0 86 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol d9 s3 coln1 coln0
+1
+69 0
+3
+0 53 -1 0
+0 25 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol d9 s3 coln2 coln1
+1
+69 0
+3
+0 53 -1 0
+0 25 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol d9 s3 coln3 coln2
+1
+69 0
+3
+0 53 -1 0
+0 25 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol d9 s3 coln4 coln3
+1
+69 0
+3
+0 53 -1 0
+0 25 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol d9 s3 coln5 coln4
+1
+69 0
+3
+0 53 -1 0
+0 25 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol d9 s3 coln6 coln5
+1
+69 0
+3
+0 53 -1 0
+0 25 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol d9 s3 coln7 coln6
+1
+69 0
+3
+0 53 -1 0
+0 25 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol d9 s3 coln8 coln7
+1
+69 0
+3
+0 53 -1 0
+0 25 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol da h3 coln1 coln0
+1
+12 0
+3
+0 11 -1 0
+0 27 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol da h3 coln2 coln1
+1
+12 0
+3
+0 11 -1 0
+0 27 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol da h3 coln3 coln2
+1
+12 0
+3
+0 11 -1 0
+0 27 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol da h3 coln4 coln3
+1
+12 0
+3
+0 11 -1 0
+0 27 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol da h3 coln5 coln4
+1
+12 0
+3
+0 11 -1 0
+0 27 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol da h3 coln6 coln5
+1
+12 0
+3
+0 11 -1 0
+0 27 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol da h3 coln7 coln6
+1
+12 0
+3
+0 11 -1 0
+0 27 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol da h3 coln8 coln7
+1
+12 0
+3
+0 11 -1 0
+0 27 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h10 c11 coln1 coln0
+1
+82 0
+3
+0 83 -1 0
+0 92 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h10 c11 coln2 coln1
+1
+82 0
+3
+0 83 -1 0
+0 92 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h10 c11 coln3 coln2
+1
+82 0
+3
+0 83 -1 0
+0 92 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h10 c11 coln4 coln3
+1
+82 0
+3
+0 83 -1 0
+0 92 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h10 c11 coln5 coln4
+1
+82 0
+3
+0 83 -1 0
+0 92 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h10 c11 coln6 coln5
+1
+82 0
+3
+0 83 -1 0
+0 92 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h10 c11 coln7 coln6
+1
+82 0
+3
+0 83 -1 0
+0 92 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h10 c11 coln8 coln7
+1
+82 0
+3
+0 83 -1 0
+0 92 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h10 c9 coln1 coln0
+1
+82 0
+3
+0 83 -1 0
+0 77 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h10 c9 coln2 coln1
+1
+82 0
+3
+0 83 -1 0
+0 77 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h10 c9 coln3 coln2
+1
+82 0
+3
+0 83 -1 0
+0 77 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h10 c9 coln4 coln3
+1
+82 0
+3
+0 83 -1 0
+0 77 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h10 c9 coln5 coln4
+1
+82 0
+3
+0 83 -1 0
+0 77 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h10 c9 coln6 coln5
+1
+82 0
+3
+0 83 -1 0
+0 77 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h10 c9 coln7 coln6
+1
+82 0
+3
+0 83 -1 0
+0 77 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h10 c9 coln8 coln7
+1
+82 0
+3
+0 83 -1 0
+0 77 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h10 s11 coln1 coln0
+1
+82 0
+3
+0 83 -1 0
+0 93 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h10 s11 coln2 coln1
+1
+82 0
+3
+0 83 -1 0
+0 93 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h10 s11 coln3 coln2
+1
+82 0
+3
+0 83 -1 0
+0 93 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h10 s11 coln4 coln3
+1
+82 0
+3
+0 83 -1 0
+0 93 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h10 s11 coln5 coln4
+1
+82 0
+3
+0 83 -1 0
+0 93 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h10 s11 coln6 coln5
+1
+82 0
+3
+0 83 -1 0
+0 93 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h10 s11 coln7 coln6
+1
+82 0
+3
+0 83 -1 0
+0 93 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h10 s11 coln8 coln7
+1
+82 0
+3
+0 83 -1 0
+0 93 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h11 s8 coln1 coln0
+1
+91 0
+3
+0 14 -1 0
+0 79 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h11 s8 coln2 coln1
+1
+91 0
+3
+0 14 -1 0
+0 79 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h11 s8 coln3 coln2
+1
+91 0
+3
+0 14 -1 0
+0 79 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h11 s8 coln4 coln3
+1
+91 0
+3
+0 14 -1 0
+0 79 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h11 s8 coln5 coln4
+1
+91 0
+3
+0 14 -1 0
+0 79 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h11 s8 coln6 coln5
+1
+91 0
+3
+0 14 -1 0
+0 79 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h11 s8 coln7 coln6
+1
+91 0
+3
+0 14 -1 0
+0 79 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h11 s8 coln8 coln7
+1
+91 0
+3
+0 14 -1 0
+0 79 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h2 c3 coln1 coln0
+1
+21 0
+3
+0 22 -1 0
+0 34 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h2 c3 coln2 coln1
+1
+21 0
+3
+0 22 -1 0
+0 34 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h2 c3 coln3 coln2
+1
+21 0
+3
+0 22 -1 0
+0 34 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h2 c3 coln4 coln3
+1
+21 0
+3
+0 22 -1 0
+0 34 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h2 c3 coln5 coln4
+1
+21 0
+3
+0 22 -1 0
+0 34 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h2 c3 coln6 coln5
+1
+21 0
+3
+0 22 -1 0
+0 34 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h2 c3 coln7 coln6
+1
+21 0
+3
+0 22 -1 0
+0 34 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h2 c3 coln8 coln7
+1
+21 0
+3
+0 22 -1 0
+0 34 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h2 h5 coln1 coln0
+1
+21 0
+3
+0 22 -1 0
+0 38 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h2 h5 coln2 coln1
+1
+21 0
+3
+0 22 -1 0
+0 38 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h2 h5 coln3 coln2
+1
+21 0
+3
+0 22 -1 0
+0 38 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h2 h5 coln4 coln3
+1
+21 0
+3
+0 22 -1 0
+0 38 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h2 h5 coln5 coln4
+1
+21 0
+3
+0 22 -1 0
+0 38 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h2 h5 coln6 coln5
+1
+21 0
+3
+0 22 -1 0
+0 38 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h2 h5 coln7 coln6
+1
+21 0
+3
+0 22 -1 0
+0 38 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h2 h5 coln8 coln7
+1
+21 0
+3
+0 22 -1 0
+0 38 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h2 s3 coln1 coln0
+1
+21 0
+3
+0 22 -1 0
+0 25 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h2 s3 coln2 coln1
+1
+21 0
+3
+0 22 -1 0
+0 25 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h2 s3 coln3 coln2
+1
+21 0
+3
+0 22 -1 0
+0 25 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h2 s3 coln4 coln3
+1
+21 0
+3
+0 22 -1 0
+0 25 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h2 s3 coln5 coln4
+1
+21 0
+3
+0 22 -1 0
+0 25 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h2 s3 coln6 coln5
+1
+21 0
+3
+0 22 -1 0
+0 25 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h2 s3 coln7 coln6
+1
+21 0
+3
+0 22 -1 0
+0 25 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h2 s3 coln8 coln7
+1
+21 0
+3
+0 22 -1 0
+0 25 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h3 c4 coln1 coln0
+1
+27 0
+3
+0 28 -1 0
+0 32 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h3 c4 coln2 coln1
+1
+27 0
+3
+0 28 -1 0
+0 32 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h3 c4 coln3 coln2
+1
+27 0
+3
+0 28 -1 0
+0 32 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h3 c4 coln4 coln3
+1
+27 0
+3
+0 28 -1 0
+0 32 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h3 c4 coln5 coln4
+1
+27 0
+3
+0 28 -1 0
+0 32 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h3 c4 coln6 coln5
+1
+27 0
+3
+0 28 -1 0
+0 32 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h3 c4 coln7 coln6
+1
+27 0
+3
+0 28 -1 0
+0 32 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h3 c4 coln8 coln7
+1
+27 0
+3
+0 28 -1 0
+0 32 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h3 s4 coln1 coln0
+1
+27 0
+3
+0 28 -1 0
+0 29 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h3 s4 coln2 coln1
+1
+27 0
+3
+0 28 -1 0
+0 29 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h3 s4 coln3 coln2
+1
+27 0
+3
+0 28 -1 0
+0 29 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h3 s4 coln4 coln3
+1
+27 0
+3
+0 28 -1 0
+0 29 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h3 s4 coln5 coln4
+1
+27 0
+3
+0 28 -1 0
+0 29 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h3 s4 coln6 coln5
+1
+27 0
+3
+0 28 -1 0
+0 29 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h3 s4 coln7 coln6
+1
+27 0
+3
+0 28 -1 0
+0 29 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h3 s4 coln8 coln7
+1
+27 0
+3
+0 28 -1 0
+0 29 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h3 sa coln1 coln0
+1
+27 0
+3
+0 28 -1 0
+0 8 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h3 sa coln2 coln1
+1
+27 0
+3
+0 28 -1 0
+0 8 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h3 sa coln3 coln2
+1
+27 0
+3
+0 28 -1 0
+0 8 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h3 sa coln4 coln3
+1
+27 0
+3
+0 28 -1 0
+0 8 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h3 sa coln5 coln4
+1
+27 0
+3
+0 28 -1 0
+0 8 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h3 sa coln6 coln5
+1
+27 0
+3
+0 28 -1 0
+0 8 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h3 sa coln7 coln6
+1
+27 0
+3
+0 28 -1 0
+0 8 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h3 sa coln8 coln7
+1
+27 0
+3
+0 28 -1 0
+0 8 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h4 c5 coln1 coln0
+1
+36 0
+3
+0 37 -1 0
+0 56 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h4 c5 coln2 coln1
+1
+36 0
+3
+0 37 -1 0
+0 56 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h4 c5 coln3 coln2
+1
+36 0
+3
+0 37 -1 0
+0 56 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h4 c5 coln4 coln3
+1
+36 0
+3
+0 37 -1 0
+0 56 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h4 c5 coln5 coln4
+1
+36 0
+3
+0 37 -1 0
+0 56 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h4 c5 coln6 coln5
+1
+36 0
+3
+0 37 -1 0
+0 56 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h4 c5 coln7 coln6
+1
+36 0
+3
+0 37 -1 0
+0 56 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h4 c5 coln8 coln7
+1
+36 0
+3
+0 37 -1 0
+0 56 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h4 d10 coln1 coln0
+1
+36 0
+3
+0 37 -1 0
+0 70 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h4 d10 coln2 coln1
+1
+36 0
+3
+0 37 -1 0
+0 70 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h4 d10 coln3 coln2
+1
+36 0
+3
+0 37 -1 0
+0 70 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h4 d10 coln4 coln3
+1
+36 0
+3
+0 37 -1 0
+0 70 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h4 d10 coln5 coln4
+1
+36 0
+3
+0 37 -1 0
+0 70 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h4 d10 coln6 coln5
+1
+36 0
+3
+0 37 -1 0
+0 70 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h4 d10 coln7 coln6
+1
+36 0
+3
+0 37 -1 0
+0 70 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h4 d10 coln8 coln7
+1
+36 0
+3
+0 37 -1 0
+0 70 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h4 s5 coln1 coln0
+1
+36 0
+3
+0 37 -1 0
+0 44 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h4 s5 coln2 coln1
+1
+36 0
+3
+0 37 -1 0
+0 44 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h4 s5 coln3 coln2
+1
+36 0
+3
+0 37 -1 0
+0 44 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h4 s5 coln4 coln3
+1
+36 0
+3
+0 37 -1 0
+0 44 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h4 s5 coln5 coln4
+1
+36 0
+3
+0 37 -1 0
+0 44 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h4 s5 coln6 coln5
+1
+36 0
+3
+0 37 -1 0
+0 44 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h4 s5 coln7 coln6
+1
+36 0
+3
+0 37 -1 0
+0 44 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h4 s5 coln8 coln7
+1
+36 0
+3
+0 37 -1 0
+0 44 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h5 c6 coln1 coln0
+1
+38 0
+3
+0 39 -1 0
+0 62 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h5 c6 coln2 coln1
+1
+38 0
+3
+0 39 -1 0
+0 62 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h5 c6 coln3 coln2
+1
+38 0
+3
+0 39 -1 0
+0 62 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h5 c6 coln4 coln3
+1
+38 0
+3
+0 39 -1 0
+0 62 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h5 c6 coln5 coln4
+1
+38 0
+3
+0 39 -1 0
+0 62 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h5 c6 coln6 coln5
+1
+38 0
+3
+0 39 -1 0
+0 62 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h5 c6 coln7 coln6
+1
+38 0
+3
+0 39 -1 0
+0 62 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h5 c6 coln8 coln7
+1
+38 0
+3
+0 39 -1 0
+0 62 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h5 c8 coln1 coln0
+1
+38 0
+3
+0 39 -1 0
+0 67 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h5 c8 coln2 coln1
+1
+38 0
+3
+0 39 -1 0
+0 67 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h5 c8 coln3 coln2
+1
+38 0
+3
+0 39 -1 0
+0 67 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h5 c8 coln4 coln3
+1
+38 0
+3
+0 39 -1 0
+0 67 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h5 c8 coln5 coln4
+1
+38 0
+3
+0 39 -1 0
+0 67 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h5 c8 coln6 coln5
+1
+38 0
+3
+0 39 -1 0
+0 67 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h5 c8 coln7 coln6
+1
+38 0
+3
+0 39 -1 0
+0 67 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h5 c8 coln8 coln7
+1
+38 0
+3
+0 39 -1 0
+0 67 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h5 s6 coln1 coln0
+1
+38 0
+3
+0 39 -1 0
+0 46 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h5 s6 coln2 coln1
+1
+38 0
+3
+0 39 -1 0
+0 46 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h5 s6 coln3 coln2
+1
+38 0
+3
+0 39 -1 0
+0 46 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h5 s6 coln4 coln3
+1
+38 0
+3
+0 39 -1 0
+0 46 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h5 s6 coln5 coln4
+1
+38 0
+3
+0 39 -1 0
+0 46 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h5 s6 coln6 coln5
+1
+38 0
+3
+0 39 -1 0
+0 46 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h5 s6 coln7 coln6
+1
+38 0
+3
+0 39 -1 0
+0 46 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h5 s6 coln8 coln7
+1
+38 0
+3
+0 39 -1 0
+0 46 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h6 c7 coln1 coln0
+1
+58 0
+3
+0 59 -1 0
+0 65 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h6 c7 coln2 coln1
+1
+58 0
+3
+0 59 -1 0
+0 65 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h6 c7 coln3 coln2
+1
+58 0
+3
+0 59 -1 0
+0 65 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h6 c7 coln4 coln3
+1
+58 0
+3
+0 59 -1 0
+0 65 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h6 c7 coln5 coln4
+1
+58 0
+3
+0 59 -1 0
+0 65 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h6 c7 coln6 coln5
+1
+58 0
+3
+0 59 -1 0
+0 65 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h6 c7 coln7 coln6
+1
+58 0
+3
+0 59 -1 0
+0 65 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h6 c7 coln8 coln7
+1
+58 0
+3
+0 59 -1 0
+0 65 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h6 d6 coln1 coln0
+1
+58 0
+3
+0 59 -1 0
+0 57 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h6 d6 coln2 coln1
+1
+58 0
+3
+0 59 -1 0
+0 57 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h6 d6 coln3 coln2
+1
+58 0
+3
+0 59 -1 0
+0 57 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h6 d6 coln4 coln3
+1
+58 0
+3
+0 59 -1 0
+0 57 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h6 d6 coln5 coln4
+1
+58 0
+3
+0 59 -1 0
+0 57 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h6 d6 coln6 coln5
+1
+58 0
+3
+0 59 -1 0
+0 57 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h6 d6 coln7 coln6
+1
+58 0
+3
+0 59 -1 0
+0 57 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h6 d6 coln8 coln7
+1
+58 0
+3
+0 59 -1 0
+0 57 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h6 s7 coln1 coln0
+1
+58 0
+3
+0 59 -1 0
+0 74 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h6 s7 coln2 coln1
+1
+58 0
+3
+0 59 -1 0
+0 74 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h6 s7 coln3 coln2
+1
+58 0
+3
+0 59 -1 0
+0 74 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h6 s7 coln4 coln3
+1
+58 0
+3
+0 59 -1 0
+0 74 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h6 s7 coln5 coln4
+1
+58 0
+3
+0 59 -1 0
+0 74 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h6 s7 coln6 coln5
+1
+58 0
+3
+0 59 -1 0
+0 74 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h6 s7 coln7 coln6
+1
+58 0
+3
+0 59 -1 0
+0 74 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h6 s7 coln8 coln7
+1
+58 0
+3
+0 59 -1 0
+0 74 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h7 c8 coln1 coln0
+1
+60 0
+3
+0 54 -1 0
+0 67 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h7 c8 coln2 coln1
+1
+60 0
+3
+0 54 -1 0
+0 67 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h7 c8 coln3 coln2
+1
+60 0
+3
+0 54 -1 0
+0 67 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h7 c8 coln4 coln3
+1
+60 0
+3
+0 54 -1 0
+0 67 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h7 c8 coln5 coln4
+1
+60 0
+3
+0 54 -1 0
+0 67 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h7 c8 coln6 coln5
+1
+60 0
+3
+0 54 -1 0
+0 67 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h7 c8 coln7 coln6
+1
+60 0
+3
+0 54 -1 0
+0 67 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h7 c8 coln8 coln7
+1
+60 0
+3
+0 54 -1 0
+0 67 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h7 d3 coln1 coln0
+1
+60 0
+3
+0 54 -1 0
+0 31 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h7 d3 coln2 coln1
+1
+60 0
+3
+0 54 -1 0
+0 31 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h7 d3 coln3 coln2
+1
+60 0
+3
+0 54 -1 0
+0 31 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h7 d3 coln4 coln3
+1
+60 0
+3
+0 54 -1 0
+0 31 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h7 d3 coln5 coln4
+1
+60 0
+3
+0 54 -1 0
+0 31 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h7 d3 coln6 coln5
+1
+60 0
+3
+0 54 -1 0
+0 31 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h7 d3 coln7 coln6
+1
+60 0
+3
+0 54 -1 0
+0 31 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h7 d3 coln8 coln7
+1
+60 0
+3
+0 54 -1 0
+0 31 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h7 s8 coln1 coln0
+1
+60 0
+3
+0 54 -1 0
+0 79 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h7 s8 coln2 coln1
+1
+60 0
+3
+0 54 -1 0
+0 79 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h7 s8 coln3 coln2
+1
+60 0
+3
+0 54 -1 0
+0 79 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h7 s8 coln4 coln3
+1
+60 0
+3
+0 54 -1 0
+0 79 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h7 s8 coln5 coln4
+1
+60 0
+3
+0 54 -1 0
+0 79 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h7 s8 coln6 coln5
+1
+60 0
+3
+0 54 -1 0
+0 79 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h7 s8 coln7 coln6
+1
+60 0
+3
+0 54 -1 0
+0 79 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h7 s8 coln8 coln7
+1
+60 0
+3
+0 54 -1 0
+0 79 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h8 c5 coln1 coln0
+1
+72 0
+3
+0 71 -1 0
+0 56 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h8 c5 coln2 coln1
+1
+72 0
+3
+0 71 -1 0
+0 56 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h8 c5 coln3 coln2
+1
+72 0
+3
+0 71 -1 0
+0 56 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h8 c5 coln4 coln3
+1
+72 0
+3
+0 71 -1 0
+0 56 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h8 c5 coln5 coln4
+1
+72 0
+3
+0 71 -1 0
+0 56 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h8 c5 coln6 coln5
+1
+72 0
+3
+0 71 -1 0
+0 56 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h8 c5 coln7 coln6
+1
+72 0
+3
+0 71 -1 0
+0 56 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h8 c5 coln8 coln7
+1
+72 0
+3
+0 71 -1 0
+0 56 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h8 c9 coln1 coln0
+1
+72 0
+3
+0 71 -1 0
+0 77 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h8 c9 coln2 coln1
+1
+72 0
+3
+0 71 -1 0
+0 77 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h8 c9 coln3 coln2
+1
+72 0
+3
+0 71 -1 0
+0 77 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h8 c9 coln4 coln3
+1
+72 0
+3
+0 71 -1 0
+0 77 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h8 c9 coln5 coln4
+1
+72 0
+3
+0 71 -1 0
+0 77 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h8 c9 coln6 coln5
+1
+72 0
+3
+0 71 -1 0
+0 77 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h8 c9 coln7 coln6
+1
+72 0
+3
+0 71 -1 0
+0 77 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h8 c9 coln8 coln7
+1
+72 0
+3
+0 71 -1 0
+0 77 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h8 s9 coln1 coln0
+1
+72 0
+3
+0 71 -1 0
+0 78 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h8 s9 coln2 coln1
+1
+72 0
+3
+0 71 -1 0
+0 78 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h8 s9 coln3 coln2
+1
+72 0
+3
+0 71 -1 0
+0 78 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h8 s9 coln4 coln3
+1
+72 0
+3
+0 71 -1 0
+0 78 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h8 s9 coln5 coln4
+1
+72 0
+3
+0 71 -1 0
+0 78 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h8 s9 coln6 coln5
+1
+72 0
+3
+0 71 -1 0
+0 78 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h8 s9 coln7 coln6
+1
+72 0
+3
+0 71 -1 0
+0 78 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h8 s9 coln8 coln7
+1
+72 0
+3
+0 71 -1 0
+0 78 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h9 c10 coln1 coln0
+1
+81 0
+3
+0 50 -1 0
+0 84 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h9 c10 coln2 coln1
+1
+81 0
+3
+0 50 -1 0
+0 84 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h9 c10 coln3 coln2
+1
+81 0
+3
+0 50 -1 0
+0 84 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h9 c10 coln4 coln3
+1
+81 0
+3
+0 50 -1 0
+0 84 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h9 c10 coln5 coln4
+1
+81 0
+3
+0 50 -1 0
+0 84 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h9 c10 coln6 coln5
+1
+81 0
+3
+0 50 -1 0
+0 84 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h9 c10 coln7 coln6
+1
+81 0
+3
+0 50 -1 0
+0 84 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h9 c10 coln8 coln7
+1
+81 0
+3
+0 50 -1 0
+0 84 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h9 d2 coln1 coln0
+1
+81 0
+3
+0 50 -1 0
+0 17 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h9 d2 coln2 coln1
+1
+81 0
+3
+0 50 -1 0
+0 17 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h9 d2 coln3 coln2
+1
+81 0
+3
+0 50 -1 0
+0 17 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h9 d2 coln4 coln3
+1
+81 0
+3
+0 50 -1 0
+0 17 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h9 d2 coln5 coln4
+1
+81 0
+3
+0 50 -1 0
+0 17 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h9 d2 coln6 coln5
+1
+81 0
+3
+0 50 -1 0
+0 17 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h9 d2 coln7 coln6
+1
+81 0
+3
+0 50 -1 0
+0 17 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h9 d2 coln8 coln7
+1
+81 0
+3
+0 50 -1 0
+0 17 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol h9 s10 coln1 coln0
+1
+81 0
+3
+0 50 -1 0
+0 86 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol h9 s10 coln2 coln1
+1
+81 0
+3
+0 50 -1 0
+0 86 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol h9 s10 coln3 coln2
+1
+81 0
+3
+0 50 -1 0
+0 86 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol h9 s10 coln4 coln3
+1
+81 0
+3
+0 50 -1 0
+0 86 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol h9 s10 coln5 coln4
+1
+81 0
+3
+0 50 -1 0
+0 86 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol h9 s10 coln6 coln5
+1
+81 0
+3
+0 50 -1 0
+0 86 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol h9 s10 coln7 coln6
+1
+81 0
+3
+0 50 -1 0
+0 86 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol h9 s10 coln8 coln7
+1
+81 0
+3
+0 50 -1 0
+0 86 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol ha h6 coln1 coln0
+1
+10 0
+3
+0 9 -1 0
+0 58 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol ha h6 coln2 coln1
+1
+10 0
+3
+0 9 -1 0
+0 58 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol ha h6 coln3 coln2
+1
+10 0
+3
+0 9 -1 0
+0 58 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol ha h6 coln4 coln3
+1
+10 0
+3
+0 9 -1 0
+0 58 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol ha h6 coln5 coln4
+1
+10 0
+3
+0 9 -1 0
+0 58 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol ha h6 coln6 coln5
+1
+10 0
+3
+0 9 -1 0
+0 58 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol ha h6 coln7 coln6
+1
+10 0
+3
+0 9 -1 0
+0 58 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol ha h6 coln8 coln7
+1
+10 0
+3
+0 9 -1 0
+0 58 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s10 d11 coln1 coln0
+1
+86 0
+3
+0 87 -1 0
+0 90 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s10 d11 coln2 coln1
+1
+86 0
+3
+0 87 -1 0
+0 90 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s10 d11 coln3 coln2
+1
+86 0
+3
+0 87 -1 0
+0 90 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s10 d11 coln4 coln3
+1
+86 0
+3
+0 87 -1 0
+0 90 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s10 d11 coln5 coln4
+1
+86 0
+3
+0 87 -1 0
+0 90 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s10 d11 coln6 coln5
+1
+86 0
+3
+0 87 -1 0
+0 90 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s10 d11 coln7 coln6
+1
+86 0
+3
+0 87 -1 0
+0 90 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s10 d11 coln8 coln7
+1
+86 0
+3
+0 87 -1 0
+0 90 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s10 h11 coln1 coln0
+1
+86 0
+3
+0 87 -1 0
+0 91 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s10 h11 coln2 coln1
+1
+86 0
+3
+0 87 -1 0
+0 91 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s10 h11 coln3 coln2
+1
+86 0
+3
+0 87 -1 0
+0 91 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s10 h11 coln4 coln3
+1
+86 0
+3
+0 87 -1 0
+0 91 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s10 h11 coln5 coln4
+1
+86 0
+3
+0 87 -1 0
+0 91 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s10 h11 coln6 coln5
+1
+86 0
+3
+0 87 -1 0
+0 91 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s10 h11 coln7 coln6
+1
+86 0
+3
+0 87 -1 0
+0 91 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s10 h11 coln8 coln7
+1
+86 0
+3
+0 87 -1 0
+0 91 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s10 s7 coln1 coln0
+1
+86 0
+3
+0 87 -1 0
+0 74 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s10 s7 coln2 coln1
+1
+86 0
+3
+0 87 -1 0
+0 74 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s10 s7 coln3 coln2
+1
+86 0
+3
+0 87 -1 0
+0 74 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s10 s7 coln4 coln3
+1
+86 0
+3
+0 87 -1 0
+0 74 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s10 s7 coln5 coln4
+1
+86 0
+3
+0 87 -1 0
+0 74 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s10 s7 coln6 coln5
+1
+86 0
+3
+0 87 -1 0
+0 74 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s10 s7 coln7 coln6
+1
+86 0
+3
+0 87 -1 0
+0 74 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s10 s7 coln8 coln7
+1
+86 0
+3
+0 87 -1 0
+0 74 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s11 h7 coln1 coln0
+1
+93 0
+3
+0 15 -1 0
+0 60 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s11 h7 coln2 coln1
+1
+93 0
+3
+0 15 -1 0
+0 60 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s11 h7 coln3 coln2
+1
+93 0
+3
+0 15 -1 0
+0 60 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s11 h7 coln4 coln3
+1
+93 0
+3
+0 15 -1 0
+0 60 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s11 h7 coln5 coln4
+1
+93 0
+3
+0 15 -1 0
+0 60 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s11 h7 coln6 coln5
+1
+93 0
+3
+0 15 -1 0
+0 60 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s11 h7 coln7 coln6
+1
+93 0
+3
+0 15 -1 0
+0 60 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s11 h7 coln8 coln7
+1
+93 0
+3
+0 15 -1 0
+0 60 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s2 d3 coln1 coln0
+1
+19 0
+3
+0 20 -1 0
+0 31 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s2 d3 coln2 coln1
+1
+19 0
+3
+0 20 -1 0
+0 31 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s2 d3 coln3 coln2
+1
+19 0
+3
+0 20 -1 0
+0 31 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s2 d3 coln4 coln3
+1
+19 0
+3
+0 20 -1 0
+0 31 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s2 d3 coln5 coln4
+1
+19 0
+3
+0 20 -1 0
+0 31 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s2 d3 coln6 coln5
+1
+19 0
+3
+0 20 -1 0
+0 31 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s2 d3 coln7 coln6
+1
+19 0
+3
+0 20 -1 0
+0 31 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s2 d3 coln8 coln7
+1
+19 0
+3
+0 20 -1 0
+0 31 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s2 h3 coln1 coln0
+1
+19 0
+3
+0 20 -1 0
+0 27 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s2 h3 coln2 coln1
+1
+19 0
+3
+0 20 -1 0
+0 27 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s2 h3 coln3 coln2
+1
+19 0
+3
+0 20 -1 0
+0 27 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s2 h3 coln4 coln3
+1
+19 0
+3
+0 20 -1 0
+0 27 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s2 h3 coln5 coln4
+1
+19 0
+3
+0 20 -1 0
+0 27 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s2 h3 coln6 coln5
+1
+19 0
+3
+0 20 -1 0
+0 27 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s2 h3 coln7 coln6
+1
+19 0
+3
+0 20 -1 0
+0 27 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s2 h3 coln8 coln7
+1
+19 0
+3
+0 20 -1 0
+0 27 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s2 s5 coln1 coln0
+1
+19 0
+3
+0 20 -1 0
+0 44 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s2 s5 coln2 coln1
+1
+19 0
+3
+0 20 -1 0
+0 44 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s2 s5 coln3 coln2
+1
+19 0
+3
+0 20 -1 0
+0 44 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s2 s5 coln4 coln3
+1
+19 0
+3
+0 20 -1 0
+0 44 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s2 s5 coln5 coln4
+1
+19 0
+3
+0 20 -1 0
+0 44 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s2 s5 coln6 coln5
+1
+19 0
+3
+0 20 -1 0
+0 44 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s2 s5 coln7 coln6
+1
+19 0
+3
+0 20 -1 0
+0 44 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s2 s5 coln8 coln7
+1
+19 0
+3
+0 20 -1 0
+0 44 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s3 d4 coln1 coln0
+1
+25 0
+3
+0 24 -1 0
+0 42 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s3 d4 coln2 coln1
+1
+25 0
+3
+0 24 -1 0
+0 42 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s3 d4 coln3 coln2
+1
+25 0
+3
+0 24 -1 0
+0 42 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s3 d4 coln4 coln3
+1
+25 0
+3
+0 24 -1 0
+0 42 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s3 d4 coln5 coln4
+1
+25 0
+3
+0 24 -1 0
+0 42 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s3 d4 coln6 coln5
+1
+25 0
+3
+0 24 -1 0
+0 42 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s3 d4 coln7 coln6
+1
+25 0
+3
+0 24 -1 0
+0 42 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s3 d4 coln8 coln7
+1
+25 0
+3
+0 24 -1 0
+0 42 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s3 h4 coln1 coln0
+1
+25 0
+3
+0 24 -1 0
+0 36 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s3 h4 coln2 coln1
+1
+25 0
+3
+0 24 -1 0
+0 36 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s3 h4 coln3 coln2
+1
+25 0
+3
+0 24 -1 0
+0 36 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s3 h4 coln4 coln3
+1
+25 0
+3
+0 24 -1 0
+0 36 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s3 h4 coln5 coln4
+1
+25 0
+3
+0 24 -1 0
+0 36 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s3 h4 coln6 coln5
+1
+25 0
+3
+0 24 -1 0
+0 36 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s3 h4 coln7 coln6
+1
+25 0
+3
+0 24 -1 0
+0 36 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s3 h4 coln8 coln7
+1
+25 0
+3
+0 24 -1 0
+0 36 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s4 d5 coln1 coln0
+1
+29 0
+3
+0 26 -1 0
+0 40 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s4 d5 coln2 coln1
+1
+29 0
+3
+0 26 -1 0
+0 40 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s4 d5 coln3 coln2
+1
+29 0
+3
+0 26 -1 0
+0 40 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s4 d5 coln4 coln3
+1
+29 0
+3
+0 26 -1 0
+0 40 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s4 d5 coln5 coln4
+1
+29 0
+3
+0 26 -1 0
+0 40 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s4 d5 coln6 coln5
+1
+29 0
+3
+0 26 -1 0
+0 40 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s4 d5 coln7 coln6
+1
+29 0
+3
+0 26 -1 0
+0 40 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s4 d5 coln8 coln7
+1
+29 0
+3
+0 26 -1 0
+0 40 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s4 h5 coln1 coln0
+1
+29 0
+3
+0 26 -1 0
+0 38 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s4 h5 coln2 coln1
+1
+29 0
+3
+0 26 -1 0
+0 38 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s4 h5 coln3 coln2
+1
+29 0
+3
+0 26 -1 0
+0 38 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s4 h5 coln4 coln3
+1
+29 0
+3
+0 26 -1 0
+0 38 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s4 h5 coln5 coln4
+1
+29 0
+3
+0 26 -1 0
+0 38 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s4 h5 coln6 coln5
+1
+29 0
+3
+0 26 -1 0
+0 38 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s4 h5 coln7 coln6
+1
+29 0
+3
+0 26 -1 0
+0 38 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s4 h5 coln8 coln7
+1
+29 0
+3
+0 26 -1 0
+0 38 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s5 c10 coln1 coln0
+1
+44 0
+3
+0 45 -1 0
+0 84 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s5 c10 coln2 coln1
+1
+44 0
+3
+0 45 -1 0
+0 84 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s5 c10 coln3 coln2
+1
+44 0
+3
+0 45 -1 0
+0 84 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s5 c10 coln4 coln3
+1
+44 0
+3
+0 45 -1 0
+0 84 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s5 c10 coln5 coln4
+1
+44 0
+3
+0 45 -1 0
+0 84 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s5 c10 coln6 coln5
+1
+44 0
+3
+0 45 -1 0
+0 84 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s5 c10 coln7 coln6
+1
+44 0
+3
+0 45 -1 0
+0 84 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s5 c10 coln8 coln7
+1
+44 0
+3
+0 45 -1 0
+0 84 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s5 d6 coln1 coln0
+1
+44 0
+3
+0 45 -1 0
+0 57 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s5 d6 coln2 coln1
+1
+44 0
+3
+0 45 -1 0
+0 57 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s5 d6 coln3 coln2
+1
+44 0
+3
+0 45 -1 0
+0 57 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s5 d6 coln4 coln3
+1
+44 0
+3
+0 45 -1 0
+0 57 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s5 d6 coln5 coln4
+1
+44 0
+3
+0 45 -1 0
+0 57 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s5 d6 coln6 coln5
+1
+44 0
+3
+0 45 -1 0
+0 57 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s5 d6 coln7 coln6
+1
+44 0
+3
+0 45 -1 0
+0 57 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s5 d6 coln8 coln7
+1
+44 0
+3
+0 45 -1 0
+0 57 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s5 h6 coln1 coln0
+1
+44 0
+3
+0 45 -1 0
+0 58 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s5 h6 coln2 coln1
+1
+44 0
+3
+0 45 -1 0
+0 58 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s5 h6 coln3 coln2
+1
+44 0
+3
+0 45 -1 0
+0 58 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s5 h6 coln4 coln3
+1
+44 0
+3
+0 45 -1 0
+0 58 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s5 h6 coln5 coln4
+1
+44 0
+3
+0 45 -1 0
+0 58 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s5 h6 coln6 coln5
+1
+44 0
+3
+0 45 -1 0
+0 58 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s5 h6 coln7 coln6
+1
+44 0
+3
+0 45 -1 0
+0 58 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s5 h6 coln8 coln7
+1
+44 0
+3
+0 45 -1 0
+0 58 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s6 c3 coln1 coln0
+1
+46 0
+3
+0 47 -1 0
+0 34 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s6 c3 coln2 coln1
+1
+46 0
+3
+0 47 -1 0
+0 34 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s6 c3 coln3 coln2
+1
+46 0
+3
+0 47 -1 0
+0 34 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s6 c3 coln4 coln3
+1
+46 0
+3
+0 47 -1 0
+0 34 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s6 c3 coln5 coln4
+1
+46 0
+3
+0 47 -1 0
+0 34 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s6 c3 coln6 coln5
+1
+46 0
+3
+0 47 -1 0
+0 34 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s6 c3 coln7 coln6
+1
+46 0
+3
+0 47 -1 0
+0 34 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s6 c3 coln8 coln7
+1
+46 0
+3
+0 47 -1 0
+0 34 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s6 d7 coln1 coln0
+1
+46 0
+3
+0 47 -1 0
+0 63 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s6 d7 coln2 coln1
+1
+46 0
+3
+0 47 -1 0
+0 63 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s6 d7 coln3 coln2
+1
+46 0
+3
+0 47 -1 0
+0 63 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s6 d7 coln4 coln3
+1
+46 0
+3
+0 47 -1 0
+0 63 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s6 d7 coln5 coln4
+1
+46 0
+3
+0 47 -1 0
+0 63 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s6 d7 coln6 coln5
+1
+46 0
+3
+0 47 -1 0
+0 63 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s6 d7 coln7 coln6
+1
+46 0
+3
+0 47 -1 0
+0 63 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s6 d7 coln8 coln7
+1
+46 0
+3
+0 47 -1 0
+0 63 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s6 h7 coln1 coln0
+1
+46 0
+3
+0 47 -1 0
+0 60 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s6 h7 coln2 coln1
+1
+46 0
+3
+0 47 -1 0
+0 60 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s6 h7 coln3 coln2
+1
+46 0
+3
+0 47 -1 0
+0 60 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s6 h7 coln4 coln3
+1
+46 0
+3
+0 47 -1 0
+0 60 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s6 h7 coln5 coln4
+1
+46 0
+3
+0 47 -1 0
+0 60 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s6 h7 coln6 coln5
+1
+46 0
+3
+0 47 -1 0
+0 60 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s6 h7 coln7 coln6
+1
+46 0
+3
+0 47 -1 0
+0 60 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s6 h7 coln8 coln7
+1
+46 0
+3
+0 47 -1 0
+0 60 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s7 d11 coln1 coln0
+1
+74 0
+3
+0 73 -1 0
+0 90 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s7 d11 coln2 coln1
+1
+74 0
+3
+0 73 -1 0
+0 90 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s7 d11 coln3 coln2
+1
+74 0
+3
+0 73 -1 0
+0 90 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s7 d11 coln4 coln3
+1
+74 0
+3
+0 73 -1 0
+0 90 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s7 d11 coln5 coln4
+1
+74 0
+3
+0 73 -1 0
+0 90 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s7 d11 coln6 coln5
+1
+74 0
+3
+0 73 -1 0
+0 90 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s7 d11 coln7 coln6
+1
+74 0
+3
+0 73 -1 0
+0 90 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s7 d11 coln8 coln7
+1
+74 0
+3
+0 73 -1 0
+0 90 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s7 d8 coln1 coln0
+1
+74 0
+3
+0 73 -1 0
+0 75 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s7 d8 coln2 coln1
+1
+74 0
+3
+0 73 -1 0
+0 75 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s7 d8 coln3 coln2
+1
+74 0
+3
+0 73 -1 0
+0 75 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s7 d8 coln4 coln3
+1
+74 0
+3
+0 73 -1 0
+0 75 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s7 d8 coln5 coln4
+1
+74 0
+3
+0 73 -1 0
+0 75 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s7 d8 coln6 coln5
+1
+74 0
+3
+0 73 -1 0
+0 75 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s7 d8 coln7 coln6
+1
+74 0
+3
+0 73 -1 0
+0 75 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s7 d8 coln8 coln7
+1
+74 0
+3
+0 73 -1 0
+0 75 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s7 h8 coln1 coln0
+1
+74 0
+3
+0 73 -1 0
+0 72 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s7 h8 coln2 coln1
+1
+74 0
+3
+0 73 -1 0
+0 72 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s7 h8 coln3 coln2
+1
+74 0
+3
+0 73 -1 0
+0 72 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s7 h8 coln4 coln3
+1
+74 0
+3
+0 73 -1 0
+0 72 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s7 h8 coln5 coln4
+1
+74 0
+3
+0 73 -1 0
+0 72 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s7 h8 coln6 coln5
+1
+74 0
+3
+0 73 -1 0
+0 72 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s7 h8 coln7 coln6
+1
+74 0
+3
+0 73 -1 0
+0 72 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s7 h8 coln8 coln7
+1
+74 0
+3
+0 73 -1 0
+0 72 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s8 d8 coln1 coln0
+1
+79 0
+3
+0 80 -1 0
+0 75 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s8 d8 coln2 coln1
+1
+79 0
+3
+0 80 -1 0
+0 75 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s8 d8 coln3 coln2
+1
+79 0
+3
+0 80 -1 0
+0 75 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s8 d8 coln4 coln3
+1
+79 0
+3
+0 80 -1 0
+0 75 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s8 d8 coln5 coln4
+1
+79 0
+3
+0 80 -1 0
+0 75 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s8 d8 coln6 coln5
+1
+79 0
+3
+0 80 -1 0
+0 75 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s8 d8 coln7 coln6
+1
+79 0
+3
+0 80 -1 0
+0 75 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s8 d8 coln8 coln7
+1
+79 0
+3
+0 80 -1 0
+0 75 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s8 d9 coln1 coln0
+1
+79 0
+3
+0 80 -1 0
+0 69 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s8 d9 coln2 coln1
+1
+79 0
+3
+0 80 -1 0
+0 69 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s8 d9 coln3 coln2
+1
+79 0
+3
+0 80 -1 0
+0 69 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s8 d9 coln4 coln3
+1
+79 0
+3
+0 80 -1 0
+0 69 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s8 d9 coln5 coln4
+1
+79 0
+3
+0 80 -1 0
+0 69 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s8 d9 coln6 coln5
+1
+79 0
+3
+0 80 -1 0
+0 69 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s8 d9 coln7 coln6
+1
+79 0
+3
+0 80 -1 0
+0 69 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s8 d9 coln8 coln7
+1
+79 0
+3
+0 80 -1 0
+0 69 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s8 h9 coln1 coln0
+1
+79 0
+3
+0 80 -1 0
+0 81 4 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s8 h9 coln2 coln1
+1
+79 0
+3
+0 80 -1 0
+0 81 4 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s8 h9 coln3 coln2
+1
+79 0
+3
+0 80 -1 0
+0 81 4 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s8 h9 coln4 coln3
+1
+79 0
+3
+0 80 -1 0
+0 81 4 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s8 h9 coln5 coln4
+1
+79 0
+3
+0 80 -1 0
+0 81 4 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s8 h9 coln6 coln5
+1
+79 0
+3
+0 80 -1 0
+0 81 4 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s8 h9 coln7 coln6
+1
+79 0
+3
+0 80 -1 0
+0 81 4 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s8 h9 coln8 coln7
+1
+79 0
+3
+0 80 -1 0
+0 81 4 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s9 d10 coln1 coln0
+1
+78 0
+3
+0 49 -1 0
+0 70 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s9 d10 coln2 coln1
+1
+78 0
+3
+0 49 -1 0
+0 70 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s9 d10 coln3 coln2
+1
+78 0
+3
+0 49 -1 0
+0 70 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s9 d10 coln4 coln3
+1
+78 0
+3
+0 49 -1 0
+0 70 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s9 d10 coln5 coln4
+1
+78 0
+3
+0 49 -1 0
+0 70 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s9 d10 coln6 coln5
+1
+78 0
+3
+0 49 -1 0
+0 70 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s9 d10 coln7 coln6
+1
+78 0
+3
+0 49 -1 0
+0 70 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s9 d10 coln8 coln7
+1
+78 0
+3
+0 49 -1 0
+0 70 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s9 da coln1 coln0
+1
+78 0
+3
+0 49 -1 0
+0 12 3 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s9 da coln2 coln1
+1
+78 0
+3
+0 49 -1 0
+0 12 3 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s9 da coln3 coln2
+1
+78 0
+3
+0 49 -1 0
+0 12 3 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s9 da coln4 coln3
+1
+78 0
+3
+0 49 -1 0
+0 12 3 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s9 da coln5 coln4
+1
+78 0
+3
+0 49 -1 0
+0 12 3 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s9 da coln6 coln5
+1
+78 0
+3
+0 49 -1 0
+0 12 3 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s9 da coln7 coln6
+1
+78 0
+3
+0 49 -1 0
+0 12 3 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s9 da coln8 coln7
+1
+78 0
+3
+0 49 -1 0
+0 12 3 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol s9 h10 coln1 coln0
+1
+78 0
+3
+0 49 -1 0
+0 82 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol s9 h10 coln2 coln1
+1
+78 0
+3
+0 49 -1 0
+0 82 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol s9 h10 coln3 coln2
+1
+78 0
+3
+0 49 -1 0
+0 82 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol s9 h10 coln4 coln3
+1
+78 0
+3
+0 49 -1 0
+0 82 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol s9 h10 coln5 coln4
+1
+78 0
+3
+0 49 -1 0
+0 82 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol s9 h10 coln6 coln5
+1
+78 0
+3
+0 49 -1 0
+0 82 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol s9 h10 coln7 coln6
+1
+78 0
+3
+0 49 -1 0
+0 82 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol s9 h10 coln8 coln7
+1
+78 0
+3
+0 49 -1 0
+0 82 5 0
+0 89 8 7
+1
+end_operator
+begin_operator
+sendtonewcol sa h9 coln1 coln0
+1
+8 0
+3
+0 7 -1 0
+0 81 5 0
+0 89 1 0
+1
+end_operator
+begin_operator
+sendtonewcol sa h9 coln2 coln1
+1
+8 0
+3
+0 7 -1 0
+0 81 5 0
+0 89 2 1
+1
+end_operator
+begin_operator
+sendtonewcol sa h9 coln3 coln2
+1
+8 0
+3
+0 7 -1 0
+0 81 5 0
+0 89 3 2
+1
+end_operator
+begin_operator
+sendtonewcol sa h9 coln4 coln3
+1
+8 0
+3
+0 7 -1 0
+0 81 5 0
+0 89 4 3
+1
+end_operator
+begin_operator
+sendtonewcol sa h9 coln5 coln4
+1
+8 0
+3
+0 7 -1 0
+0 81 5 0
+0 89 5 4
+1
+end_operator
+begin_operator
+sendtonewcol sa h9 coln6 coln5
+1
+8 0
+3
+0 7 -1 0
+0 81 5 0
+0 89 6 5
+1
+end_operator
+begin_operator
+sendtonewcol sa h9 coln7 coln6
+1
+8 0
+3
+0 7 -1 0
+0 81 5 0
+0 89 7 6
+1
+end_operator
+begin_operator
+sendtonewcol sa h9 coln8 coln7
+1
+8 0
+3
+0 7 -1 0
+0 81 5 0
+0 89 8 7
+1
+end_operator
+0

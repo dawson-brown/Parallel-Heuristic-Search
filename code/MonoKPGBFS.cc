@@ -41,8 +41,8 @@ using namespace std;
 #define  NUM_SHARDS 8192
 
 constexpr int MAX_THREADS = 64; // 1 for GBFS
-int num_threads = 1;      // Default to 1
-double time_limit = 10; // Default to 5 minutes
+int num_threads = 1;  
+double time_limit = 10; 
 const int INF = 1 << 30;
 timespec start_time;
 

@@ -28,10 +28,10 @@
 
 using namespace std;
 
-const int thread_num = 16;
+const int thread_num = 2;
 const int hash_distribute_num = thread_num;
 
-const double time_limit = 60 * 5;
+const double time_limit = 5;
 
 const int INF = 1 << 30;
 
